@@ -1,0 +1,208 @@
+{
+  "institution_profile": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.psgtech.edu",
+    "affiliating_university": "Anna University",
+    "year_of_establishment": 1951,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "AICTE",
+    "main_programs": [
+      "B.E. Computer Science and Engineering",
+      "B.E. Mechanical Engineering",
+      "B.E. Electronics and Communication Engineering",
+      "B.E. Electrical and Electronics Engineering",
+      "Master of Business Administration (MBA)"
+    ]
+  },
+  "governing_body": {
+    "name": "PSG & Sons' Charities Trust",
+    "type": "Trust",
+    "governing_committee_name": "Governing Council",
+    "governing_committee_type": "Council",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "year_established": 1926,
+    "registered_address": "P.B. No. 1611, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Public School"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities and Chairman, Governing Council",
+        "confidence_score": 0.9125,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal and Ex-Officio/Member Secretary, Governing Council",
+        "confidence_score": 0.8775,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Shri. G. R. Karthikeyan",
+        "designation": "Governing Council Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Shri Sashi Shekhar Mohanty",
+        "designation": "Governing Council Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Prof. Viswanathan N Nurni",
+        "designation": "Governing Council Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 82.0,
+    "median_salary_overall": 7.0,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "TCS",
+      "Bosch"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Shri. L. Gopalakrishnan",
+      "designation": "Chairman, Governing Council",
+      "relationship_to_institution": "Managing Trustee, PSG & Sons' Charities",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Principal",
+      "relationship_to_institution": "Member Secretary, Governing Council",
+      "experience": "33+ years",
+      "email": "principal@psgtech.ac.in"
+    },
+    {
+      "name": "Dr. S. Ramalingam",
+      "designation": "Director, Centre for Academic Courses",
+      "relationship_to_institution": "Member, Governing Council",
+      "experience": "30+ years",
+      "email": "srl@mech.psgtech.ac.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "PSG Sarvajana Higher Secondary school",
+      "type": "School",
+      "relationship": "Governed by PSG & Sons' Charities Trust"
+    },
+    {
+      "name": "PSG Industrial Institute",
+      "type": "Industrial Institute",
+      "relationship": "Governed by PSG & Sons' Charities Trust"
+    },
+    {
+      "name": "PSG College of Arts and Science",
+      "type": "College",
+      "relationship": "Governed by PSG & Sons' Charities Trust"
+    },
+    {
+      "name": "PSG Hospitals",
+      "type": "Hospital",
+      "relationship": "Governed by PSG & Sons' Charities Trust"
+    },
+    {
+      "name": "PSG Institute of Medical Sciences & Research",
+      "type": "Medical Institute",
+      "relationship": "Governed by PSG & Sons' Charities Trust"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "PSG College of Technology",
+      "relationship": "is affiliated with",
+      "target": "Anna University"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "is part of",
+      "target": "PSG Institutions"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "is approved by",
+      "target": "All India Council for Technical Education (AICTE)"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "is accredited by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "was established by",
+      "target": "PSG & Sons' Charities"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "PSG & Sons' Charities",
+      "type": "Trust/Foundation",
+      "relationship": "Parent organization, Founding body"
+    },
+    {
+      "name": "Siemens",
+      "type": "Industry/Company",
+      "relationship": "Industry-sponsored Centre of Excellence, Technology collaboration"
+    },
+    {
+      "name": "University of Toledo",
+      "type": "Academic Institution",
+      "relationship": "International academic collaboration, MoU for student/faculty exchange and research"
+    },
+    {
+      "name": "Bosch Rexroth",
+      "type": "Industry/Company",
+      "relationship": "Industry-sponsored Centre of Excellence, Technology collaboration"
+    }
+  ]
+}

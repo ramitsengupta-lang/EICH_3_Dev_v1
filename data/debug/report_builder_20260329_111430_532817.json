@@ -1,0 +1,183 @@
+{
+  "header": {
+    "institution_name": "Loyola College, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "naac_grade": "A++"
+  },
+  "eich_score_summary": {
+    "eich_score": 73.43,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 42.24,
+    "rating": "A",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_interpretation": "Moderate Institution"
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "The Governing Body",
+    "governing_committee_type": "Committee",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito 4, 00193 Rome, Italy",
+    "institutions_operated": [
+      "Georgetown University",
+      "Pontifical Gregorian University",
+      "Ateneo de Manila University",
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru"
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Current Principal"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Current Secretary & Correspondent"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College Society manages LIBA; Rev. Dr. C. Joe Arun, S.J. is Director of LIBA and a member of the Governing Body of Loyola College of Education"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College of Education (LCE), Chennai",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College Society manages LCE; Rev. Fr. V. Sahararaj, S.J. is from Loyola College, Chennai and a member of LCE's Governing Body; Rev. Dr. J. Antony Robinson, S.J. is Rector of Loyola College, Chennai and listed as Rector for Loyola College of Education"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology (LICET), Chennai",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College Society manages LICET; Rev. Fr. Justine Yasappan Emmanuel, SJ is Director of LICET and a member of the Governing Body of Loyola College of Education"
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "is managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "was founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "holds accreditation from",
+      "target": "NAAC (A++ Grade)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "has been granted",
+      "target": "Autonomous Status"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Loyola College, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "UGC",
+    "main_programs": [
+      "Physics",
+      "Chemistry",
+      "Commerce",
+      "English",
+      "Computer Science"
+    ]
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 70.0,
+    "median_salary_lpa": 5.88,
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Amazon"
+    ]
+  },
+  "banking_opportunity": {
+    "salary_accounts": {
+      "placement_rate": 70.0,
+      "median_salary_lpa": 5.88,
+      "potential_value": "Medium"
+    }
+  },
+  "institution_network": [
+    {
+      "name": "University of Antwerp",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Siena",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    },
+    {
+      "name": "University of Dayton",
+      "type": "University",
+      "relationship": "Academic and Research Collaboration (MoU)"
+    }
+  ],
+  "report_accuracy": {
+    "overall_accuracy_percent": 95.45
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "header": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  "eich_score_summary": {
+    "eich_score": 83.53,
+    "gatekeeper_status": "AA",
+    "financial_strength_score": 77.04,
+    "outcome_strength_score": 77.52,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "High student intake indicating strong demand",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "institution_profile": {
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "website": "https://www.loyolacollege.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 90.0,
+    "median_salary_lpa": 5.88,
+    "top_recruiters": [
+      "KPMG",
+      "Amazon",
+      "Deloitte",
+      "Infosys",
+      "Wipro"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governing_body": {
+    "entity_name": "Loyola College Society",
+    "entity_type": "Society",
+    "year_established": 1952,
+    "registered_address": "Beschi Illam, Dindigul Road, Madurai - 625 001, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Palayamkottai",
+      "Arul Anandar College, Karumathur",
+      "Loyola Institute of Technology, Chennai"
+    ]
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "experience": "15+ years",
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary",
+      "experience": "15+ years",
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. A. Louis Arockiaraj, S.J.",
+      "designation": "Principal",
+      "experience": "15+ years",
+      "email": "principal@loyolacollege.edu"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "University of Malaya",
+      "relationship": "International Collaboration (MoU)"
+    },
+    {
+      "name": "University of Bordeaux",
+      "relationship": "International Collaboration (MoU)"
+    },
+    {
+      "name": "University of Würzburg",
+      "relationship": "International Collaboration (MoU)"
+    }
+  ],
+  "banking_opportunity_indicators": {
+    "salary_accounts": {
+      "placement_rate": 90.0,
+      "median_salary_lpa": 5.88,
+      "potential_value": "High"
+    }
+  },
+  "highlights": [
+    "Strong placement performance",
+    "Healthy median salary levels",
+    "Top-tier NAAC accreditation",
+    "Financial strength derived via proxy model"
+  ]
+}

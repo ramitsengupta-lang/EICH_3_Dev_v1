@@ -1,0 +1,151 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Physics",
+      "B.A. English",
+      "B.Com.",
+      "M.Sc. Chemistry",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Jesuit Provincialate, 28, Nageswara Road, Nungambakkam, Chennai - 600 034",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Kolkata",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "Loyola Institute of Business Administration (LIBA), Chennai",
+      "St. Xavier's College, Mumbai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 90,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Cognizant",
+      "Accenture",
+      "Amazon"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "25+ years",
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayagam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": "25+ years",
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": "25+ years",
+      "email": "secretary@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration",
+      "type": "Business School",
+      "relationship": "Sister Institution",
+      "evidence": {
+        "governing_body_match": "Loyola College Society",
+        "kmp_matches": [],
+        "source": "Loyola College Society manages Loyola College, LIBA, LCE, and LICET."
+      }
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "College of Education",
+      "relationship": "Sister Institution",
+      "evidence": {
+        "governing_body_match": "Loyola College Society",
+        "kmp_matches": [],
+        "source": "Loyola College Society manages Loyola College, LIBA, LCE, and LICET."
+      }
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology",
+      "type": "Engineering College",
+      "relationship": "Sister Institution",
+      "evidence": {
+        "governing_body_match": "Loyola College Society",
+        "kmp_matches": [],
+        "source": "Loyola College Society manages Loyola College, LIBA, LCE, and LICET."
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "located in state",
+      "target": "Tamil Nadu"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "located in country",
+      "target": "India"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliating University"
+    },
+    {
+      "name": "University of Mainz",
+      "type": "University",
+      "relationship": "International Collaboration (Student Exchange, Faculty Exchange, Research)"
+    },
+    {
+      "name": "University of Bordeaux",
+      "type": "University",
+      "relationship": "International Collaboration (Student Exchange, Faculty Exchange, Research)"
+    }
+  ]
+}

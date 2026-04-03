@@ -1,0 +1,48 @@
+{
+  "snapshot_id": "7b5e8700-8feb-4fd6-ad8f-c10dd576884e",
+  "institution_name": "PSG College of Technology",
+  "city": "Coimbatore",
+  "metadata": {
+    "extraction_version": "unknown",
+    "scoring_version": "score-v1",
+    "model_version": "unknown",
+    "timestamp": "2026-04-03T14:21:52.491572+00:00"
+  },
+  "features": {
+    "placement_rate_overall": {
+      "value": 90.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "median_salary_overall": {
+      "value": 8.5,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "revenue": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "margins": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "sanctioned_intake_total": {
+      "value": 2190.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "naac_grade": {
+      "value": "A++",
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "city": {
+      "value": "Coimbatore",
+      "state": "observed",
+      "confidence": 1.0
+    }
+  }
+}

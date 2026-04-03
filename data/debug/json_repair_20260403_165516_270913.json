@@ -1,0 +1,208 @@
+{
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.srmist.edu.in",
+    "affiliating_university": "Deemed University (UGC recognized)",
+    "year_of_establishment": 1985,
+    "sanctioned_intake_total": 10010,
+    "naac_grade": "A++",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Tech",
+      "MBBS",
+      "MBA",
+      "B.Sc",
+      "M.Tech"
+    ]
+  },
+  "governing_body": {
+    "name": "SRM Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1985,
+    "registered_address": "SRM Nagar, Kattankulathur, Chengalpattu District, Tamil Nadu 603203, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM University, AP",
+      "SRM Medical College Hospital and Research Centre",
+      "Valliammai Engineering College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Dr. T.R. Paarivendhar",
+        "designation": "Founder Chancellor, Founder and Managing Trustee",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. Ravi Pachamuthu",
+        "designation": "Pro-Chancellor (Administration), Chairman (SRM Group)",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. P. Sathyanarayanan",
+        "designation": "Pro-Chancellor (Academics), Life Trustee",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. C. Muthamizhchelvan",
+        "designation": "Vice Chancellor, Chairman (Board & Advisors)",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. R. Shivakumar",
+        "designation": "Chairman – SRM Ramapuram & Trichy Campus",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 81.0,
+    "median_salary_overall": 6.68,
+    "top_recruiters": [
+      "Microsoft",
+      "Google",
+      "Amazon",
+      "TCS",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Founder Chancellor",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. P. Sathyanarayanan",
+      "designation": "President",
+      "relationship_to_institution": "President",
+      "experience": "20+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Vice-Chancellor",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "SRM Group of Institutions",
+      "type": "Educational Group",
+      "relationship": "Parent Organization"
+    },
+    {
+      "name": "SRM University - AP (Andhra Pradesh)",
+      "type": "University",
+      "relationship": "Sister University"
+    },
+    {
+      "name": "SRM University - Haryana",
+      "type": "University",
+      "relationship": "Sister University"
+    },
+    {
+      "name": "SRM University - Sikkim",
+      "type": "University",
+      "relationship": "Sister University"
+    },
+    {
+      "name": "SRM Dental College, Ramapuram",
+      "type": "College",
+      "relationship": "Associated College"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is a type of",
+      "target": "Deemed University"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is located in",
+      "target": "Chennai, Tamil Nadu, India"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "founded by",
+      "target": "T. R. Pachamuthu"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is part of",
+      "target": "SRM Group"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has a main campus in",
+      "target": "Kattankulathur"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "type": "Academic Institution",
+      "relationship": "Joint Research Program, Faculty Exchange, Student Exchange"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "type": "Academic Institution",
+      "relationship": "Joint Research Program, Faculty Exchange, Student Exchange"
+    },
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "type": "Industry",
+      "relationship": "Innovation Lab, Academic Interface Programme, Research Collaboration"
+    },
+    {
+      "name": "King's College London",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program"
+    }
+  ]
+}

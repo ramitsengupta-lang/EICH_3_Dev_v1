@@ -1,0 +1,179 @@
+{
+  "header": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu"
+  },
+  "eich_score_summary": {
+    "eich_score": 88.33,
+    "gatekeeper_status": "AA",
+    "financial_strength_score": 85,
+    "outcome_strength_score": 82.8,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "institution_profile": {
+    "naac_grade": "A++",
+    "affiliating_university": "Anna University",
+    "website": "https://www.psgtech.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 90.0,
+    "median_salary_lpa": 7.2,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "TCS",
+      "Bosch"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governing_body": {
+    "entity_name": "PSG & Sons' Charities Trust",
+    "entity_type": "Trust",
+    "year_established": 1926,
+    "registered_address": "PSG & Sons' Charities, Post Box No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Chairman, Managing Trustee, PSG & Sons' Charities",
+        "confidence_score": 0.9125,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal, Ex-Officio/Member Secretary",
+        "confidence_score": 0.8775,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "G. R. Karthikeyan",
+        "designation": "Governing Body Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Sashi Shekhar Mohanty",
+        "designation": "Governing Body Member / Management, Representing Industry",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Nurni N Viswanathan",
+        "designation": "Governing Body Member / Management, Representing Educationist",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "trustee_display": [
+      "L. Gopalakrishnan (Chairman, Managing Trustee, PSG & Sons' Charities)\nConfidence: 91%\nSource: official_website",
+      "Dr. K. Prakasan (Principal, Ex-Officio/Member Secretary)\nConfidence: 88%\nSource: official_website",
+      "G. R. Karthikeyan (Governing Body Member / Management)\nConfidence: 80%\nSource: official_website",
+      "Sashi Shekhar Mohanty (Governing Body Member / Management, Representing Industry)\nConfidence: 80%\nSource: official_website",
+      "Nurni N Viswanathan (Governing Body Member / Management, Representing Educationist)\nConfidence: 80%\nSource: official_website"
+    ]
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Shri. L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "rm_role": "Gatekeeper",
+      "score": 5
+    },
+    {
+      "name": "Shri. G.R. Karthikeyan",
+      "designation": "Trustee",
+      "rm_role": "Gatekeeper",
+      "score": 5
+    },
+    {
+      "name": "Shri. R. Rudramoorthy",
+      "designation": "Principal",
+      "rm_role": "Decision Maker",
+      "score": 3
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Bosch",
+      "relationship": "Centre of Excellence, collaboration for skill development and research"
+    },
+    {
+      "name": "Siemens",
+      "relationship": "Centre of Excellence, collaboration for skill development and research"
+    },
+    {
+      "name": "General Electric (GE)",
+      "relationship": "Centre of Excellence, collaboration for skill development and research"
+    },
+    {
+      "name": "FANUC",
+      "relationship": "Centre of Excellence, collaboration for skill development and research"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Accounts",
+      "description": "Placement 90.0% and salary ₹7.2 LPA",
+      "potential_value": "High",
+      "priority_rank": 1
+    },
+    {
+      "indicator_type": "Vendor Ecosystem",
+      "description": "9 ecosystem links",
+      "potential_value": "Medium",
+      "priority_rank": 2
+    }
+  ],
+  "highlights": [
+    "Strong placement performance",
+    "Healthy median salary levels",
+    "Top-tier NAAC accreditation",
+    "Financial strength derived via proxy model"
+  ]
+}

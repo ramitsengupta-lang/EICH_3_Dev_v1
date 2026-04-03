@@ -494,8 +494,8 @@ font-size:30px;
 <h1>{{ header.institution_name }}</h1>
 
 <div class="meta">
-Location: {{ header.city }}, {{ header.state }}, {{ header.country }} |
-Report Date: {{ header.report_date }}
+Location: {{ header.city }}, {{ header.state }}, {{ header.country or "India" }} |
+Report Date: {{ header.report_date or "No data" }}
 </div>
 
 </div>
@@ -550,7 +550,7 @@ Report Date: {{ header.report_date }}
 
 <tr>
 <td>{{ trustee.name }}</td>
-<td>{{ trustee.role }}</td>
+<td>{{ trustee.role or trustee.designation or "Trustee" }}</td>
 </tr>
 
 {% endfor %}
@@ -593,8 +593,8 @@ Report Date: {{ header.report_date }}
 </div>
 
 <div class="card">
-<div class="card-title">Gatekeeper Status</div>
-<div class="card-value">{{ eich_score_summary.gatekeeper_status }}</div>
+<div class="card-title">Rating</div>
+<div class="card-value">{{ eich_score_summary.rating or eich_score_summary.gatekeeper_status }}</div>
 </div>
 
 </div>
@@ -668,9 +668,9 @@ Outcome score includes inferred support because reported salary data was missing
 
 <tr>
 <td>{{ person.name }}</td>
-<td>{{ person.designation }}</td>
-<td>{{ person.experience }}</td>
-<td>{{ person.email }}</td>
+<td>{{ person.designation or person.rm_role or "No data" }}</td>
+<td>{{ person.experience or "No data" }}</td>
+<td>{{ person.email or "No data" }}</td>
 </tr>
 
 {% endfor %}
@@ -704,16 +704,22 @@ Outcome score includes inferred support because reported salary data was missing
 </div>
 <div class="confidence-badge {{ entity.confidence_tier or 'low' }}">
 {{ (entity.confidence_tier or 'low')|capitalize }} Confidence
-{% if entity.confidence is defined %}{{ "%.2f"|format(entity.confidence) }}{% endif %}
+{% if entity.confidence_score is defined %}{{ "%.2f"|format(entity.confidence_score) }}{% elif entity.confidence is defined %}{{ "%.2f"|format(entity.confidence) }}{% endif %}
 </div>
 </div>
 <div class="entity-relationship">{{ entity.relationship }}</div>
-{% if entity.evidence is defined and (entity.evidence.governing_body_match or entity.evidence.kmp_matches or entity.evidence.source) %}
+{% if entity.evidence is defined and entity.evidence %}
 <div class="entity-evidence">
 <strong>Evidence:</strong>
-{% if entity.evidence.governing_body_match %} Governing body: {{ entity.evidence.governing_body_match }}.{% endif %}
-{% if entity.evidence.kmp_matches %} Shared KMP: {{ entity.evidence.kmp_matches|join(", ") }}.{% endif %}
-{% if entity.evidence.source %} Source: {{ entity.evidence.source }}.{% endif %}
+{% if entity.evidence is string %}
+ {{ entity.evidence }}
+{% else %}
+<ul>
+{% for evidence_line in entity.evidence %}
+<li>{{ evidence_line }}</li>
+{% endfor %}
+</ul>
+{% endif %}
 </div>
 {% endif %}
 {% if entity.verification_needed %}
@@ -722,7 +728,42 @@ Outcome score includes inferred support because reported salary data was missing
 </div>
 {% endfor %}
 </div>
-{% else %}
+{% endif %}
+
+{% if associated_entities_fallback %}
+<div class="associated-entities">
+{% for entity in associated_entities_fallback %}
+<div class="entity-card low" tabindex="0">
+<div class="entity-card-header">
+<div class="entity-title">
+<div class="entity-name">{{ entity.name }}</div>
+<div class="entity-type">{{ entity.type }}</div>
+</div>
+<div class="confidence-badge low">
+Fallback
+{% if entity.confidence_score is defined %}{{ "%.2f"|format(entity.confidence_score) }}{% endif %}
+</div>
+</div>
+<div class="entity-relationship">{{ entity.relationship }}</div>
+{% if entity.disclosure %}
+<div class="entity-verification">{{ entity.disclosure }}</div>
+{% endif %}
+{% if entity.evidence %}
+<div class="entity-evidence">
+<strong>Evidence retained for manual review:</strong>
+<ul>
+{% for evidence_line in entity.evidence %}
+<li>{{ evidence_line }}</li>
+{% endfor %}
+</ul>
+</div>
+{% endif %}
+</div>
+{% endfor %}
+</div>
+{% endif %}
+
+{% if not associated_entities and not associated_entities_fallback %}
 <div class="entity-empty-state">
 <div class="entity-empty-title">No confirmed/probable associated entities found in this run.</div>
 <div class="entity-empty-text">Next actions: rerun extraction, verify governing-body aliases, review KMP spellings.</div>
@@ -766,6 +807,12 @@ Outcome score includes inferred support because reported salary data was missing
 
 {% endfor %}
 
+{% if not relationship_map %}
+<tr>
+<td colspan="3">No relationship map data available</td>
+</tr>
+{% endif %}
+
 </table>
 
 </div>
@@ -797,7 +844,7 @@ Outcome score includes inferred support because reported salary data was missing
 
 <tr>
 <th>Sanctioned Intake</th>
-<td>{{ institution_profile.sanctioned_intake_total }}</td>
+<td>{{ institution_profile.sanctioned_intake_total or "No data" }}</td>
 </tr>
 
 <tr>
@@ -826,7 +873,7 @@ Outcome score includes inferred support because reported salary data was missing
 
 <tr>
 <td>Placement Rate</td>
-<td>{{ outcome_strength.placement_rate_percent }}%</td>
+<td>{% if outcome_strength.placement_rate_percent is not none and outcome_strength.placement_rate_percent != "" %}{{ outcome_strength.placement_rate_percent }}%{% else %}No data{% endif %}</td>
 </tr>
 
 <tr>
@@ -846,7 +893,7 @@ No data
 <tr>
 <td>Higher Studies</td>
 <td>
-{% if outcome_strength.higher_studies_percent is not none %}
+{% if outcome_strength.higher_studies_percent is not none and outcome_strength.higher_studies_percent != "" %}
 {{ outcome_strength.higher_studies_percent }}%
 {% else %}
 No data
@@ -886,24 +933,33 @@ No data
 
 <div class="opportunity">
 
+
 <table>
-
 <tr>
-<th>Indicator Type</th>
-<th>Description</th>
-<th>Potential Value</th>
+    <th>Priority</th>
+    <th>Type</th>
+    <th>Signal</th>
+    <th>Priority Level</th>
 </tr>
-
-{% for indicator in banking_opportunity_indicators %}
-
+{% for opp in banking_opportunity_indicators %}
 <tr>
-<td>{{ indicator.indicator_type }}</td>
-<td>{{ indicator.description }}</td>
-<td>{{ indicator.potential_value }}</td>
+    <td><strong>{{ loop.index }}</strong></td>
+    <td>{{ opp.type }}</td>
+    <td>
+        {{ opp.signal }}
+        <p><strong>Estimated Value:</strong> <span style="color:#2e7d32; font-weight:600;">{{ opp.estimated_value }}</span></p>
+    </td>
+    <td>
+        {% if opp.priority == "HIGH" %}
+            <span class="badge high" style="color:#166534; font-weight:bold;">High</span>
+        {% elif opp.priority == "MEDIUM" %}
+            <span class="badge medium" style="color:#b26a00; font-weight:bold;">Medium</span>
+        {% else %}
+            <span class="badge low" style="color:#a94442; opacity:0.8;">Low</span>
+        {% endif %}
+    </td>
 </tr>
-
 {% endfor %}
-
 </table>
 
 </div>

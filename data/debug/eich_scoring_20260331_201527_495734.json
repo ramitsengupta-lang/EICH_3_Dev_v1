@@ -1,0 +1,20 @@
+{
+  "final_score": 69.79,
+  "rating": "A",
+  "financial_strength_score": 57.58,
+  "outcome_strength_score": 79.8,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Strong placement performance",
+    "Financial strength estimated using proxy model",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.0,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "7434644e-3c58-42ae-958f-c922bd280590",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\psg_college_of_technology_coimbatore_20260331_144527_478552.json"
+}

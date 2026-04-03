@@ -1,0 +1,171 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "English",
+      "Physics",
+      "Commerce",
+      "Computer Science",
+      "Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Committee",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Curia Generalizia della Compagnia di Gesù, Borgo Santo Spirito 4, 00193 Roma, Italy",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru",
+      "Xavier School of Management (XLRI), Jamshedpur"
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 90.0,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "Accenture",
+      "Cognizant",
+      "Amazon",
+      "Wipro",
+      "TCS"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of Loyola College, Chennai",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent of Loyola College, Chennai",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of Loyola College, Chennai",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "established by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "offers",
+      "target": "undergraduate and postgraduate programs"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "known for",
+      "target": "arts and science education"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Mainz",
+      "type": "University",
+      "relationship": "International Academic Collaboration"
+    },
+    {
+      "name": "University of Rouen",
+      "type": "University",
+      "relationship": "International Academic Collaboration"
+    },
+    {
+      "name": "University of Marywood",
+      "type": "University",
+      "relationship": "International Academic Collaboration"
+    },
+    {
+      "name": "University of St. Joseph, Macau",
+      "type": "University",
+      "relationship": "International Academic Collaboration"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

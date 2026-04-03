@@ -1,0 +1,141 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": 2900,
+    "regulatory_body": "UGC",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.A. Economics",
+      "B.Com.",
+      "M.Sc. Physics",
+      "M.A. English"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Loyola Provincialate, 10, Sterling Road, Nungambakkam, Chennai - 600 034, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "St. Xavier's College, Kolkata",
+      "Loyola College of Social Sciences, Thiruvananthapuram",
+      "St. Xavier's College, Mumbai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 75.0,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "Amazon",
+      "Cognizant",
+      "Deloitte",
+      "Infosys",
+      "Wipro"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "25+ years",
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary",
+      "experience": "25+ years",
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": "25+ years",
+      "email": "rector@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration",
+      "type": "Educational Institution",
+      "relationship": "Managed by the same governing body (Loyola College Society)"
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "Educational Institution",
+      "relationship": "Managed by the same governing body (Loyola College Society)"
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology",
+      "type": "Educational Institution",
+      "relationship": "Managed by the same governing body (Loyola College Society)"
+    },
+    {
+      "name": "Society of Jesus",
+      "type": "Religious Organization",
+      "relationship": "Manages the governing body (Loyola College Society) of Loyola College"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "was established in",
+      "target": "1925"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic Collaboration (MoU)"
+    },
+    {
+      "name": "University of Applied Sciences, Wuerzburg-Schweinfurt",
+      "type": "University",
+      "relationship": "Academic Collaboration (MoU)"
+    }
+  ]
+}

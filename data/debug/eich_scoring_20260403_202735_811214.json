@@ -1,0 +1,20 @@
+{
+  "final_score": 81.14,
+  "rating": "AA",
+  "financial_strength_score": 82.0,
+  "outcome_strength_score": 70.2,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "direct",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Strong placement performance",
+    "Strong financial strength indicators",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.0,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "6a86454b-5553-4725-8210-b1f8fa321c20",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\rajagiri_college_of_social_sciences_cochin_20260403_145735_810062.json"
+}

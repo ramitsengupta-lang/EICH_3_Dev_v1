@@ -1,0 +1,19 @@
+{
+  "final_score": 73.37,
+  "rating": "A",
+  "financial_strength_score": 85,
+  "outcome_strength_score": 42.1,
+  "outcome_source": "inferred",
+  "salary_estimated": 26.315,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Financial strength estimated using proxy model",
+    "Strong financial strength indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "ca5a906e-fd59-4519-be7e-2ec022f409f3",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\stella_maris_college_(autonomous)_chennai_20260325_153505_709631.json"
+}

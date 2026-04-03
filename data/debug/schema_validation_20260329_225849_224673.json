@@ -1,0 +1,255 @@
+{
+  "institution_profile": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.psgtech.edu",
+    "affiliating_university": "Anna University",
+    "year_of_establishment": 1951.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "AICTE, UGC",
+    "main_programs": [
+      "B.E. Computer Science and Engineering",
+      "B.E. Mechanical Engineering",
+      "B.E. Electronics and Communication Engineering",
+      "B.Tech. Information Technology",
+      "Master of Business Administration (MBA)"
+    ]
+  },
+  "governing_body": {
+    "name": "PSG & Sons' Charities Trust",
+    "type": "Trust",
+    "governing_committee_name": "Governing Council",
+    "governing_committee_type": "Council",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "year_established": 1926,
+    "registered_address": "P.B. No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities and Chairman, Governing Council, PSG College of Technology",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal and Ex-Officio/Member Secretary, Governing Council, PSG College of Technology",
+        "confidence_score": 0.865,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "G. R. Karthikeyan",
+        "designation": "Governing Body Member / Management",
+        "confidence_score": 0.77,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.8
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Sashi Shekhar Mohanty",
+        "designation": "Governing Body Member / Management (Representing Industry)",
+        "confidence_score": 0.77,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.8
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Prof. Nurni N Viswanathan",
+        "designation": "Governing Body Member / Management (Representing Educationist)",
+        "confidence_score": 0.77,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.8
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "raw_name": "PSG & Sons' Charities Trust",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 85.0,
+    "median_salary_overall": 7.5,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "TCS",
+      "Infosys"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "relationship_to_institution": "Managing Trustee",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "35+ years",
+      "email": "principal@psgtech.ac.in"
+    },
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": "35+ years",
+      "email": "secretary@psgtech.ac.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "PSG & Sons' Charities Trust",
+      "type": "Trust",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "PSG Industrial Institute",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "PSG College of Arts and Science",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "PSG Institute of Medical Sciences & Research",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "PSG Institute of Management",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "PSG College of Technology",
+      "relationship": "affiliated with",
+      "target": "Anna University"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "approved by",
+      "target": "All India Council for Technical Education (AICTE)"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "accredited by",
+      "target": "National Board of Accreditation (NBA)"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "has Memorandum of Understanding with",
+      "target": "Tata Consultancy Services (TCS)"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "has Memorandum of Understanding with",
+      "target": "Infosys"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "L&T (Larsen & Toubro)",
+      "type": "Industry",
+      "relationship": "Advanced Skill Training Centre collaboration"
+    },
+    {
+      "name": "Bosch Rexroth",
+      "type": "Industry",
+      "relationship": "Centre of Excellence in Automation Technologies"
+    },
+    {
+      "name": "Siemens",
+      "type": "Industry",
+      "relationship": "Centre of Excellence"
+    },
+    {
+      "name": "University of Toledo, USA",
+      "type": "Academic / International",
+      "relationship": "Student exchange, faculty exchange, joint research, dual degree programs"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

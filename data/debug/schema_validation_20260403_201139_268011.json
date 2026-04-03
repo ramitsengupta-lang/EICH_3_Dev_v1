@@ -1,0 +1,257 @@
+{
+  "institution_profile": {
+    "institution_name": "Dwarkadas J. Sanghvi College of Engineering",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "website": "https://www.djsce.ac.in/",
+    "affiliating_university": "University of Mumbai",
+    "year_of_establishment": 1994,
+    "sanctioned_intake_total": 1440,
+    "naac_grade": "A",
+    "regulatory_body": "AICTE",
+    "main_programs": [
+      "Computer Engineering",
+      "Information Technology",
+      "Electronics Engineering",
+      "Mechanical Engineering",
+      "Artificial Intelligence and Data Science"
+    ]
+  },
+  "governing_body": {
+    "name": "Shri Vile Parle Kelavani Mandal (SVKM)",
+    "type": "Trust",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Mumbai, Maharashtra, India",
+    "year_established": 1934,
+    "registered_address": "NMIMS New Building, 1st Floor, V. L. Mehta Road, Vile Parle (W), Mumbai – 400 056, Maharashtra, India.",
+    "institutions_operated": [
+      "Narsee Monjee Institute of Management Studies (NMIMS)",
+      "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce and Economics",
+      "N.M. College of Commerce and Economics",
+      "Dwarkadas J. Sanghvi College of Engineering",
+      "Usha Pravin Gandhi College of Arts, Science and Commerce"
+    ],
+    "key_trustees": [
+      {
+        "name": "Shri. Amrish R. Patel",
+        "designation": "Chairman",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. Hari Vasudevan",
+        "designation": "Member Secretary",
+        "confidence_score": 0.865,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Shri. Bharat M. Sanghvi",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Shri. Jayant P. Gandhi",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Shri Nayan Patel",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "raw_name": "Shri Vile Parle Kelavani Mandal (SVKM)",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 57.78,
+    "median_salary_overall": 10.4,
+    "top_recruiters": [
+      "Amazon",
+      "Google",
+      "JP Morgan",
+      "Microsoft",
+      "Infosys"
+    ],
+    "placement_rate_percent": 57.78,
+    "median_salary_lpa": 10.4
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. Hari Vasudevan",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "30+ years",
+      "email": "principal@djsce.ac.in"
+    },
+    {
+      "name": "Shri. P. M. Sanghvi",
+      "designation": "Hon. Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Shri. J. V. Sanghvi",
+      "designation": "President",
+      "relationship_to_institution": "President",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is affiliated to",
+      "target": "University of Mumbai"
+    },
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is approved by",
+      "target": "AICTE"
+    },
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is recognized by",
+      "target": "DTE, Government of Maharashtra"
+    },
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is managed by",
+      "target": "Shri Vile Parle Kelavani Mandal (SVKM)"
+    },
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "TCS (Tata Consultancy Services)",
+      "type": "Industry",
+      "relationship": "Faculty development, student internships, and projects"
+    },
+    {
+      "name": "Infosys",
+      "type": "Industry",
+      "relationship": "Campus connect program, faculty training, and student skill development"
+    },
+    {
+      "name": "NVIDIA",
+      "type": "Industry",
+      "relationship": "AI/ML related training and research"
+    },
+    {
+      "name": "Cisco",
+      "type": "Industry",
+      "relationship": "Networking academy program"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "Mithibai College of Arts",
+      "type": "College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Narsee Monjee College of Commerce and Economics",
+      "type": "College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Shri Bhagubhai Mafatlal Polytechnic",
+      "type": "Polytechnic",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "SVKM's NMIMS",
+      "type": "Deemed-to-be-University",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Jitendra Chauhan College of Law",
+      "type": "College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    }
+  ],
+  "banking_opportunity_indicators": []
+}

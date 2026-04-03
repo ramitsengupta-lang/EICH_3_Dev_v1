@@ -1,0 +1,14 @@
+{
+  "cached_at": "2026-04-03T11:52:37.247129+00:00",
+  "normalized_institute_name": "christ university",
+  "normalized_city": "Bengaluru",
+  "result": {
+    "valid": true,
+    "reason_code": "verified",
+    "user_message": "Institute verified. Scan is ready.",
+    "canonical_institute_name": "Christ University",
+    "matched_city": "Bengaluru",
+    "confidence": 1.0,
+    "cache_hit": false
+  }
+}

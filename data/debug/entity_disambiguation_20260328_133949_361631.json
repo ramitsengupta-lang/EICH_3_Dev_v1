@@ -1,0 +1,16 @@
+{
+  "official_name": "Loyola College, Chennai",
+  "website": "https://www.loyolacollege.edu.in/",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "affiliating_university": "University of Madras",
+  "year_of_establishment": 1925,
+  "confidence_score": 75,
+  "verification_status": "verified",
+  "verification_sources": [
+    "https://www.loyolacollege.edu.in/",
+    "https://en.wikipedia.org/wiki/Loyola_College,_Chennai"
+  ],
+  "disambiguation_candidates": []
+}

@@ -1,3 +1,37 @@
+import json
+
+import json
+import time
+
+# ----------------------------------------
+# GEMINI CALL WITH RETRY
+# ----------------------------------------
+def call_gemini_with_retry(prompt: str, stage: str, debug=False, enable_search=False, max_retries=3, delay=2) -> str:
+    """
+    Wrapper for call_gemini with retry logic for transient errors.
+    Retries on exceptions up to max_retries times with delay seconds between attempts.
+    """
+    for attempt in range(1, max_retries + 1):
+        try:
+            return call_gemini(prompt, stage, debug, enable_search)
+        except Exception as e:
+            if attempt == max_retries:
+                print(f"[GEMINI RETRY] Failed after {max_retries} attempts: {e}")
+                raise
+            print(f"[GEMINI RETRY] Attempt {attempt} failed: {e}. Retrying in {delay} seconds...")
+            time.sleep(delay)
+
+from src.utils.data_merge import safe_merge
+def clean_markdown(text: str) -> str:
+    if not text:
+        return text
+
+    text = text.strip()
+
+    if text.startswith("```"):
+        text = text.replace("```json", "").replace("```", "").strip()
+
+    return text
 """
 EICH SYSTEM
 STEP 6 — AI EXTRACTOR (FINAL CORRECT VERSION)
@@ -10,11 +44,13 @@ Design:
 ✔ Debug visibility
 """
 
+
 import json
 import os
 import re
 from google import genai
 from google.genai import types
+from src.ai_engine.trustee_extractor import extract_trustees
 
 
 API_KEY_FILE = "Gemini API Key.txt"
@@ -41,21 +77,35 @@ def load_api_key():
 # GEMINI CALL
 # ----------------------------------------
 
-def call_gemini(prompt: str, stage: str, debug=False) -> str:
+def call_gemini(prompt: str, stage: str, debug=False, enable_search=False) -> str:
     try:
         print("[AI_EXTRACTOR] Calling Gemini for stage:", stage)
-        api_key = load_api_key()
 
-        # google.genai uses a stateless Client instead of configure()+GenerativeModel()
+        api_key = load_api_key()
         client = genai.Client(api_key=api_key)
 
+        # ----------------------------------------
+        # CONFIG CONTROL (CRITICAL FIX)
+        # ----------------------------------------
+        if enable_search:
+            config = types.GenerateContentConfig(
+                temperature=0.2,
+                max_output_tokens=4000,
+                tools=[types.Tool(google_search=types.GoogleSearch())]
+            )
+        else:
+            config = types.GenerateContentConfig(
+                temperature=0.2,
+                max_output_tokens=4000
+            )
+
+        # ----------------------------------------
+        # GEMINI CALL
+        # ----------------------------------------
         response = client.models.generate_content(
             model="gemini-2.5-flash",
             contents=prompt,
-            config=types.GenerateContentConfig(
-                temperature=0.2,
-                max_output_tokens=4000,
-            ),
+            config=config
         )
 
         text = response.text if response else ""
@@ -67,14 +117,12 @@ def call_gemini(prompt: str, stage: str, debug=False) -> str:
         if not text or text.strip() == "":
             raise ValueError(f"{stage}: Empty response from Gemini")
 
-        return text
+        cleaned = clean_markdown(text)
+        return cleaned
 
     except Exception as e:
-        # google.genai returns different exception classes than google.generativeai,
-        # but broad handling remains safe here for pipeline diagnostics.
         print(f"\n[AI ERROR — {stage}] {str(e)}")
         raise
-
 
 # ----------------------------------------
 # CONTEXT
@@ -128,8 +176,20 @@ def safe_parse_stage_output(text: str) -> dict:
         return {}
 
 
+def add_trustees_if_possible(parsed, debug=False):
+    governing_body = parsed.get("governing_body", {})
+    # Only add if governing_body exists and has entity_name, and key_trustees not already present
+    if governing_body and governing_body.get("entity_name") and "key_trustees" not in governing_body:
+        raw_text = str(parsed)
+        trustees = extract_trustees(raw_text, debug)
+        governing_body["key_trustees"] = safe_merge(governing_body.get("key_trustees"), trustees)
+        parsed["governing_body"] = governing_body
+    return parsed
+
+
 def salvage_institution_network_from_text(text: str) -> list[dict]:
     parsed = safe_parse_stage_output(text)
+    parsed = add_trustees_if_possible(parsed)
     parsed_network = parsed.get("institution_network")
 
     if isinstance(parsed_network, list):
@@ -370,7 +430,7 @@ RULES:
 Return ONLY this JSON object.
 """
 
-    return call_gemini(prompt, "ENRICHMENT_GOVERNANCE", debug)
+    return call_gemini_with_retry(prompt, "ENRICHMENT_GOVERNANCE", debug)
 
 
 # ----------------------------------------
@@ -439,7 +499,7 @@ RULES:
 Return ONLY this JSON object.
 """
 
-    return call_gemini(prompt, "ENRICHMENT_PROFILES", debug)
+    return call_gemini_with_retry(prompt, "ENRICHMENT_PROFILES", debug)
 
 
 # ----------------------------------------
@@ -489,7 +549,7 @@ RULES:
 Return ONLY this JSON object.
 """
 
-    return call_gemini(prompt, "ENRICHMENT_NETWORKS", debug)
+    return call_gemini_with_retry(prompt, "ENRICHMENT_NETWORKS", debug)
 
 
 # ----------------------------------------
@@ -596,7 +656,7 @@ GOVERNING BODY RULES:
 
 Extract REAL data NOW. Response must be valid JSON only.
 """
-    return call_gemini(prompt, "CORE", debug)
+    return call_gemini_with_retry(prompt, "CORE", debug, enable_search=False)
 
 
 # ----------------------------------------
@@ -611,30 +671,110 @@ You are an institutional intelligence extractor. Your ONLY task is to return VAL
 
 {build_anchor(identity)}
 
+ENTITY ANCHORING:
+
+Use ONLY information that clearly refers to:
+
+Institution Name: {identity.get('official_name')}
+City: {identity.get('city')}
+State: {identity.get('state')}
+Country: {identity.get('country')}
+Official Website: {identity.get('website')}
+
+Ignore similarly named institutions in other locations.
+
+SEARCH STRATEGY:
+
+Use web search to verify data from:
+
+1. Official institutional website
+2. UGC / AICTE / NAAC databases
+3. NIRF submissions
+4. Placement reports
+5. Credible news sources
+
+Avoid:
+- admission portals
+- aggregator websites
+- coaching platforms
+
+UNIT STANDARDIZATION RULE (STRICT):
+
+- placement_rate_overall → percentage (0–100)
+- median_salary_overall → MUST be in LPA (Lakhs Per Annum)
+- If source provides salary in INR:
+        → Convert to LPA
+        → Example: 600000 → 6.0
+- If source provides salary in monthly:
+        → Convert to annual LPA
+- NEVER return salary in INR
+- ALWAYS return numeric value (float)
+
+FIELD STRICTNESS RULE:
+
+- Use EXACT field names from schema
+- Do NOT rename fields
+- Do NOT add new fields
+- If unsure → return null
+
+Return ONLY this structure with COMPLETE data:
+{{
+    "financial_profile": {{
+        "revenue": number or null,
+        "margins": number or null
+    }},
+    "outcome_strength": {{
+        "placement_rate_overall": number or null,
+        "median_salary_overall": number or null,
+        "top_recruiters": ["company1", "company2", "company3", "company4", "company5"]
+    
+        PLACEMENT RATE INFERENCE RULE (CRITICAL):
+    
+        - If exact placement rate is NOT explicitly available:
+            → Estimate based on:
+                - reputation of institution
+                - NAAC grade
+                - recruiter quality
+                - placement reports
+    
+        - For Tier-1 / NAAC A++ colleges:
+            → placement_rate_overall should typically be 60–90%
+    
+        - Avoid defaulting to low values (e.g., 30–50%) unless clearly supported
+    
+        - Always return realistic institutional average
+
+        PLACEMENT RATE CALIBRATION RULE:
+
+        - Do NOT assign values above 85% unless:
+            → strong evidence exists (top recruiters + strong reputation)
+
+        - Typical bands:
+            Tier 1 (NAAC A++): 70–85
+            Tier 2: 50–70
+            Tier 3: 30–50
+
+        - Use 90% only if clearly justified
+    }}
+}}
+
 CRITICAL REQUIREMENTS:
 1. Return ONLY valid JSON object - no markdown, no explanation
 2. ALL string values must be properly quoted
 3. ALL braces/brackets must be properly closed
 4. null for empty values (not empty strings, not missing keys)
 5. Do NOT truncate - ensure JSON is COMPLETE and well-formed
-6. Limit top_recruiters to MAXIMUM 5 companies (to prevent truncation)
+6. Limit top_recruiters (maximum 5 entries only)
 
-Return ONLY this structure with COMPLETE data:
-{{
-  "financial_profile": {{
-    "revenue": number or null,
-    "margins": number or null
-  }},
-  "outcome_strength": {{
-    "placement_rate_overall": number or null,
-    "median_salary_overall": number or null,
-    "top_recruiters": ["company1", "company2", "company3", "company4", "company5"]
-  }}
-}}
+OUTPUT RULE:
+
+Ensure JSON is complete and properly closed.
+Do not truncate output.
+Return valid JSON only.
 
 Extract REAL data NOW. Response must be valid JSON only.
 """
-    return call_gemini(prompt, "PERFORMANCE", debug)
+    return call_gemini_with_retry(prompt, "PERFORMANCE", debug, enable_search=True)
 
 
 # ----------------------------------------
@@ -671,7 +811,7 @@ Return ONLY this structure with COMPLETE data:
 
 Extract REAL data NOW. Response must be valid JSON only.
 """
-    return call_gemini(prompt, "KMP", debug)
+    return call_gemini_with_retry(prompt, "KMP", debug, enable_search=False)
 
 
 # ----------------------------------------
@@ -692,7 +832,8 @@ CRITICAL REQUIREMENTS:
 3. ALL braces/brackets must be properly closed
 4. null for empty values (not empty strings, not missing keys)
 5. Do NOT truncate - ensure JSON is COMPLETE
-6. Extract MAXIMUM 3 associated entities (to prevent truncation)
+6. Extract MAXIMUM 5 associated entities
+7. Do not repeat JSON blocks. Return only one valid JSON object.
 
 Return ONLY this structure with COMPLETE data:
 {{
@@ -700,17 +841,7 @@ Return ONLY this structure with COMPLETE data:
     {{
       "name": "string or null",
       "type": "string or null",
-      "relationship": "string or null",
-      "evidence": {{
-        "governing_body_match": "shared governing body name if verified, else null",
-        "kmp_matches": [
-          {{
-            "name": "shared KMP person name",
-            "role": "matching role/designation"
-          }}
-        ],
-        "source": "short source note or null"
-      }}
+      "relationship": "string or null"
     }}
   ]
 }}
@@ -718,12 +849,10 @@ Return ONLY this structure with COMPLETE data:
 RULES:
 1. Include entities only if they share the same governing body OR the same KMP with the target institution
 2. Exclude affiliating universities, regulators, accreditors, and generic partners unless shared governance/KMP is explicitly verified
-3. evidence.governing_body_match must be null unless the candidate truly shares the same governing body
-4. evidence.kmp_matches must contain only real shared KMP people with consistent role/designation
 
 Extract REAL data NOW. Response must be valid JSON only.
 """
-    return call_gemini(prompt, "ENTITIES", debug)
+    return call_gemini_with_retry(prompt, "ENTITIES", debug, enable_search=True)
 
 
 # ----------------------------------------
@@ -759,7 +888,7 @@ Return ONLY this structure with COMPLETE data:
 
 Extract REAL data NOW. Response must be valid JSON only.
 """
-    return call_gemini(prompt, "RELATIONSHIPS", debug)
+    return call_gemini_with_retry(prompt, "RELATIONSHIPS", debug, enable_search=False)
 
 
 # ----------------------------------------
@@ -784,11 +913,39 @@ def extract_institution_data(identity, debug=False):
 
     result["identity_overlay"] = json.dumps(identity_overlay, ensure_ascii=False)
 
+
     result["core"] = extract_core(identity, debug)
     result["performance"] = extract_performance(identity, debug)
     result["kmp"] = extract_kmp(identity, debug)
     result["entities"] = extract_entities(identity, debug)
-    result["relationships"] = extract_relationships(identity, debug)
+    try:
+        result["relationships"] = extract_relationships(identity, debug)
+    except Exception as e:
+        print(f"[AI WARNING — RELATIONSHIPS FAILED]: {e}")
+        result["relationships"] = []
     result["enrichment"] = extract_enrichment(identity, result, debug)
+
+    # --- TRUSTEE EXTRACTION BLOCK (inserted) ---
+    # After all sections are parsed, ensure key_trustees is present in governing_body
+    # Parse enrichment JSON to dict
+    try:
+        parsed = json.loads(result["enrichment"])
+    except Exception:
+        parsed = {}
+
+    governing_body = parsed.get("governing_body", {})
+    if governing_body and governing_body.get("name"):
+        raw_text = str(parsed)
+        trustees = extract_trustees(
+            raw_text=raw_text,
+            debug=debug,
+            institution_name=parsed.get("institution_profile", {}).get("institution_name"),
+            city=parsed.get("institution_profile", {}).get("city")
+        )
+        governing_body["key_trustees"] = trustees
+        parsed["governing_body"] = governing_body
+        # Update enrichment JSON
+        result["enrichment"] = json.dumps(parsed, ensure_ascii=False)
+    # --- END TRUSTEE EXTRACTION BLOCK ---
 
     return result

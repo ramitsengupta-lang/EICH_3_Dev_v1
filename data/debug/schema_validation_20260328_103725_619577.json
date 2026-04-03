@@ -1,0 +1,140 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com. General",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Curia Generalizia della Compagnia di Gesù, Borgo Santo Spirito 4, 00193 Roma, Italy",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "Georgetown University"
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 52.89,
+    "median_salary_overall": 413698.63,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Key Managerial Personnel",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    }
+  ],
+  "name": "Loyola Institute of Business Administration",
+  "type": "Business School",
+  "relationship": "Constituent Institution",
+  "evidence": {
+    "governing_body_match": "Society of Jesus (Jesuits)",
+    "kmp_matches": [],
+    "source": "LIBA website (liba.edu) and Loyola College website (loyolacollege.edu)"
+  },
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "located in",
+      "target": "Tamil Nadu"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "located in",
+      "target": "India"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "established in",
+      "target": "1925"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "French Government",
+      "type": "Government",
+      "relationship": "Memorandum of Understanding for promotion of French language and culture"
+    },
+    {
+      "name": "University of Antwerp",
+      "type": "University",
+      "relationship": "Student Exchange Programme, Faculty Exchange Programme"
+    },
+    {
+      "name": "University of Würzburg",
+      "type": "University",
+      "relationship": "Student Exchange Programme, Faculty Exchange Programme"
+    },
+    {
+      "name": "University of Paris",
+      "type": "University",
+      "relationship": "Student Exchange Programme, Faculty Exchange Programme"
+    }
+  ],
+  "associated_entities": [],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

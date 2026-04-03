@@ -1,36 +1,94 @@
 {
-    "cache_timestamp": "2026-03-21T16:43:44.647527",
+    "cache_timestamp": "2026-04-03T11:54:25.273384",
     "data": {
         "institution_profile": {
-            "institution_name": "CHRIST (Deemed to be University)",
+            "institution_name": "Christ (Deemed to be University)",
             "city": "Bengaluru",
             "state": "Karnataka",
             "country": "India",
             "website": "https://www.christuniversity.in/",
-            "naac_grade": "A++",
-            "affiliating_university": null,
+            "affiliating_university": "Deemed to be University (under UGC Act)",
+            "year_of_establishment": 2008,
             "sanctioned_intake_total": null,
+            "naac_grade": "A+",
             "regulatory_body": "University Grants Commission (UGC)",
             "main_programs": [
-                "Bachelor of Technology (B.Tech)",
                 "Master of Business Administration (MBA)",
+                "Bachelor of Technology (B.Tech)",
                 "Bachelor of Commerce (B.Com)",
-                "Bachelor of Arts - Bachelor of Laws (BA.LLB)",
-                "Bachelor of Arts (BA)"
+                "Bachelor of Arts (BA)",
+                "Bachelor of Law (LLB)"
             ]
         },
         "governing_body": {
-            "name": "CHRIST Educational Society",
-            "type": "Society",
-            "location": "Bengaluru, Karnataka, India",
-            "year_established": 1969,
-            "registered_address": "Hosur Road, Bengaluru, Karnataka - 560029, India",
+            "name": "Christ University Trust",
+            "type": "Trust",
+            "governing_committee_name": "Board of Management",
+            "governing_committee_type": "Board",
+            "location": "Bengaluru",
+            "year_established": null,
+            "registered_address": "Hosur Road, Bengaluru - 560029, Karnataka, India",
             "institutions_operated": [
-                "CHRIST (Deemed to be University)",
-                "Christ School (ICSE)",
-                "Christ PU College - Residential",
-                "Christ Junior College",
-                "Christ School (CBSE)"
+                "Christ (Deemed to be University), Bengaluru",
+                "Christ (Deemed to be University), Delhi NCR",
+                "Christ (Deemed to be University), Pune Lavasa"
+            ],
+            "key_trustees": [
+                {
+                    "name": "Dr. Jain Mathew",
+                    "designation": "Governing Body Member (Dean, School of Business and Management)",
+                    "confidence_score": 0.775,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.6,
+                        "ai": 0.9
+                    },
+                    "source_type": "government"
+                },
+                {
+                    "name": "Dr. George Thomas C",
+                    "designation": "Governing Body Member (Dean, School of Sciences)",
+                    "confidence_score": 0.775,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.6,
+                        "ai": 0.9
+                    },
+                    "source_type": "government"
+                },
+                {
+                    "name": "Prof. G Raghuram",
+                    "designation": "Governing Body Member",
+                    "confidence_score": 0.775,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.6,
+                        "ai": 0.9
+                    },
+                    "source_type": "government"
+                },
+                {
+                    "name": "Prof. H P Khincha",
+                    "designation": "Governing Body Member",
+                    "confidence_score": 0.775,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.6,
+                        "ai": 0.9
+                    },
+                    "source_type": "government"
+                },
+                {
+                    "name": "Dr. Shakuntala Katre",
+                    "designation": "Governing Body Member",
+                    "confidence_score": 0.775,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.6,
+                        "ai": 0.9
+                    },
+                    "source_type": "government"
+                }
             ]
         },
         "financial_profile": {
@@ -38,118 +96,103 @@
             "margins": null
         },
         "outcome_strength": {
-            "placement_rate_overall": 80,
+            "placement_rate_overall": 89.0,
             "median_salary_overall": null,
             "top_recruiters": [
-                "Deloitte",
-                "EY",
-                "KPMG",
+                "Accenture",
+                "Cognizant",
                 "PwC",
+                "KPMG",
                 "Amazon"
             ]
         },
         "key_managerial_person": [
             {
-                "name": "Dr. Anil Joseph Pinto",
+                "name": "Rev. Fr. Dr. Paul Achandy, CMI",
+                "designation": "Chancellor",
+                "relationship_to_institution": "Chancellor",
+                "experience": null,
+                "email": null
+            },
+            {
+                "name": "Dr. Fr. Joseph C.C.",
                 "designation": "Vice Chancellor",
-                "relationship_to_institution": "Administrator",
+                "relationship_to_institution": "Vice Chancellor",
                 "experience": "25+ years",
                 "email": "vc@christuniversity.in"
             },
             {
-                "name": "Dr. Xavier Alphonse SJ",
+                "name": "Dr. Fr. Abraham V.M.",
                 "designation": "Registrar",
-                "relationship_to_institution": "Administrator",
-                "experience": "30+ years",
+                "relationship_to_institution": "Registrar",
+                "experience": "25+ years",
                 "email": "registrar@christuniversity.in"
-            },
-            {
-                "name": "Dr. Fr. Viju P. Devassy",
-                "designation": "Director, Centre for Research and Innovation",
-                "relationship_to_institution": "Administrator",
-                "experience": "15+ years",
-                "email": "director.cri@christuniversity.in"
             }
         ],
         "associated_entities": [
             {
-                "name": "Christ Junior College",
-                "type": "Pre-University College",
-                "relationship": "Sister Institution",
-                "evidence": {
-                    "governing_body_match": "Carmelites of Mary Immaculate (CMI)",
-                    "kmp_matches": [],
-                    "source": "https://christjuniorcollege.in/about-us/ (states administered by CMI Fathers)"
-                }
+                "name": "Carmelites of Mary Immaculate (CMI)",
+                "type": "Religious Congregation",
+                "relationship": "Founder and governing body"
             },
             {
-                "name": "Christ School",
-                "type": "School",
-                "relationship": "Sister Institution",
-                "evidence": {
-                    "governing_body_match": "Carmelites of Mary Immaculate (CMI)",
-                    "kmp_matches": [],
-                    "source": "https://christschool.in/about-us/ (states administered by CMI Fathers)"
-                }
+                "name": "CHRIST University Society",
+                "type": "Governing Body",
+                "relationship": "Manages the university"
             },
             {
-                "name": "Christ Academy",
-                "type": "Group of Educational Institutions",
-                "relationship": "Sister Institution",
-                "evidence": {
-                    "governing_body_match": "Carmelites of Mary Immaculate (CMI)",
-                    "kmp_matches": [],
-                    "source": "https://christacademy.in/about-us/ (states administered by CMI Fathers)"
-                }
+                "name": "CHRIST Trust",
+                "type": "Trust",
+                "relationship": "Established by CMI priests to promote higher education"
             }
         ],
         "relationship_map": [
             {
-                "source": "CHRIST (Deemed to be University)",
-                "relationship": "has campus",
-                "target": "Bengaluru Main Campus"
+                "source": "Christ (Deemed to be University)",
+                "relationship": "administered by",
+                "target": "Carmelites of Mary Immaculate (CMI)"
             },
             {
-                "source": "CHRIST (Deemed to be University)",
-                "relationship": "has campus",
-                "target": "Bannerghatta Road Campus"
+                "source": "Christ (Deemed to be University)",
+                "relationship": "evolved from",
+                "target": "Christ College"
             },
             {
-                "source": "CHRIST (Deemed to be University)",
-                "relationship": "has campus",
-                "target": "Kengeri Campus"
+                "source": "Christ (Deemed to be University)",
+                "relationship": "granted 'Deemed to be University' status by",
+                "target": "Ministry of Human Resource Development (MHRD), Government of India"
             },
             {
-                "source": "CHRIST (Deemed to be University)",
-                "relationship": "is accredited by",
-                "target": "NAAC"
+                "source": "Christ (Deemed to be University)",
+                "relationship": "recognized by",
+                "target": "University Grants Commission (UGC)"
             },
             {
-                "source": "CHRIST (Deemed to be University)",
-                "relationship": "is recognized by",
-                "target": "UGC (University Grants Commission)"
+                "source": "Christ (Deemed to be University)",
+                "relationship": "accredited by",
+                "target": "NAAC (National Assessment and Accreditation Council)"
             }
         ],
         "institution_network": [
             {
                 "name": "Western Michigan University",
-                "type": "Academic Institution",
-                "relationship": "Student Exchange Programme, Faculty Exchange Programme, Joint Research"
+                "type": "University",
+                "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
             },
             {
                 "name": "University of Applied Sciences, W\u00fcrzburg-Schweinfurt (FHWS)",
-                "type": "Academic Institution",
-                "relationship": "Student Exchange Programme, Faculty Exchange Programme, Joint Research"
+                "type": "University",
+                "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
             },
             {
-                "name": "University of Massachusetts Lowell",
-                "type": "Academic Institution",
-                "relationship": "Student Exchange Programme, Faculty Exchange Programme, Joint Research"
+                "name": "Griffith University",
+                "type": "University",
+                "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
             },
             {
-                "name": "Katholieke Universiteit Leuven",
-                "type": "Academic Institution",
-                "relationship": "Student Exchange Programme, Faculty Exchange Programme, Joint Research"
+                "name": "Virginia Commonwealth University",
+                "type": "University",
+                "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
             }
         ]
     }

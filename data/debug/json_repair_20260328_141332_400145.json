@@ -1,0 +1,160 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com.",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "The Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Provincialate, Madurai Province, Society of Jesus, 212, K.K. Nagar, Madurai - 625 020, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "Arul Anandar College, Karumathur, Madurai",
+      "St. Xavier's College, Palayamkottai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 0.75,
+    "median_salary_overall": 360000,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "HCL"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Head of academic and administrative functions",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. A. Louis Arockiaraj, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of the Jesuit community and spiritual guide",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Administrative and financial oversight",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration",
+      "type": "Business School",
+      "relationship": "Sister institution",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Chennai Province)",
+        "kmp_matches": [
+          {
+            "name": "Rev. Dr. A. Thomas, S.J.",
+            "role": "Rector (Loyola College) / President (LIBA)"
+          }
+        ],
+        "source": "Loyola College and LIBA official websites"
+      }
+    },
+    {
+      "name": "Loyola School, Chennai",
+      "type": "K-12 School",
+      "relationship": "Sister institution",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Chennai Province)",
+        "kmp_matches": [],
+        "source": "Loyola School, Chennai official website"
+      }
+    },
+    {
+      "name": "St. Joseph's College of Arts and Science, Cuddalore",
+      "type": "Arts and Science College",
+      "relationship": "Sister institution",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Chennai Province)",
+        "kmp_matches": [],
+        "source": "St. Joseph's College of Arts and Science, Cuddalore official website"
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Society of Jesus (Jesuits)",
+      "relationship": "founded",
+      "target": "Loyola College"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Jesuit Higher Education Network",
+      "type": "Educational Network",
+      "relationship": "Affiliation/Founding Body"
+    },
+    {
+      "name": "University of Bordeaux",
+      "type": "University",
+      "relationship": "Academic Collaboration/Research Partnership"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic Collaboration/Student Exchange"
+    },
+    {
+      "name": "St. Joseph's College of Arts & Science, Cuddalore",
+      "type": "College",
+      "relationship": "Academic Collaboration/Sister Institution"
+    }
+  ]
+}

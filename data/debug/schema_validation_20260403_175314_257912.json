@@ -1,0 +1,257 @@
+{
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.srmist.edu.in",
+    "affiliating_university": "SRM Institute of Science and Technology (Deemed University)",
+    "year_of_establishment": 1985,
+    "sanctioned_intake_total": null,
+    "naac_grade": "A++",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Tech",
+      "MBBS",
+      "MBA",
+      "B.Sc",
+      "M.Sc"
+    ]
+  },
+  "governing_body": {
+    "name": "SRM Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1985,
+    "registered_address": "No. 3, Veerasamy Street, West Mambalam, Chennai - 600033, Tamil Nadu, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM Medical College Hospital and Research Centre",
+      "SRM Dental College",
+      "SRM College of Pharmacy",
+      "SRM Arts and Science College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Dr. T. R. Paarivendhar",
+        "designation": "Founder Chancellor, Managing Trustee",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. Ravi Pachamuthu",
+        "designation": "Chairman (SRM Group), Pro-Chancellor (Administration)",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. P. Sathyanarayanan",
+        "designation": "Vice-Chairman, Pro-Chancellor (Academics)",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Mrs. P. Eswari",
+        "designation": "Life Trustee",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Thiru. P. Ravi",
+        "designation": "Life Trustee",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      }
+    ],
+    "raw_name": "SRM Educational Trust",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": 26760000000.0,
+    "margins": 26.5
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 63.0,
+    "median_salary_overall": 6.0,
+    "top_recruiters": [
+      "Microsoft",
+      "Google",
+      "Amazon",
+      "Infosys",
+      "Deloitte"
+    ],
+    "placement_rate_percent": 63.0,
+    "median_salary_lpa": 6.0
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Founder and head of the institution",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Chief academic and administrative officer",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    },
+    {
+      "name": "Dr. N. Sethuraman",
+      "designation": "Registrar",
+      "relationship_to_institution": "Chief administrative officer",
+      "experience": "30+ years",
+      "email": "registrar@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is a type of",
+      "target": "Deemed University"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has main campus in",
+      "target": "Kattankulathur, Chennai"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is part of",
+      "target": "SRM Group"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of California, Berkeley",
+      "type": "University",
+      "relationship": "Academic Collaboration (Study Abroad, Research, Faculty Exchange)"
+    },
+    {
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "type": "University",
+      "relationship": "Academic/Research Collaboration (Research, Faculty Exchange)"
+    },
+    {
+      "name": "CERN",
+      "type": "Research Organization",
+      "relationship": "Research Collaboration"
+    },
+    {
+      "name": "Indian Space Research Organisation (ISRO)",
+      "type": "Government Research Organization",
+      "relationship": "Research Collaboration"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "SRM Group of Institutions",
+      "type": "Educational Group",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Valliammai Society",
+      "type": "Educational Society/Trust",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "SRM Institute of Medical and Technical Research",
+      "type": "Charitable Society/Trust",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "SRM University-AP",
+      "type": "Deemed University",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "SRM University, Sonepat",
+      "type": "University",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    }
+  ],
+  "banking_opportunity_indicators": []
+}

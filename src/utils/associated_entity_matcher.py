@@ -65,22 +65,39 @@ ORG_ALIAS_MAP = {
 
 PERSON_ALIAS_MAP = {}
 
+SOURCE_TYPE_HINTS = {
+    "government": ("ugc", "naac", "nirf", "government", "ministry", "ugc filing", "gazette"),
+    "website": ("official website", "official websites", "website", ".edu", ".ac.in", ".edu.in"),
+    "official": ("official source", "official listing", "official record"),
+    "ai": ("ai", "model", "assistant"),
+}
+
+STRONG_SOURCE_TYPES = {"government", "website", "official"}
+
 
 def _collapse_spaces(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
-def derive_confidence_tier(confidence) -> str:
+def _clamp_score(value, default=0.0) -> float:
     try:
-        value = float(confidence)
+        return max(0.0, min(1.0, float(value)))
     except (TypeError, ValueError):
-        value = 0.5
+        return default
+
+
+def derive_confidence_tier(confidence) -> str:
+    value = _clamp_score(confidence, default=0.5)
 
     if value >= 0.80:
         return "high"
     if value >= 0.60:
         return "medium"
     return "low"
+
+
+def has_strong_source_type(source_type: str) -> bool:
+    return str(source_type or "").strip().lower() in STRONG_SOURCE_TYPES
 
 
 def normalize_org_name(name) -> str:
@@ -126,6 +143,23 @@ def normalize_role(role) -> str:
             return canonical
 
     return value
+
+
+def _dedupe_strings(values: list[str]) -> list[str]:
+    deduped = []
+    seen = set()
+
+    for value in values:
+        if not isinstance(value, str):
+            continue
+        normalized = _collapse_spaces(value)
+        key = normalized.casefold()
+        if not normalized or key in seen:
+            continue
+        seen.add(key)
+        deduped.append(normalized)
+
+    return deduped
 
 
 def _normalize_kmp_entries(kmp_list: list[dict]) -> list[dict]:
@@ -283,26 +317,142 @@ def _governing_body_matches(target_name: str, candidate_name: str) -> bool:
     return False
 
 
+def _infer_source_type(candidate: dict, source_note: str | None) -> str:
+    raw_source_type = candidate.get("source_type")
+    if isinstance(raw_source_type, str) and raw_source_type.strip():
+        normalized = raw_source_type.strip().lower().replace("-", "_").replace(" ", "_")
+        if normalized in {"official_website", "website", "gov", "government", "official", "ai"}:
+            return normalized.replace("official_website", "website")
+        return normalized
+
+    text = (source_note or "").casefold()
+    for source_type, hints in SOURCE_TYPE_HINTS.items():
+        if any(hint in text for hint in hints):
+            return source_type
+
+    return "unknown"
+
+
+def _build_evidence_lines(
+    governing_body_match_name,
+    kmp_matches: list[str],
+    source_note: str | None,
+    source_type: str,
+) -> list[str]:
+    lines = []
+
+    if governing_body_match_name:
+        lines.append(f"Shared governing body verified: {governing_body_match_name}.")
+    if kmp_matches:
+        lines.append(f"Shared KMP matches: {', '.join(kmp_matches)}.")
+    if source_note:
+        lines.append(f"Evidence source: {source_note}.")
+    elif source_type != "unknown":
+        lines.append(f"Evidence source type: {source_type}.")
+
+    return _dedupe_strings(lines)
+
+
+def _score_source_confidence(source_type: str, evidence_lines: list[str], governing_body_match: bool) -> float:
+    if source_type == "government":
+        return 0.9
+    if source_type == "website":
+        return 0.85
+    if source_type == "official":
+        return 0.8
+    if source_type == "ai":
+        return 0.55
+    if governing_body_match and evidence_lines:
+        return 0.6
+    if evidence_lines:
+        return 0.45
+    return 0.2
+
+
+def _score_role_confidence(governing_body_match: bool, kmp_matches: list[str]) -> float:
+    if governing_body_match and kmp_matches:
+        return 0.95
+    if kmp_matches:
+        return 0.85
+    if governing_body_match:
+        return 0.75
+    return 0.35
+
+
+def _score_ai_confidence(candidate: dict, governing_body_match: bool, kmp_matches: list[str]) -> float:
+    for key in ["confidence_score", "confidence"]:
+        if key in candidate:
+            return _clamp_score(candidate.get(key), default=0.5)
+
+    if governing_body_match and kmp_matches:
+        return 0.85
+    if governing_body_match or kmp_matches:
+        return 0.7
+    return 0.4
+
+
+def _score_confidence_breakdown(
+    candidate: dict,
+    governing_body_match: bool,
+    kmp_matches: list[str],
+    source_type: str,
+    evidence_lines: list[str],
+) -> dict:
+    return {
+        "source": round(_score_source_confidence(source_type, evidence_lines, governing_body_match), 3),
+        "role": round(_score_role_confidence(governing_body_match, kmp_matches), 3),
+        "ai": round(_score_ai_confidence(candidate, governing_body_match, kmp_matches), 3),
+    }
+
+
+def _compute_total_confidence(confidence_breakdown: dict) -> float:
+    return round(
+        (confidence_breakdown["source"] * 0.45)
+        + (confidence_breakdown["role"] * 0.35)
+        + (confidence_breakdown["ai"] * 0.20),
+        3,
+    )
+
+
 def _build_entity_payload(
     candidate: dict,
     relationship: str,
-    confidence: float,
     governing_body_match_name,
     kmp_matches: list[str],
     verification_needed: bool,
+    source_type: str | None = None,
+    confidence_breakdown: dict | None = None,
+    evidence_lines: list[str] | None = None,
 ) -> dict:
+    source_note = _extract_source(candidate)
+    normalized_source_type = source_type or _infer_source_type(candidate, source_note)
+    normalized_evidence = evidence_lines or _build_evidence_lines(
+        governing_body_match_name,
+        kmp_matches,
+        source_note,
+        normalized_source_type,
+    )
+    breakdown = confidence_breakdown or _score_confidence_breakdown(
+        candidate,
+        bool(governing_body_match_name),
+        kmp_matches,
+        normalized_source_type,
+        normalized_evidence,
+    )
+    confidence_score = _compute_total_confidence(breakdown)
+
     return {
         "name": candidate.get("name", "").strip(),
         "type": candidate.get("type", "").strip(),
         "relationship": relationship,
-        "confidence": max(0.0, min(1.0, float(confidence))),
-        "confidence_tier": derive_confidence_tier(confidence),
+        "confidence_score": confidence_score,
+        "confidence": confidence_score,
+        "confidence_tier": derive_confidence_tier(confidence_score),
+        "confidence_breakdown": breakdown,
+        "source_type": normalized_source_type,
+        "evidence": normalized_evidence,
         "verification_needed": verification_needed,
-        "evidence": {
-            "governing_body_match": governing_body_match_name,
-            "kmp_matches": kmp_matches,
-            "source": _extract_source(candidate),
-        },
+        "inclusion_status": "fallback" if verification_needed else "validated",
     }
 
 
@@ -332,10 +482,18 @@ def _fallback_associated_entities(
             _build_entity_payload(
                 candidate=candidate,
                 relationship="Exploratory Lead",
-                confidence=0.5,
                 governing_body_match_name=None,
                 kmp_matches=[],
                 verification_needed=True,
+                source_type="unverified",
+                confidence_breakdown={
+                    "source": 0.2,
+                    "role": 0.35,
+                    "ai": 0.4,
+                },
+                evidence_lines=[
+                    "Exploratory lead only; no shared governing body or shared KMP evidence was validated.",
+                ],
             )
         )
 
@@ -386,38 +544,33 @@ def filter_associated_entities(data: dict) -> list[dict]:
         if not governing_body_match and not kmp_matches:
             continue
 
-        normalized_type = normalize_org_name(candidate_type)
+        normalized_type = candidate_type.strip().casefold()
         if normalized_type in GATEKEEPER_ENTITY_TYPES and not (governing_body_match or kmp_matches):
             continue
 
-        confidence = 0.0
-        if governing_body_match:
-            confidence += 0.6
-        if kmp_matches:
-            confidence += 0.4
-        confidence = min(1.0, confidence)
-        if kmp_matches and not governing_body_match:
-            confidence = max(confidence, 0.6)
-
-        if confidence < 0.6:
-            continue
-
         relationship = _build_relationship(governing_body_match, kmp_matches)
-        filtered.append(
-            _build_entity_payload(
-                candidate=candidate,
-                relationship=relationship,
-                confidence=confidence,
-                governing_body_match_name=(
-                    raw_candidate_gb or data.get("governing_body", {}).get("name")
-                    if governing_body_match else None
-                ),
-                kmp_matches=kmp_matches,
-                verification_needed=False,
-            )
+        entity_payload = _build_entity_payload(
+            candidate=candidate,
+            relationship=relationship,
+            governing_body_match_name=(
+                raw_candidate_gb or data.get("governing_body", {}).get("name")
+                if governing_body_match else None
+            ),
+            kmp_matches=kmp_matches,
+            verification_needed=False,
         )
+        entity_payload["verification_needed"] = (
+            entity_payload["confidence_score"] < 0.7
+            or not has_strong_source_type(entity_payload["source_type"])
+        )
+        entity_payload["inclusion_status"] = (
+            "fallback" if entity_payload["verification_needed"] else "validated"
+        )
+        filtered.append(entity_payload)
 
-    filtered.sort(key=lambda item: (-item.get("confidence", 0), item.get("name", "")))
+    filtered.sort(
+        key=lambda item: (-item.get("confidence_score", 0), item.get("name", ""))
+    )
     filtered = filtered[:10]
 
     if filtered:

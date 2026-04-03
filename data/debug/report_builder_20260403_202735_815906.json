@@ -1,0 +1,418 @@
+{
+  "institution_profile": {
+    "institution_name": "Rajagiri College of Social Sciences",
+    "city": "Cochin",
+    "state": "Kerala",
+    "country": "India",
+    "website": "https://www.rcss.rajagiri.edu",
+    "affiliating_university": "Mahatma Gandhi University",
+    "year_of_establishment": 1955,
+    "sanctioned_intake_total": 1740,
+    "naac_grade": "A++",
+    "regulatory_body": "UGC",
+    "main_programs": [
+      "Master of Social Work (MSW)",
+      "Master of Business Administration (MBA)",
+      "Master of Computer Applications (MCA)",
+      "B.Sc. Psychology",
+      "B.Com. Professional"
+    ]
+  },
+  "financial_profile": {
+    "revenue": 713300000.0,
+    "margins": 20.0
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 77.0,
+    "median_salary_overall": 6.0,
+    "top_recruiters": [
+      "Deloitte",
+      "EY",
+      "KPMG",
+      "TCS",
+      "Federal Bank"
+    ],
+    "placement_rate_percent": 77.0,
+    "median_salary_lpa": 6.0
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. Binoy Joseph",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "25+ years",
+      "email": "binoyjoseph@rajagiri.edu"
+    },
+    {
+      "name": "Rev. Fr. Dr. Jose Kuriedath CMI",
+      "designation": "Manager",
+      "relationship_to_institution": "Manager",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. S. Sheela",
+      "designation": "Vice Principal",
+      "relationship_to_institution": "Vice Principal",
+      "experience": "27+ years",
+      "email": "sheela@rajagiri.edu"
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "established by",
+      "target": "Carmelites of Mary Immaculate (CMI)"
+    },
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "established in",
+      "target": "1955"
+    },
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "affiliated to",
+      "target": "Mahatma Gandhi University, Kottayam"
+    },
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "approved by",
+      "target": "All India Council for Technical Education (AICTE)"
+    }
+  ],
+  "governing_body": {
+    "name": "Carmelites of Mary Immaculate (CMI)",
+    "type": "Religious Order",
+    "governing_committee_name": null,
+    "governing_committee_type": null,
+    "year_established": 1831,
+    "registered_address": "CMI Generalate, Dharmaram College P.O., Bangalore - 560 029, Karnataka, India",
+    "institutions_operated": [
+      "Rajagiri School of Engineering & Technology",
+      "Rajagiri Business School",
+      "Christ University, Bangalore",
+      "Amala Institute of Medical Sciences",
+      "Dharmaram Vidya Kshetram"
+    ],
+    "key_trustees": [
+      {
+        "name": "Rev.Fr. Benny Nalkkara CMI",
+        "designation": "Chairman / Provincial, Sacred Heart CMI Province",
+        "confidence_score": 0.905,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "government",
+        "role": "Chairman / Provincial, Sacred Heart CMI Province"
+      },
+      {
+        "name": "Rev. Fr. Mathew Koikara CMI",
+        "designation": "Vicar Provincial and Pastoral Ministry",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Vicar Provincial and Pastoral Ministry"
+      },
+      {
+        "name": "Dr. Binoy Joseph",
+        "designation": "Associate Director",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Associate Director"
+      },
+      {
+        "name": "Prof. Arun A Elias",
+        "designation": "Dean & Director, RBS",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Dean & Director, RBS"
+      },
+      {
+        "name": "Rev. Fr (Dr) Saju MD CMI Ph.D",
+        "designation": "Principal & Ex-Officio Secretary",
+        "confidence_score": 0.87,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.8,
+          "ai": 1.0
+        },
+        "source_type": "government",
+        "role": "Principal & Ex-Officio Secretary"
+      }
+    ],
+    "raw_name": "Carmelites of Mary Immaculate (CMI)",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": [],
+    "entity_name": "Carmelites of Mary Immaculate (CMI)",
+    "entity_type": "Religious Order",
+    "trustee_display": [
+      "Rev.Fr. Benny Nalkkara CMI (Chairman / Provincial, Sacred Heart CMI Province)\nConfidence: 90%\nSource: government",
+      "Rev. Fr. Mathew Koikara CMI (Vicar Provincial and Pastoral Ministry)\nConfidence: 88%\nSource: government",
+      "Dr. Binoy Joseph (Associate Director)\nConfidence: 88%\nSource: government",
+      "Prof. Arun A Elias (Dean & Director, RBS)\nConfidence: 88%\nSource: government",
+      "Rev. Fr (Dr) Saju MD CMI Ph.D (Principal & Ex-Officio Secretary)\nConfidence: 87%\nSource: government"
+    ]
+  },
+  "institution_network": [
+    {
+      "name": "University of Applied Sciences, Würzburg-Schweinfurt (FHWS), Germany",
+      "relationship": "Student Exchange, Faculty Exchange, Joint Research, Dual Degree Programme (MBA)"
+    },
+    {
+      "name": "University of Applied Sciences, Emden/Leer, Germany",
+      "relationship": "Student Exchange, Faculty Exchange, Joint Research"
+    },
+    {
+      "name": "University of Boras, Sweden",
+      "relationship": "Student Exchange, Faculty Exchange, Joint Research"
+    },
+    {
+      "name": "University of Eastern Finland",
+      "relationship": "Student Exchange, Faculty Exchange, Joint Research"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "Carmelites of Mary Immaculate (CMI) congregation",
+      "type": "Religious Congregation",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "Sacred Heart Province, Cochin of the Carmelites of Mary Immaculate (CMI)",
+      "type": "Religious Province",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "Rajagiri Vidyapeetham",
+      "type": "Educational Group/Umbrella Organization",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "Rajagiri Centre for Business Studies (RCBS)",
+      "type": "Business School/Department",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "Rajagiri School of Engineering and Technology",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "type": "Salary Account Mandate",
+      "signal": "Estimated ~1339 students placed annually based on institutional scale with median salary ~₹6.0 LPA",
+      "estimated_value": "Estimated ₹80.3 Cr annual salary flow",
+      "priority": "HIGH",
+      "rank": 1,
+      "banking_angle": "Salary account capture, CASA float creation, and graduate cross-sell pipeline.",
+      "execution_step": "Engage the placement cell to secure a campus salary account mandate for graduating students.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Fee Collection",
+      "signal": "Estimated annual fee throughput from intake ~1740 and average fee ~₹2.0 lakh per student.",
+      "estimated_value": "Estimated ₹34.8 Cr annual fee collections",
+      "priority": "HIGH",
+      "rank": 2,
+      "banking_angle": "Collection accounts, payment gateway flows, and recurring institutional float.",
+      "execution_step": "Pitch an integrated fee collection stack with payment gateway and reconciliation controls.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "CASA Consolidation",
+      "signal": "Estimated CASA pool from salary account balances and institutional operating balances across the group.",
+      "estimated_value": "Estimated ₹32.1–48.1 Cr CASA potential across group entities",
+      "priority": "HIGH",
+      "rank": 3,
+      "banking_angle": "Operating balance capture through salary CASA and institutional current account balances.",
+      "execution_step": "Engage trust and finance leadership to centralize operating balances and salary-linked CASA flows.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate",
+        "institutional CASA base uses conservative fixed operating balance assumption of 20 Cr"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Loan Pipeline",
+      "signal": "Estimated lending base from ~1339 placed students, average ticket ~₹6 lakh, and conversion ~12%.",
+      "estimated_value": "Estimated ₹9.6–14.5 Cr annual retail loan potential",
+      "priority": "HIGH",
+      "rank": 4,
+      "banking_angle": "Graduate lending pipeline for education refinance, personal loans, and card cross-sell.",
+      "execution_step": "Build a pre-approved student lending program linked to final-year placement outcomes.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate",
+        "retail loan estimate uses average ticket of 6 lakh and conversion of 12%"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    }
+  ],
+  "entry_strategy": "Engage at trust level first, anchor centralized collection and CASA, then expand to education loan tie-ups",
+  "narrative": "Institution with NAAC A++ and scale (~1740) presents opportunity for education loan sourcing and institutional cash flow banking.\n\nPresence of governing trust and multiple entities enables centralized banking engagement including CASA consolidation and budgetary control solutions.",
+  "intelligence_disclosures": [],
+  "header": {
+    "institution_name": "Rajagiri College of Social Sciences",
+    "city": "Cochin",
+    "state": "Kerala",
+    "country": "India",
+    "report_date": "2026-04-03"
+  },
+  "eich_score_summary": {
+    "eich_score": 81.14,
+    "gatekeeper_status": null,
+    "rating": "AA",
+    "financial_strength_score": 82.0,
+    "outcome_strength_score": 70.2,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ],
+    "outcome_score_source": "reported"
+  },
+  "financial_strength": {
+    "model_used": "direct"
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. Binoy Joseph",
+      "designation": "Principal",
+      "experience": "25+ years",
+      "email": "binoyjoseph@rajagiri.edu",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "Dr. S. Sheela",
+      "designation": "Vice Principal",
+      "experience": "27+ years",
+      "email": "sheela@rajagiri.edu",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "Rev. Fr. Dr. Jose Kuriedath CMI",
+      "designation": "Manager",
+      "experience": null,
+      "email": null,
+      "rm_role": "Influencer",
+      "score": 1
+    }
+  ],
+  "associated_entities_disclosure": "Fallback entities remain visible for manual review but are excluded from the validated lead list."
+}

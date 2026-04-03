@@ -1,0 +1,156 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com.",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito 4, 00193 Rome, Italy",
+    "institutions_operated": [
+      "Georgetown University",
+      "Pontifical Gregorian University",
+      "St. Xavier's College, Kolkata",
+      "Ateneo de Manila University",
+      "Fordham University"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 57.5,
+    "median_salary_overall": 318182,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the institution",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary of the institution",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Sister institution (within the same campus and Jesuit network)",
+      "evidence": {
+        "governing_body_match": "Society of Jesus",
+        "kmp_matches": [],
+        "source": "Official websites of Loyola College, Chennai and LIBA"
+      }
+    },
+    {
+      "name": "St. Joseph's College, Tiruchirappalli",
+      "type": "Arts and Science College",
+      "relationship": "Sister institution (part of the same Jesuit educational network)",
+      "evidence": {
+        "governing_body_match": "Society of Jesus",
+        "kmp_matches": [],
+        "source": "Official websites of Loyola College, Chennai and St. Joseph's College, Tiruchirappalli"
+      }
+    },
+    {
+      "name": "Loyola College of Education, Chennai",
+      "type": "Education College",
+      "relationship": "Sister institution (part of the same Jesuit educational network)",
+      "evidence": {
+        "governing_body_match": "Society of Jesus",
+        "kmp_matches": [],
+        "source": "Official websites of Loyola College, Chennai and Loyola College of Education, Chennai"
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "established by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "holds accreditation grade",
+      "target": "A++"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Paris, France",
+      "type": "Academic Institution",
+      "relationship": "Student and Faculty Exchange, Research Collaboration"
+    },
+    {
+      "name": "Loyola University Chicago, USA",
+      "type": "Academic Institution",
+      "relationship": "Student and Faculty Exchange, Research Collaboration"
+    },
+    {
+      "name": "Sophia University, Japan",
+      "type": "Academic Institution",
+      "relationship": "Student and Faculty Exchange, Research Collaboration"
+    },
+    {
+      "name": "University of Antwerp, Belgium",
+      "type": "Academic Institution",
+      "relationship": "Student and Faculty Exchange, Research Collaboration"
+    }
+  ]
+}

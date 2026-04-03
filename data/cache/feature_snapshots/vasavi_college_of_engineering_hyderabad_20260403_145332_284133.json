@@ -1,0 +1,48 @@
+{
+  "snapshot_id": "4d5aedcd-f2d2-4e26-8345-d39c2f660177",
+  "institution_name": "Vasavi College of Engineering",
+  "city": "Hyderabad",
+  "metadata": {
+    "extraction_version": "unknown",
+    "scoring_version": "score-v1",
+    "model_version": "unknown",
+    "timestamp": "2026-04-03T14:53:32.283804+00:00"
+  },
+  "features": {
+    "placement_rate_overall": {
+      "value": 78.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "median_salary_overall": {
+      "value": 7.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "revenue": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "margins": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "sanctioned_intake_total": {
+      "value": 1392.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "naac_grade": {
+      "value": "A++",
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "city": {
+      "value": "Hyderabad",
+      "state": "observed",
+      "confidence": 1.0
+    }
+  }
+}

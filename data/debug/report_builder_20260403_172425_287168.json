@@ -1,0 +1,400 @@
+{
+  "institution_profile": {
+    "institution_name": "Christ (Deemed to be University)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "website": "https://www.christuniversity.in/",
+    "affiliating_university": "Deemed to be University (under UGC Act)",
+    "year_of_establishment": 2008,
+    "sanctioned_intake_total": "Not reported",
+    "naac_grade": "A+",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Master of Business Administration (MBA)",
+      "Bachelor of Technology (B.Tech)",
+      "Bachelor of Commerce (B.Com)",
+      "Bachelor of Arts (BA)",
+      "Bachelor of Law (LLB)"
+    ]
+  },
+  "governing_body": {
+    "name": "Christ University Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Bengaluru",
+    "year_established": null,
+    "registered_address": "Hosur Road, Bengaluru - 560029, Karnataka, India",
+    "institutions_operated": [
+      "Christ (Deemed to be University), Bengaluru",
+      "Christ (Deemed to be University), Delhi NCR",
+      "Christ (Deemed to be University), Pune Lavasa"
+    ],
+    "key_trustees": [
+      {
+        "name": "Dr. Jain Mathew",
+        "designation": "Governing Body Member (Dean, School of Business and Management)",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Governing Body Member (Dean, School of Business and Management)"
+      },
+      {
+        "name": "Dr. George Thomas C",
+        "designation": "Governing Body Member (Dean, School of Sciences)",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Governing Body Member (Dean, School of Sciences)"
+      },
+      {
+        "name": "Prof. G Raghuram",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Governing Body Member"
+      },
+      {
+        "name": "Prof. H P Khincha",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Governing Body Member"
+      },
+      {
+        "name": "Dr. Shakuntala Katre",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Governing Body Member"
+      }
+    ],
+    "raw_name": "Christ University Trust",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": [],
+    "entity_name": "Christ University Trust",
+    "entity_type": "Trust",
+    "trustee_display": [
+      "Dr. Jain Mathew (Governing Body Member (Dean, School of Business and Management))\nConfidence: 78%\nSource: government",
+      "Dr. George Thomas C (Governing Body Member (Dean, School of Sciences))\nConfidence: 78%\nSource: government",
+      "Prof. G Raghuram (Governing Body Member)\nConfidence: 78%\nSource: government",
+      "Prof. H P Khincha (Governing Body Member)\nConfidence: 78%\nSource: government",
+      "Dr. Shakuntala Katre (Governing Body Member)\nConfidence: 78%\nSource: government"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 89.0,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "Accenture",
+      "Cognizant",
+      "PwC",
+      "KPMG",
+      "Amazon"
+    ],
+    "placement_rate_percent": 89.0,
+    "median_salary_lpa": null
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Fr. Dr. Paul Achandy, CMI",
+      "designation": "Chancellor",
+      "relationship_to_institution": "Chancellor",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. Fr. Joseph C.C.",
+      "designation": "Vice Chancellor",
+      "relationship_to_institution": "Vice Chancellor",
+      "experience": "25+ years",
+      "email": "vc@christuniversity.in"
+    },
+    {
+      "name": "Dr. Fr. Abraham V.M.",
+      "designation": "Registrar",
+      "relationship_to_institution": "Registrar",
+      "experience": "25+ years",
+      "email": "registrar@christuniversity.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "CHRIST University Society",
+      "type": "Governing Body",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": false,
+      "disclosure": null
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "administered by",
+      "target": "Carmelites of Mary Immaculate (CMI)"
+    },
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "evolved from",
+      "target": "Christ College"
+    },
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "granted 'Deemed to be University' status by",
+      "target": "Ministry of Human Resource Development (MHRD), Government of India"
+    },
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Western Michigan University",
+      "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
+    },
+    {
+      "name": "University of Applied Sciences, Würzburg-Schweinfurt (FHWS)",
+      "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
+    },
+    {
+      "name": "Griffith University",
+      "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
+    },
+    {
+      "name": "Virginia Commonwealth University",
+      "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "Carmelites of Mary Immaculate (CMI)",
+      "type": "Religious Congregation",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "CHRIST Trust",
+      "type": "Trust",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "type": "Salary Account Mandate",
+      "signal": "Estimated ~1780 students placed annually based on inferred institutional scale with median salary ~₹5 LPA",
+      "estimated_value": "Estimated ₹89.0 Cr annual salary flow",
+      "priority": "HIGH",
+      "rank": 1,
+      "banking_angle": "Salary account capture, CASA float creation, and graduate cross-sell pipeline.",
+      "execution_step": "Engage the placement cell to secure a campus salary account mandate for graduating students.",
+      "estimate_basis": "default-based",
+      "inferred": true,
+      "assumptions": [
+        "sanctioned intake defaulted to 2000 because source data is unavailable",
+        "median salary defaulted to 5 LPA because source data is unavailable",
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": true,
+        "placement_rate_missing": false,
+        "salary_missing": true,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Fee Collection",
+      "signal": "Estimated annual fee throughput from default intake assumption and average fee ~₹2.0 lakh per student.",
+      "estimated_value": "Estimated ₹40.0 Cr annual fee collections",
+      "priority": "HIGH",
+      "rank": 2,
+      "banking_angle": "Collection accounts, payment gateway flows, and recurring institutional float.",
+      "execution_step": "Pitch an integrated fee collection stack with payment gateway and reconciliation controls.",
+      "estimate_basis": "default-based",
+      "inferred": true,
+      "assumptions": [
+        "sanctioned intake defaulted to 2000 because source data is unavailable",
+        "median salary defaulted to 5 LPA because source data is unavailable",
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": true,
+        "placement_rate_missing": false,
+        "salary_missing": true,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "CASA Consolidation",
+      "signal": "Estimated CASA pool from salary account balances and institutional operating balances across the group.",
+      "estimated_value": "Estimated ₹33.4–50.0 Cr CASA potential across group entities",
+      "priority": "HIGH",
+      "rank": 3,
+      "banking_angle": "Operating balance capture through salary CASA and institutional current account balances.",
+      "execution_step": "Engage trust and finance leadership to centralize operating balances and salary-linked CASA flows.",
+      "estimate_basis": "default-based",
+      "inferred": true,
+      "assumptions": [
+        "sanctioned intake defaulted to 2000 because source data is unavailable",
+        "median salary defaulted to 5 LPA because source data is unavailable",
+        "placed students inferred from intake and placement rate",
+        "institutional CASA base uses conservative fixed operating balance assumption of 20 Cr"
+      ],
+      "source_flags": {
+        "intake_missing": true,
+        "placement_rate_missing": false,
+        "salary_missing": true,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Loan Pipeline",
+      "signal": "Estimated lending base from ~1780 placed students, average ticket ~₹6 lakh, and conversion ~12%.",
+      "estimated_value": "Estimated ₹12.8–19.2 Cr annual retail loan potential",
+      "priority": "HIGH",
+      "rank": 4,
+      "banking_angle": "Graduate lending pipeline for education refinance, personal loans, and card cross-sell.",
+      "execution_step": "Build a pre-approved student lending program linked to final-year placement outcomes.",
+      "estimate_basis": "default-based",
+      "inferred": true,
+      "assumptions": [
+        "sanctioned intake defaulted to 2000 because source data is unavailable",
+        "median salary defaulted to 5 LPA because source data is unavailable",
+        "placed students inferred from intake and placement rate",
+        "retail loan estimate uses average ticket of 6 lakh and conversion of 12%"
+      ],
+      "source_flags": {
+        "intake_missing": true,
+        "placement_rate_missing": false,
+        "salary_missing": true,
+        "placed_students_inferred": true
+      }
+    }
+  ],
+  "entry_strategy": "Engage at trust level first, anchor centralized collection and CASA, then expand to education loan tie-ups",
+  "narrative": "Institution with NAAC A+ and institutional scale not confirmed from source data presents opportunity for education loan sourcing and institutional cash flow banking.\n\nPresence of governing trust and multiple entities enables centralized banking engagement including CASA consolidation and budgetary control solutions.\n\nAssumption disclosures: Institution scale assumptions are inferred because sanctioned intake is unavailable. Salary-linked opportunity sizing uses fallback assumptions because reported salary data is unavailable.",
+  "intelligence_disclosures": [
+    "Institution scale assumptions are inferred because sanctioned intake is unavailable.",
+    "Salary-linked opportunity sizing uses fallback assumptions because reported salary data is unavailable."
+  ],
+  "header": {
+    "institution_name": "Christ (Deemed to be University)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "report_date": "2026-04-03"
+  },
+  "eich_score_summary": {
+    "eich_score": 75.68,
+    "gatekeeper_status": null,
+    "rating": "A",
+    "financial_strength_score": 75,
+    "outcome_strength_score": 71.2,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.03,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Strong NAAC accreditation",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ],
+    "outcome_score_source": "inferred"
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Fr. Dr. Paul Achandy, CMI",
+      "designation": "Chancellor",
+      "experience": null,
+      "email": null,
+      "rm_role": "Influencer",
+      "score": 1
+    },
+    {
+      "name": "Dr. Fr. Joseph C.C.",
+      "designation": "Vice Chancellor",
+      "experience": "25+ years",
+      "email": "vc@christuniversity.in",
+      "rm_role": "Influencer",
+      "score": 1
+    },
+    {
+      "name": "Dr. Fr. Abraham V.M.",
+      "designation": "Registrar",
+      "experience": "25+ years",
+      "email": "registrar@christuniversity.in",
+      "rm_role": "Influencer",
+      "score": 1
+    }
+  ],
+  "associated_entities_disclosure": "Fallback entities remain visible for manual review but are excluded from the validated lead list."
+}

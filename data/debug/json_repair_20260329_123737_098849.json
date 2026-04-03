@@ -1,0 +1,141 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": 3420,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com.",
+      "B.A. Economics",
+      "M.Sc. Chemistry",
+      "B.Sc. Computer Science"
+    ]
+  },
+  "governing_body": {
+    "name": "Loyola College Society",
+    "type": "Society",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1952,
+    "registered_address": "Beschi Illam, Dindigul Road, Madurai - 625 001, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Palayamkottai",
+      "Arul Anandar College, Karumathur",
+      "Loyola Institute of Technology, Chennai"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 90,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "KPMG",
+      "Amazon",
+      "Deloitte",
+      "Infosys",
+      "Wipro"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution",
+      "experience": "15+ years",
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary of the institution",
+      "experience": "15+ years",
+      "email": "secretary@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. A. Louis Arockiaraj, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the institution",
+      "experience": "15+ years",
+      "email": "principal@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration",
+      "type": "Educational Institution",
+      "relationship": "Managed by the same governing body (Loyola College Society)"
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "Educational Institution",
+      "relationship": "Managed by the same governing body (Loyola College Society)"
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology",
+      "type": "Educational Institution",
+      "relationship": "Managed by the same governing body (Loyola College Society)"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is a type of",
+      "target": "autonomous college"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "has notable alumnus",
+      "target": "Viswanathan Anand"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "University of Malaya",
+      "type": "University",
+      "relationship": "International Collaboration (MoU)"
+    },
+    {
+      "name": "University of Bordeaux",
+      "type": "University",
+      "relationship": "International Collaboration (MoU)"
+    },
+    {
+      "name": "University of Würzburg",
+      "type": "University",
+      "relationship": "International Collaboration (MoU)"
+    }
+  ]
+}

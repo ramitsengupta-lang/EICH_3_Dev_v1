@@ -38,26 +38,27 @@ def is_missing_value(value) -> bool:
     return False
 
 
+def has_valid_numeric_value(value) -> bool:
+    return isinstance(value, (int, float)) and value > 0
+
+
 def can_fill_from_enrichment(field_name, current_value) -> bool:
+    if has_valid_numeric_value(current_value):
+        return False
+
     if current_value is None or current_value == "":
         return True
 
     if isinstance(current_value, list) and len(current_value) == 0:
         return True
 
-    if field_name == "placement_rate_overall":
-        try:
-            return float(current_value) < 10
-        except (TypeError, ValueError):
-            return False
-
-    if field_name in PROTECTED_FIELDS and current_value == 0:
-        return False
-
     return False
 
 
 def merge_missing_data(base, incoming, field_name=None):
+    if has_valid_numeric_value(base):
+        return base
+
     if isinstance(base, dict) and isinstance(incoming, dict):
         merged = dict(base)
 
@@ -390,6 +391,11 @@ def parse_json(text: str) -> dict:
     Convert repaired JSON text to Python dictionary.
     Raises ValueError with diagnostic info on failure.
     """
+    if isinstance(text, str):
+        text = text.strip()
+        if text.startswith("```"):
+            text = text.replace("```json", "").replace("```", "").strip()
+
     try:
         return json.loads(text)
     except json.JSONDecodeError as e:
@@ -403,6 +409,43 @@ def parse_json(text: str) -> dict:
             f"Position: {e.colno}"
         )
 
+
+def normalize_sanctioned_intake_total(parsed: dict) -> dict:
+    institution_profile = parsed.get("institution_profile")
+    if not isinstance(institution_profile, dict):
+        return parsed
+
+    sanctioned_intake_total = institution_profile.get("sanctioned_intake_total")
+
+    # -----------------------------
+    # HANDLE MISSING VALUES
+    # -----------------------------
+    if sanctioned_intake_total in [None, "", "NA", "null"]:
+        sanctioned_intake_total = None
+
+    # -----------------------------
+    # HANDLE STRING NUMERIC
+    # -----------------------------
+    elif isinstance(sanctioned_intake_total, str):
+        try:
+            sanctioned_intake_total = int(float(sanctioned_intake_total))
+        except:
+            sanctioned_intake_total = None
+
+    # -----------------------------
+    # HANDLE FLOAT (EDGE CASE)
+    # -----------------------------
+    elif isinstance(sanctioned_intake_total, float):
+        sanctioned_intake_total = int(sanctioned_intake_total)
+
+    # -----------------------------
+    # HANDLE INVALID TYPES
+    # -----------------------------
+    elif not isinstance(sanctioned_intake_total, int):
+        sanctioned_intake_total = None
+
+    institution_profile["sanctioned_intake_total"] = sanctioned_intake_total
+    return parsed
 
 # ----------------------------------------
 # MAIN PIPELINE
@@ -425,39 +468,38 @@ def repair_and_parse(ai_response, debug=False) -> dict:
     try:
         # Case 1: If input is dict (your actual pipeline)
         if isinstance(ai_response, dict):
-            
             for key, value in ai_response.items():
-                
+                # --- INTELLIGENCE TYPE CHECK PATCH ---
+                if key == "intelligence":
+                    if isinstance(value, dict):
+                        final_data["intelligence"] = value
+                        continue
+                    else:
+                        value = repair_and_parse(value)
+                        final_data["intelligence"] = value
+                        continue
                 try:
                     cleaned = clean_ai_response(value)
-                    
                     # Skip empty
                     if not cleaned.strip():
                         if debug:
                             print(f"[REPAIR] {key}: Empty response, skipping")
                         continue
-                    
                     # Detect truncation
                     is_truncated = has_truncation(cleaned)
                     if debug and is_truncated:
                         print(f"[REPAIR] {key}: Detected truncation, recovering...")
-                    
                     json_block = extract_json_block(cleaned)
-                    
                     repaired = repair_json(json_block, debug=debug)
-                    
                     parsed = parse_json(repaired)
-                    
+                    parsed = normalize_sanctioned_intake_total(parsed)
                     final_data = merge_missing_data(final_data, parsed)
-                    
                     if debug:
                         print(f"[REPAIR] OK {key}: Successfully repaired and parsed")
-                
                 except Exception as e:
                     print(f"[JSON ERROR] {key}: {str(e)}")
                     if debug:
                         print(f"[REPAIR DEBUG] Raw text (first 200 chars): {value[:200]}")
-            
             return final_data
         
         # Case 2: If input is string (fallback)
@@ -465,7 +507,9 @@ def repair_and_parse(ai_response, debug=False) -> dict:
             cleaned = clean_ai_response(ai_response)
             json_block = extract_json_block(cleaned)
             repaired = repair_json(json_block, debug=debug)
-            return parse_json(repaired)
+            parsed = parse_json(repaired)
+            parsed = normalize_sanctioned_intake_total(parsed)
+            return parsed
     
     except Exception as e:
         print("\n[ERROR] JSON repair failed")

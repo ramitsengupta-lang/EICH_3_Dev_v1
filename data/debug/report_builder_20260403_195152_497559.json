@@ -1,0 +1,420 @@
+{
+  "institution_profile": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.psgtech.edu",
+    "affiliating_university": "Anna University",
+    "year_of_establishment": 1951,
+    "sanctioned_intake_total": 2190,
+    "naac_grade": "A++",
+    "regulatory_body": "AICTE, UGC",
+    "main_programs": [
+      "Computer Science and Engineering",
+      "Mechanical Engineering",
+      "Electronics and Communication Engineering",
+      "Information Technology",
+      "Textile Technology"
+    ]
+  },
+  "governing_body": {
+    "name": "PSG & Sons' Charities",
+    "type": "Trust",
+    "governing_committee_name": "Governing Council",
+    "governing_committee_type": "Council",
+    "location": "Coimbatore",
+    "year_established": 1926,
+    "registered_address": "Post Box No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website",
+        "role": "Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council"
+      },
+      {
+        "name": "Sri G. Rangaswamy",
+        "designation": "Managing Trustee (2005 - 2011)",
+        "confidence_score": 0.875,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.8
+        },
+        "source_type": "official_website",
+        "role": "Managing Trustee (2005 - 2011)"
+      },
+      {
+        "name": "PSG Rangaswami Naidu",
+        "designation": "Managing Trustee (1926-1947)",
+        "confidence_score": 0.875,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.8
+        },
+        "source_type": "official_website",
+        "role": "Managing Trustee (1926-1947)"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal; Ex-Officio/Member Secretary, Governing Council",
+        "confidence_score": 0.865,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.9
+        },
+        "source_type": "official_website",
+        "role": "Principal; Ex-Officio/Member Secretary, Governing Council"
+      },
+      {
+        "name": "Sri G R Govindarajulu",
+        "designation": "Managing Trustee (Past)",
+        "confidence_score": 0.85,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.7
+        },
+        "source_type": "official_website",
+        "role": "Managing Trustee (Past)"
+      }
+    ],
+    "raw_name": "PSG & Sons' Charities",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": [],
+    "entity_name": "PSG & Sons' Charities",
+    "entity_type": "Trust",
+    "trustee_display": [
+      "L. Gopalakrishnan (Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council)\nConfidence: 90%\nSource: official_website",
+      "Sri G. Rangaswamy (Managing Trustee (2005 - 2011))\nConfidence: 88%\nSource: official_website",
+      "PSG Rangaswami Naidu (Managing Trustee (1926-1947))\nConfidence: 88%\nSource: official_website",
+      "Dr. K. Prakasan (Principal; Ex-Officio/Member Secretary, Governing Council)\nConfidence: 86%\nSource: official_website",
+      "Sri G R Govindarajulu (Managing Trustee (Past))\nConfidence: 85%\nSource: official_website"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 90.0,
+    "median_salary_overall": 8.5,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Goldman Sachs",
+      "TCS"
+    ],
+    "placement_rate_percent": 90.0,
+    "median_salary_lpa": 8.5
+  },
+  "key_managerial_person": [
+    {
+      "name": "L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "relationship_to_institution": "PSG & Sons' Charities",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Principal",
+      "relationship_to_institution": "PSG College of Technology",
+      "experience": "30+ years",
+      "email": "principal@psgtech.ac.in"
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Secretary",
+      "relationship_to_institution": "PSG College of Technology",
+      "experience": "38+ years",
+      "email": "secretary@psgtech.ac.in"
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "PSG College of Technology",
+      "relationship": "affiliated with",
+      "target": "Anna University"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "collaborates with",
+      "target": "Bosch Global Software Technologies"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "has MoU with",
+      "target": "University of Toledo, USA"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "managed by",
+      "target": "PSG & Sons' Charities Trust"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Bosch Rexroth",
+      "relationship": "Centre of Excellence"
+    },
+    {
+      "name": "Siemens",
+      "relationship": "Centre of Excellence"
+    },
+    {
+      "name": "GE Aviation",
+      "relationship": "Centre of Excellence"
+    },
+    {
+      "name": "Larsen & Toubro",
+      "relationship": "Centre of Excellence"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "PSG Industrial Institute",
+      "type": "Industrial Institute",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "PSG Institute of Medical Sciences & Research",
+      "type": "Medical Institution and Research Institute",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "PSG College of Arts and Science",
+      "type": "Arts and Science College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "PSG Institute of Management",
+      "type": "Business School",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "PSG Public Schools",
+      "type": "School",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "type": "Salary Account Mandate",
+      "signal": "Estimated ~1971 students placed annually based on institutional scale with median salary ~₹8.5 LPA",
+      "estimated_value": "Estimated ₹167.5 Cr annual salary flow",
+      "priority": "HIGH",
+      "rank": 1,
+      "banking_angle": "Salary account capture, CASA float creation, and graduate cross-sell pipeline.",
+      "execution_step": "Engage the placement cell to secure a campus salary account mandate for graduating students.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Fee Collection",
+      "signal": "Estimated annual fee throughput from intake ~2190 and average fee ~₹2.0 lakh per student.",
+      "estimated_value": "Estimated ₹43.8 Cr annual fee collections",
+      "priority": "HIGH",
+      "rank": 2,
+      "banking_angle": "Collection accounts, payment gateway flows, and recurring institutional float.",
+      "execution_step": "Pitch an integrated fee collection stack with payment gateway and reconciliation controls.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "CASA Consolidation",
+      "signal": "Estimated CASA pool from salary account balances and institutional operating balances across the group.",
+      "estimated_value": "Estimated ₹45.1–67.7 Cr CASA potential across group entities",
+      "priority": "HIGH",
+      "rank": 3,
+      "banking_angle": "Operating balance capture through salary CASA and institutional current account balances.",
+      "execution_step": "Engage trust and finance leadership to centralize operating balances and salary-linked CASA flows.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate",
+        "institutional CASA base uses conservative fixed operating balance assumption of 20 Cr"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Loan Pipeline",
+      "signal": "Estimated lending base from ~1971 placed students, average ticket ~₹6 lakh, and conversion ~12%.",
+      "estimated_value": "Estimated ₹14.2–21.3 Cr annual retail loan potential",
+      "priority": "HIGH",
+      "rank": 4,
+      "banking_angle": "Graduate lending pipeline for education refinance, personal loans, and card cross-sell.",
+      "execution_step": "Build a pre-approved student lending program linked to final-year placement outcomes.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate",
+        "retail loan estimate uses average ticket of 6 lakh and conversion of 12%"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    }
+  ],
+  "entry_strategy": "Engage at trust level first, anchor centralized collection and CASA, then expand to education loan tie-ups",
+  "narrative": "Institution with NAAC A++ and scale (~2190) presents opportunity for education loan sourcing and institutional cash flow banking.\n\nPresence of governing trust and multiple entities enables centralized banking engagement including CASA consolidation and budgetary control solutions.",
+  "intelligence_disclosures": [],
+  "header": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "2026-04-03"
+  },
+  "eich_score_summary": {
+    "eich_score": 76.2,
+    "gatekeeper_status": null,
+    "rating": "A",
+    "financial_strength_score": 62.28,
+    "outcome_strength_score": 88.0,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "High student intake indicating strong demand",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong outcome performance indicators"
+    ],
+    "outcome_score_source": "reported"
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "key_managerial_persons": [
+    {
+      "name": "L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "experience": null,
+      "email": null,
+      "rm_role": "Gatekeeper",
+      "score": 3
+    },
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Principal",
+      "experience": "30+ years",
+      "email": "principal@psgtech.ac.in",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Secretary",
+      "experience": "38+ years",
+      "email": "secretary@psgtech.ac.in",
+      "rm_role": "Gatekeeper",
+      "score": 3
+    }
+  ],
+  "associated_entities_disclosure": "Fallback entities remain visible for manual review but are excluded from the validated lead list."
+}

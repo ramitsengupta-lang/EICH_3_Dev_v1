@@ -1,0 +1,48 @@
+{
+  "snapshot_id": "6aff6f09-3716-459e-bb04-01e76aba28e7",
+  "institution_name": "Loyola College",
+  "city": "Chennai",
+  "metadata": {
+    "extraction_version": "unknown",
+    "scoring_version": "score-v1",
+    "model_version": "unknown",
+    "timestamp": "2026-04-02T01:07:14.929210+00:00"
+  },
+  "features": {
+    "placement_rate_overall": {
+      "value": 90.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "median_salary_overall": {
+      "value": 5.88,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "revenue": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "margins": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "sanctioned_intake_total": {
+      "value": 3120.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "naac_grade": {
+      "value": "A++",
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "city": {
+      "value": "Chennai",
+      "state": "observed",
+      "confidence": 1.0
+    }
+  }
+}

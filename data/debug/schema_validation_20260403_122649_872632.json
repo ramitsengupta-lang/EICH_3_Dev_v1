@@ -1,0 +1,188 @@
+{
+  "institution_profile": {
+    "institution_name": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.sathyabama.ac.in",
+    "affiliating_university": "Deemed to be University (recognized by UGC)",
+    "year_of_establishment": 1987,
+    "sanctioned_intake_total": null,
+    "naac_grade": "A++",
+    "regulatory_body": "UGC",
+    "main_programs": [
+      "B.E./B.Tech",
+      "M.B.A.",
+      "B.D.S.",
+      "B.Sc.",
+      "Ph.D."
+    ]
+  },
+  "governing_body": {
+    "name": "Sathyabama Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1986,
+    "registered_address": "NO.11, 1ST MAIN ROAD, KASTURIBHAI NAGAR, ADYAR CHENNAI Chennai TN 600020 IN",
+    "institutions_operated": [
+      "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "Sathyabama Dental College and Hospital",
+      "Sathyabama School of Nursing",
+      "Sathyabama International School"
+    ],
+    "key_trustees": [
+      {
+        "name": "Dr. Marie Johnson",
+        "designation": "President",
+        "confidence_score": 0.925,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Mr. J. Arul Selvan",
+        "designation": "Vice President",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Ms. Maria Bernadette Tamilarasi Johnson",
+        "designation": "Vice President",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Ms. Maria Catherin Jayapriya",
+        "designation": "Vice President",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. G. Sundari",
+        "designation": "Director (Administration)",
+        "confidence_score": 0.875,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.8
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "raw_name": "Sathyabama Educational Trust",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": 9960000000,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 91.89,
+    "median_salary_overall": 5.57,
+    "top_recruiters": [
+      "Amazon",
+      "Accenture",
+      "Capgemini",
+      "Cognizant",
+      "Wipro"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. Mariazeena Johnson",
+      "designation": "Chancellor",
+      "relationship_to_institution": "Head of the institution",
+      "experience": "20+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. Marie Johnson",
+      "designation": "President",
+      "relationship_to_institution": "High-level leadership",
+      "experience": "10+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. B. Sasikumar",
+      "designation": "Vice Chancellor",
+      "relationship_to_institution": "Chief academic and administrative officer",
+      "experience": "30+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "was formerly known as",
+      "target": "Sathyabama Engineering College"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "was established by",
+      "target": "Dr. Jeppiaar"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "was conferred Deemed to be University status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "is approved by",
+      "target": "All India Council for Technical Education (AICTE)"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Dayton, USA",
+      "type": "Academic",
+      "relationship": "MoU for student exchange, faculty exchange, joint research, dual degree programs"
+    },
+    {
+      "name": "University of California, Davis, USA",
+      "type": "Academic",
+      "relationship": "MoU for student exchange, faculty exchange, joint research, dual degree programs"
+    },
+    {
+      "name": "TCS (Tata Consultancy Services)",
+      "type": "Industry",
+      "relationship": "MoU for faculty training, student internships, project guidance, curriculum development"
+    },
+    {
+      "name": "Infosys",
+      "type": "Industry",
+      "relationship": "MoU for faculty training, student internships, project guidance, curriculum development"
+    }
+  ],
+  "associated_entities_fallback": [],
+  "banking_opportunity_indicators": []
+}

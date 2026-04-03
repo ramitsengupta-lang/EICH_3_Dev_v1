@@ -1,0 +1,198 @@
+{
+  "header": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu"
+  },
+  "eich_score_summary": {
+    "eich_score": 87.57,
+    "gatekeeper_status": "AA",
+    "financial_strength_score": 85,
+    "outcome_strength_score": 81.0,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "institution_profile": {
+    "banking_opportunity_indicators": [
+      {
+        "type": "Education Loan Opportunity",
+        "signal": "NAAC grade A++ indicates strong student quality and employability",
+        "priority": "HIGH"
+      },
+      {
+        "type": "Centralized Collection, CASA & Budgetary Control (Group Level)",
+        "signal": "5 institutions under same governing body indicates centralized financial control",
+        "priority": "HIGH"
+      },
+      {
+        "type": "Trust-Level Banking Relationship",
+        "signal": "Presence of governing trust enables multi-institution banking opportunity",
+        "priority": "MEDIUM"
+      }
+    ],
+    "entry_strategy": "Engage at trust level first, anchor centralized collection and CASA, then expand to education loan tie-ups",
+    "narrative": "Institution with NAAC A++ and scale (~0) presents strong opportunity \nfor education loan sourcing and institutional cash flow banking.\n\nPresence of governing trust and multiple entities enables centralized banking engagement \nincluding CASA consolidation and budgetary control solutions.",
+    "naac_grade": "A++",
+    "affiliating_university": "Anna University",
+    "website": "https://www.psgtech.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 85.0,
+    "median_salary_lpa": 7.5,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Goldman Sachs",
+      "TCS"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governing_body": {
+    "entity_name": "PSG & Sons Charities Trust",
+    "entity_type": "Trust",
+    "year_established": 1926,
+    "registered_address": "Post Box No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council",
+        "confidence_score": 0.905,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal; Ex-Officio/Member Secretary, Governing Council",
+        "confidence_score": 0.87,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.8,
+          "ai": 1.0
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Shri. G. R. Karthikeyan",
+        "designation": "Governing Body Member (Management)",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Shri Sashi Shekhar Mohanty",
+        "designation": "Governing Body Member (Management)",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Prof. Viswanathan N Nurni",
+        "designation": "Governing Body Member (Management)",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      }
+    ],
+    "trustee_display": [
+      "L. Gopalakrishnan (Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council)\nConfidence: 90%\nSource: government",
+      "Dr. K. Prakasan (Principal; Ex-Officio/Member Secretary, Governing Council)\nConfidence: 87%\nSource: government",
+      "Shri. G. R. Karthikeyan (Governing Body Member (Management))\nConfidence: 78%\nSource: government",
+      "Shri Sashi Shekhar Mohanty (Governing Body Member (Management))\nConfidence: 78%\nSource: government",
+      "Prof. Viswanathan N Nurni (Governing Body Member (Management))\nConfidence: 78%\nSource: government"
+    ]
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Shri. L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "rm_role": "Gatekeeper",
+      "score": 5
+    },
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Principal",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Secretary",
+      "rm_role": "Gatekeeper",
+      "score": 3
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Siemens",
+      "relationship": "MoU for setting up a Centre of Excellence in Manufacturing"
+    },
+    {
+      "name": "L&T Technology Services",
+      "relationship": "MoU for setting up a Centre of Excellence in Digital Manufacturing"
+    },
+    {
+      "name": "University of Applied Sciences, Würzburg-Schweinfurt (FHWS)",
+      "relationship": "MoU for student and faculty exchange, joint research, and academic collaboration"
+    },
+    {
+      "name": "Robert Bosch Engineering and Business Solutions Private Limited",
+      "relationship": "MoU for academic and research collaboration, student internships, and faculty development programs"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Accounts",
+      "description": "Placement 85.0% and salary ₹7.5 LPA",
+      "potential_value": "High",
+      "priority_rank": 1
+    },
+    {
+      "indicator_type": "Vendor Ecosystem",
+      "description": "9 ecosystem links",
+      "potential_value": "Medium",
+      "priority_rank": 2
+    }
+  ],
+  "highlights": [
+    "Strong placement performance",
+    "Healthy median salary levels",
+    "Top-tier NAAC accreditation",
+    "Financial strength derived via proxy model"
+  ]
+}

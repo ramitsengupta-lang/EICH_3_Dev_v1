@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>EICH Institutional Credit Intelligence Report</title>
+
+<style>
+
+body{
+font-family:Segoe UI, Arial, sans-serif;
+background:#eef1f5;
+margin:0;
+padding:40px;
+color:#222;
+}
+
+.report{
+max-width:1100px;
+margin:auto;
+background:white;
+padding:40px;
+box-shadow:0 6px 25px rgba(0,0,0,0.08);
+}
+
+.header{
+border-bottom:3px solid #2c3e50;
+padding-bottom:15px;
+margin-bottom:30px;
+}
+
+.header h1{
+margin:0;
+font-size:28px;
+}
+
+.meta{
+margin-top:6px;
+font-size:13px;
+color:#666;
+}
+
+.section{
+margin-top:40px;
+}
+
+.section h2{
+border-left:6px solid #2c3e50;
+padding-left:10px;
+font-size:20px;
+margin-bottom:15px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+font-size:14px;
+}
+
+th{
+background:#f2f4f7;
+text-align:left;
+padding:9px;
+border-bottom:2px solid #ddd;
+}
+
+td{
+padding:9px;
+border-bottom:1px solid #e5e5e5;
+}
+
+.score-dashboard{
+display:flex;
+gap:30px;
+align-items:center;
+margin-top:10px;
+}
+
+.score-circle{
+width:110px;
+height:110px;
+border-radius:50%;
+background:#1e8449;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:36px;
+font-weight:bold;
+}
+
+.score-cards{
+display:flex;
+gap:20px;
+}
+
+.card{
+background:#f7f9fc;
+padding:15px;
+border-radius:6px;
+width:180px;
+box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}
+
+.card-title{
+font-size:12px;
+color:#777;
+}
+
+.card-value{
+font-size:20px;
+font-weight:bold;
+margin-top:4px;
+}
+
+.opportunity{
+background:#f8fbff;
+border-left:4px solid #1b4f72;
+padding:12px;
+margin-top:10px;
+}
+
+ul{
+margin-top:6px;
+}
+
+.entity-legend{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin:14px 0 18px;
+}
+
+.entity-legend-item{
+display:flex;
+align-items:center;
+gap:8px;
+padding:8px 12px;
+border-radius:999px;
+font-size:13px;
+background:#f5f7fa;
+color:#334155;
+}
+
+.legend-dot{
+width:10px;
+height:10px;
+border-radius:50%;
+display:inline-block;
+}
+
+.legend-dot.high{
+background:#1e8449;
+}
+
+.legend-dot.medium{
+background:#1f6feb;
+}
+
+.legend-dot.low{
+background:#6b7280;
+}
+
+.associated-entities{
+display:grid;
+gap:14px;
+}
+
+.entity-card{
+border:1px solid #d7deea;
+border-left:6px solid #6b7280;
+border-radius:14px;
+padding:16px 18px;
+background:linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+box-shadow:0 10px 24px rgba(15, 23, 42, 0.06);
+transition:transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.entity-card:hover,
+.entity-card:focus-within{
+transform:translateY(-2px);
+box-shadow:0 16px 32px rgba(15, 23, 42, 0.10);
+}
+
+.entity-card.high{
+border-left-color:#1e8449;
+background:linear-gradient(135deg, #f5fff8 0%, #ffffff 100%);
+}
+
+.entity-card.medium{
+border-left-color:#1f6feb;
+background:linear-gradient(135deg, #f5f9ff 0%, #ffffff 100%);
+}
+
+.entity-card.low{
+border-left-color:#6b7280;
+background:linear-gradient(135deg, #f7f7f8 0%, #ffffff 100%);
+}
+
+.entity-card-header{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+gap:12px;
+flex-wrap:wrap;
+}
+
+.entity-title{
+display:flex;
+flex-direction:column;
+gap:4px;
+}
+
+.entity-name{
+font-size:17px;
+font-weight:600;
+color:#0f172a;
+}
+
+.entity-type{
+font-size:13px;
+color:#64748b;
+}
+
+.confidence-badge{
+display:inline-flex;
+align-items:center;
+gap:6px;
+padding:6px 10px;
+border-radius:999px;
+font-size:12px;
+font-weight:600;
+letter-spacing:0.02em;
+text-transform:capitalize;
+white-space:nowrap;
+}
+
+.confidence-badge.high{
+background:#d9f5e5;
+color:#166534;
+}
+
+.confidence-badge.medium{
+background:#dbeafe;
+color:#1d4ed8;
+}
+
+.confidence-badge.low{
+background:#e5e7eb;
+color:#374151;
+}
+
+.entity-relationship{
+margin-top:12px;
+font-size:14px;
+font-weight:600;
+color:#1f2937;
+}
+
+.entity-evidence{
+margin-top:10px;
+font-size:13px;
+line-height:1.5;
+color:#475569;
+}
+
+.entity-evidence strong{
+color:#0f172a;
+}
+
+.entity-verification{
+margin-top:12px;
+display:inline-flex;
+align-items:center;
+padding:7px 10px;
+border-radius:10px;
+background:#f3f4f6;
+color:#374151;
+font-size:12px;
+font-weight:600;
+}
+
+.entity-empty-state{
+padding:20px 22px;
+border:1px dashed #cbd5e1;
+border-radius:16px;
+background:linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+box-shadow:inset 0 1px 0 rgba(255,255,255,0.8);
+}
+
+.entity-empty-title{
+font-size:18px;
+font-weight:600;
+color:#0f172a;
+margin-bottom:10px;
+}
+
+.entity-empty-text{
+font-size:14px;
+color:#475569;
+margin-bottom:14px;
+}
+
+.entity-empty-actions{
+margin:0 0 14px 18px;
+padding:0;
+color:#334155;
+}
+
+.entity-empty-actions li{
+margin:6px 0;
+}
+
+.entity-empty-hints{
+display:grid;
+gap:10px;
+}
+
+.entity-hint{
+padding:12px 14px;
+border-radius:12px;
+background:#ffffff;
+border:1px solid #e2e8f0;
+font-size:13px;
+color:#334155;
+}
+
+.accuracy-panel{
+margin-top:42px;
+background:linear-gradient(135deg, #f4f8ff 0%, #eef6f0 100%);
+border:1px solid #d4e4dc;
+border-radius:14px;
+padding:20px;
+}
+
+.accuracy-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:14px;
+flex-wrap:wrap;
+}
+
+.accuracy-overall{
+display:flex;
+align-items:baseline;
+gap:10px;
+}
+
+.accuracy-label{
+font-size:13px;
+text-transform:uppercase;
+letter-spacing:0.05em;
+color:#43605a;
+font-weight:600;
+}
+
+.accuracy-value{
+font-size:38px;
+font-weight:700;
+line-height:1;
+color:#0f3d33;
+}
+
+.accuracy-link{
+font-size:14px;
+font-weight:600;
+color:#114b9b;
+text-decoration:none;
+border-bottom:1px solid rgba(17,75,155,0.35);
+padding-bottom:2px;
+}
+
+.accuracy-link:hover,
+.accuracy-link:focus{
+color:#0a3571;
+border-bottom-color:#0a3571;
+}
+
+.accuracy-details{
+margin-top:14px;
+}
+
+.accuracy-details > summary{
+list-style:none;
+cursor:pointer;
+display:inline-block;
+}
+
+.accuracy-details > summary::-webkit-details-marker{
+display:none;
+}
+
+.accuracy-details[open] > summary{
+margin-bottom:10px;
+}
+
+.accuracy-subtext{
+margin-top:12px;
+font-size:13px;
+color:#2f4a42;
+}
+
+.accuracy-sections{
+margin-top:16px;
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(170px, 1fr));
+gap:12px;
+}
+
+.accuracy-tile{
+background:#ffffff;
+border:1px solid #dae6e0;
+border-radius:10px;
+padding:10px 12px;
+}
+
+.accuracy-tile-name{
+font-size:12px;
+color:#45615a;
+font-weight:600;
+}
+
+.accuracy-tile-value{
+margin-top:6px;
+font-size:22px;
+font-weight:700;
+color:#123d34;
+}
+
+.accuracy-rationale{
+margin-top:16px;
+background:#ffffff;
+border:1px solid #dae6e0;
+border-radius:10px;
+padding:14px;
+}
+
+.accuracy-rationale h3{
+margin:0 0 10px;
+font-size:16px;
+color:#173b45;
+}
+
+.accuracy-rationale ul{
+margin:0;
+padding-left:18px;
+}
+
+.accuracy-rationale li{
+margin-bottom:8px;
+font-size:13px;
+color:#334155;
+}
+
+@media (max-width: 768px){
+body{
+padding:16px;
+}
+
+.report{
+padding:20px;
+}
+
+.score-dashboard,
+.score-cards{
+flex-direction:column;
+align-items:stretch;
+}
+
+.card{
+width:auto;
+}
+
+.entity-card{
+padding:14px;
+}
+
+.accuracy-value{
+font-size:30px;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="report">
+
+<!-- HEADER -->
+
+<div class="header">
+<h1>PSG College of Technology</h1>
+
+<div class="meta">
+Location: Coimbatore, Tamil Nadu, India |
+Report Date: 2026-04-03
+</div>
+
+</div>
+
+<!-- GOVERNING BODY -->
+
+<div class="section">
+<h2>Governing Body</h2>
+
+<table>
+
+<tr>
+<th>Entity Name</th>
+<td>PSG &amp; Sons&#39; Charities</td>
+</tr>
+
+<tr>
+<th>Entity Type</th>
+<td>Trust</td>
+</tr>
+
+<tr>
+<th>Year Established</th>
+<td>1926</td>
+</tr>
+
+<tr>
+<th>Registered Address</th>
+<td>Post Box No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India</td>
+</tr>
+
+</table>
+
+<h3>Institutions Operated</h3>
+
+<ul>
+
+<li>PSG College of Technology</li>
+
+<li>PSG Institute of Medical Sciences &amp; Research</li>
+
+<li>PSG College of Arts &amp; Science</li>
+
+<li>PSG Polytechnic College</li>
+
+<li>PSG Institute of Management</li>
+
+</ul>
+
+<h3>Key Trustees</h3>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Role</th>
+</tr>
+
+
+
+<tr>
+<td>L. Gopalakrishnan</td>
+<td>Managing Trustee, PSG &amp; Sons&#39; Charities; Chairman, Governing Council</td>
+</tr>
+
+
+
+<tr>
+<td>Sri G. Rangaswamy</td>
+<td>Managing Trustee (2005 - 2011)</td>
+</tr>
+
+
+
+<tr>
+<td>PSG Rangaswami Naidu</td>
+<td>Managing Trustee (1926-1947)</td>
+</tr>
+
+
+
+<tr>
+<td>Dr. K. Prakasan</td>
+<td>Principal; Ex-Officio/Member Secretary, Governing Council</td>
+</tr>
+
+
+
+<tr>
+<td>Sri G R Govindarajulu</td>
+<td>Managing Trustee (Past)</td>
+</tr>
+
+
+
+
+
+</table>
+
+</div>
+
+
+
+<!-- EICH SCORE SUMMARY -->
+
+<div class="section">
+
+<h2>EICH Score Summary</h2>
+
+<div class="score-dashboard">
+
+<div class="score-circle">
+76.2
+</div>
+
+<div class="score-cards">
+
+<div class="card">
+<div class="card-title">Financial Strength</div>
+<div class="card-value">62.28</div>
+</div>
+
+<div class="card">
+<div class="card-title">Outcome Strength</div>
+<div class="card-value">88.0</div>
+</div>
+
+<div class="card">
+<div class="card-title">Rating</div>
+<div class="card-value">A</div>
+</div>
+
+</div>
+
+</div>
+
+<h3>Score Multipliers</h3>
+
+<table>
+
+<tr>
+<th>Multiplier</th>
+<th>Value</th>
+</tr>
+
+<tr>
+<td>Accreditation Multiplier</td>
+<td>1.05</td>
+</tr>
+
+<tr>
+<td>Institution Vintage Multiplier</td>
+<td>1.0</td>
+</tr>
+
+<tr>
+<td>City Tier Multiplier</td>
+<td>1.0</td>
+</tr>
+
+</table>
+
+
+
+<h3>Score Explanation</h3>
+
+<ul>
+
+
+
+<li>Top-tier NAAC accreditation (A++)</li>
+
+
+
+<li>High student intake indicating strong demand</li>
+
+
+
+<li>Strong placement performance</li>
+
+
+
+<li>Financial strength estimated using proxy model</li>
+
+
+
+<li>Strong outcome performance indicators</li>
+
+
+
+</ul>
+
+</div>
+
+
+
+<!-- KEY MANAGERIAL PERSONS -->
+
+<div class="section">
+
+<h2>Key Managerial Persons</h2>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Designation</th>
+<th>Experience</th>
+<th>Email</th>
+</tr>
+
+
+
+<tr>
+<td>L. Gopalakrishnan</td>
+<td>Managing Trustee</td>
+<td>No data</td>
+<td>No data</td>
+</tr>
+
+
+
+<tr>
+<td>Dr. P. Radhakrishnan</td>
+<td>Principal</td>
+<td>30+ years</td>
+<td>principal@psgtech.ac.in</td>
+</tr>
+
+
+
+<tr>
+<td>Dr. R. Rudramoorthy</td>
+<td>Secretary</td>
+<td>38+ years</td>
+<td>secretary@psgtech.ac.in</td>
+</tr>
+
+
+
+</table>
+
+</div>
+
+
+
+<!-- ASSOCIATED ENTITIES -->
+
+<div class="section">
+
+<h2>Associated Entities</h2>
+
+<div class="entity-legend">
+<div class="entity-legend-item"><span class="legend-dot high"></span>Green = High confidence lead</div>
+<div class="entity-legend-item"><span class="legend-dot medium"></span>Blue = Medium confidence lead</div>
+<div class="entity-legend-item"><span class="legend-dot low"></span>Grey = Exploratory lead</div>
+</div>
+
+
+
+
+<div class="associated-entities">
+
+<div class="entity-card low" tabindex="0">
+<div class="entity-card-header">
+<div class="entity-title">
+<div class="entity-name">PSG Industrial Institute</div>
+<div class="entity-type">Industrial Institute</div>
+</div>
+<div class="confidence-badge low">
+Fallback
+0.29
+</div>
+</div>
+<div class="entity-relationship">Exploratory Lead</div>
+
+
+<div class="entity-evidence">
+<strong>Evidence retained for manual review:</strong>
+<ul>
+
+<li>Exploratory lead only; no shared governing body or shared KMP evidence was validated.</li>
+
+</ul>
+</div>
+
+</div>
+
+<div class="entity-card low" tabindex="0">
+<div class="entity-card-header">
+<div class="entity-title">
+<div class="entity-name">PSG Institute of Medical Sciences &amp; Research</div>
+<div class="entity-type">Medical Institution and Research Institute</div>
+</div>
+<div class="confidence-badge low">
+Fallback
+0.29
+</div>
+</div>
+<div class="entity-relationship">Exploratory Lead</div>
+
+
+<div class="entity-evidence">
+<strong>Evidence retained for manual review:</strong>
+<ul>
+
+<li>Exploratory lead only; no shared governing body or shared KMP evidence was validated.</li>
+
+</ul>
+</div>
+
+</div>
+
+<div class="entity-card low" tabindex="0">
+<div class="entity-card-header">
+<div class="entity-title">
+<div class="entity-name">PSG College of Arts and Science</div>
+<div class="entity-type">Arts and Science College</div>
+</div>
+<div class="confidence-badge low">
+Fallback
+0.29
+</div>
+</div>
+<div class="entity-relationship">Exploratory Lead</div>
+
+
+<div class="entity-evidence">
+<strong>Evidence retained for manual review:</strong>
+<ul>
+
+<li>Exploratory lead only; no shared governing body or shared KMP evidence was validated.</li>
+
+</ul>
+</div>
+
+</div>
+
+<div class="entity-card low" tabindex="0">
+<div class="entity-card-header">
+<div class="entity-title">
+<div class="entity-name">PSG Institute of Management</div>
+<div class="entity-type">Business School</div>
+</div>
+<div class="confidence-badge low">
+Fallback
+0.29
+</div>
+</div>
+<div class="entity-relationship">Exploratory Lead</div>
+
+
+<div class="entity-evidence">
+<strong>Evidence retained for manual review:</strong>
+<ul>
+
+<li>Exploratory lead only; no shared governing body or shared KMP evidence was validated.</li>
+
+</ul>
+</div>
+
+</div>
+
+<div class="entity-card low" tabindex="0">
+<div class="entity-card-header">
+<div class="entity-title">
+<div class="entity-name">PSG Public Schools</div>
+<div class="entity-type">School</div>
+</div>
+<div class="confidence-badge low">
+Fallback
+0.29
+</div>
+</div>
+<div class="entity-relationship">Exploratory Lead</div>
+
+
+<div class="entity-evidence">
+<strong>Evidence retained for manual review:</strong>
+<ul>
+
+<li>Exploratory lead only; no shared governing body or shared KMP evidence was validated.</li>
+
+</ul>
+</div>
+
+</div>
+
+</div>
+
+
+
+
+</div>
+
+
+
+<!-- RELATIONSHIP MAP -->
+
+<div class="section">
+
+<h2>Relationship Map</h2>
+
+<table>
+
+<tr>
+<th>Source</th>
+<th>Relationship</th>
+<th>Target</th>
+</tr>
+
+
+
+<tr>
+<td>PSG College of Technology</td>
+<td>affiliated with</td>
+<td>Anna University</td>
+</tr>
+
+
+
+<tr>
+<td>PSG College of Technology</td>
+<td>accredited by</td>
+<td>NAAC (National Assessment and Accreditation Council)</td>
+</tr>
+
+
+
+<tr>
+<td>PSG College of Technology</td>
+<td>collaborates with</td>
+<td>Bosch Global Software Technologies</td>
+</tr>
+
+
+
+<tr>
+<td>PSG College of Technology</td>
+<td>has MoU with</td>
+<td>University of Toledo, USA</td>
+</tr>
+
+
+
+<tr>
+<td>PSG College of Technology</td>
+<td>managed by</td>
+<td>PSG &amp; Sons&#39; Charities Trust</td>
+</tr>
+
+
+
+
+
+</table>
+
+</div>
+
+
+
+<!-- INSTITUTION PROFILE -->
+
+<div class="section">
+
+<h2>Institution Profile</h2>
+
+<table>
+
+<tr>
+<th>Year of Establishment</th>
+<td>1951</td>
+</tr>
+
+<tr>
+<th>Regulatory Body</th>
+<td>AICTE, UGC</td>
+</tr>
+
+<tr>
+<th>NAAC Grade</th>
+<td>A++</td>
+</tr>
+
+<tr>
+<th>Sanctioned Intake</th>
+<td>2190</td>
+</tr>
+
+<tr>
+<th>Main Programs</th>
+<td>Computer Science and Engineering, Mechanical Engineering, Electronics and Communication Engineering, Information Technology, Textile Technology</td>
+</tr>
+
+</table>
+
+</div>
+
+
+
+<!-- OUTCOME STRENGTH -->
+
+<div class="section">
+
+<h2>Outcome Strength</h2>
+
+<table>
+
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+
+<tr>
+<td>Placement Rate</td>
+<td>90.0%</td>
+</tr>
+
+<tr>
+<td>Median Salary</td>
+<td>
+
+Rs 8.5 LPA
+
+
+</td>
+</tr>
+
+<tr>
+<td>Higher Studies</td>
+<td>
+
+%
+
+</td>
+</tr>
+
+</table>
+
+
+
+<h3>Top Recruiters</h3>
+
+<ul>
+
+
+
+<li>Google</li>
+
+
+
+<li>Microsoft</li>
+
+
+
+<li>Amazon</li>
+
+
+
+<li>Goldman Sachs</li>
+
+
+
+<li>TCS</li>
+
+
+
+</ul>
+
+</div>
+
+
+
+<!-- BANKING OPPORTUNITY INDICATORS -->
+
+<div class="section">
+
+<h2>Banking Opportunity Indicators</h2>
+
+<div class="opportunity">
+
+
+<table>
+<tr>
+    <th>Priority</th>
+    <th>Type</th>
+    <th>Signal</th>
+    <th>Priority Level</th>
+</tr>
+
+<tr>
+    <td><strong>1</strong></td>
+    <td>Salary Account Mandate</td>
+    <td>
+        Estimated ~1971 students placed annually based on institutional scale with median salary ~₹8.5 LPA
+        <p><strong>Estimated Value:</strong> <span style="color:#2e7d32; font-weight:600;">Estimated ₹167.5 Cr annual salary flow</span></p>
+    </td>
+    <td>
+        
+            <span class="badge high" style="color:#166534; font-weight:bold;">High</span>
+        
+    </td>
+</tr>
+
+<tr>
+    <td><strong>2</strong></td>
+    <td>Fee Collection</td>
+    <td>
+        Estimated annual fee throughput from intake ~2190 and average fee ~₹2.0 lakh per student.
+        <p><strong>Estimated Value:</strong> <span style="color:#2e7d32; font-weight:600;">Estimated ₹43.8 Cr annual fee collections</span></p>
+    </td>
+    <td>
+        
+            <span class="badge high" style="color:#166534; font-weight:bold;">High</span>
+        
+    </td>
+</tr>
+
+<tr>
+    <td><strong>3</strong></td>
+    <td>CASA Consolidation</td>
+    <td>
+        Estimated CASA pool from salary account balances and institutional operating balances across the group.
+        <p><strong>Estimated Value:</strong> <span style="color:#2e7d32; font-weight:600;">Estimated ₹45.1–67.7 Cr CASA potential across group entities</span></p>
+    </td>
+    <td>
+        
+            <span class="badge high" style="color:#166534; font-weight:bold;">High</span>
+        
+    </td>
+</tr>
+
+<tr>
+    <td><strong>4</strong></td>
+    <td>Loan Pipeline</td>
+    <td>
+        Estimated lending base from ~1971 placed students, average ticket ~₹6 lakh, and conversion ~12%.
+        <p><strong>Estimated Value:</strong> <span style="color:#2e7d32; font-weight:600;">Estimated ₹14.2–21.3 Cr annual retail loan potential</span></p>
+    </td>
+    <td>
+        
+            <span class="badge high" style="color:#166534; font-weight:bold;">High</span>
+        
+    </td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+
+
+<!-- INSTITUTION NETWORK -->
+
+<div class="section">
+
+<h2>Institution Network</h2>
+
+
+<ul>
+
+
+
+<li>Bosch Rexroth (): Centre of Excellence</li>
+
+
+
+<li>Siemens (): Centre of Excellence</li>
+
+
+
+<li>GE Aviation (): Centre of Excellence</li>
+
+
+
+<li>Larsen &amp; Toubro (): Centre of Excellence</li>
+
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+</body>
+</html>

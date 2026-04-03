@@ -1,36 +1,92 @@
 {
-    "cache_timestamp": "2026-03-22T12:55:11.519102",
+    "cache_timestamp": "2026-04-03T11:39:36.008684",
     "data": {
         "institution_profile": {
             "institution_name": "Sathyabama Institute of Science and Technology (Deemed to be University)",
             "city": "Chennai",
             "state": "Tamil Nadu",
             "country": "India",
-            "website": "https://www.sathyabama.ac.in/",
+            "website": "https://www.sathyabama.ac.in",
+            "affiliating_university": "Deemed to be University (under Section 3 of UGC Act, 1956)",
+            "year_of_establishment": 1987,
+            "sanctioned_intake_total": null,
             "naac_grade": "A++",
-            "affiliating_university": null,
-            "sanctioned_intake_total": 7730,
             "regulatory_body": "University Grants Commission (UGC)",
             "main_programs": [
-                "B.E. / B.Tech.",
-                "M.E. / M.Tech.",
-                "M.B.A.",
-                "B.Sc.",
-                "Ph.D."
+                "Computer Science and Engineering",
+                "Electronics and Communication Engineering",
+                "Mechanical Engineering",
+                "Master of Business Administration",
+                "Biotechnology"
             ]
         },
         "governing_body": {
-            "name": "Board of Management",
-            "type": "Board of Management",
-            "location": "Chennai",
+            "name": "Sathyabama Educational Trust",
+            "type": "Trust",
+            "governing_committee_name": "Board of Management",
+            "governing_committee_type": "Board",
+            "location": "Chennai, Tamil Nadu, India",
             "year_established": 1987,
-            "registered_address": "Jeppiaar Nagar, Rajiv Gandhi Salai, Chennai - 600 119, Tamil Nadu, India",
+            "registered_address": "Jeppiaar Nagar, Rajiv Gandhi Salai, Sholinganallur, Chennai - 600 119, Tamil Nadu, India",
             "institutions_operated": [
-                "Sathyabama Institute of Science and Technology",
-                "Jeppiaar Engineering College",
-                "St. Joseph's College of Engineering",
-                "Panimalar Engineering College",
-                "Jeppiaar Institute of Technology"
+                "Sathyabama Institute of Science and Technology"
+            ],
+            "key_trustees": [
+                {
+                    "name": "Dr. Marie Johnson",
+                    "designation": "President",
+                    "confidence_score": 0.9125,
+                    "confidence_breakdown": {
+                        "source": 0.9,
+                        "role": 0.9,
+                        "ai": 0.95
+                    },
+                    "source_type": "official_website"
+                },
+                {
+                    "name": "Ms. Maria Bernadette Tamilarasi",
+                    "designation": "Vice President",
+                    "confidence_score": 0.9,
+                    "confidence_breakdown": {
+                        "source": 0.9,
+                        "role": 0.9,
+                        "ai": 0.9
+                    },
+                    "source_type": "official_website"
+                },
+                {
+                    "name": "Mr. J. Arul Selvan",
+                    "designation": "Vice President",
+                    "confidence_score": 0.9,
+                    "confidence_breakdown": {
+                        "source": 0.9,
+                        "role": 0.9,
+                        "ai": 0.9
+                    },
+                    "source_type": "official_website"
+                },
+                {
+                    "name": "Ms. Maria Catherine Jayapriya",
+                    "designation": "Vice President",
+                    "confidence_score": 0.9,
+                    "confidence_breakdown": {
+                        "source": 0.9,
+                        "role": 0.9,
+                        "ai": 0.9
+                    },
+                    "source_type": "official_website"
+                },
+                {
+                    "name": "Dr. Mariazeena Johnson",
+                    "designation": "Chancellor",
+                    "confidence_score": 0.7375,
+                    "confidence_breakdown": {
+                        "source": 0.9,
+                        "role": 0.4,
+                        "ai": 0.95
+                    },
+                    "source_type": "official_website"
+                }
             ]
         },
         "financial_profile": {
@@ -38,86 +94,113 @@
             "margins": null
         },
         "outcome_strength": {
-            "placement_rate_overall": 93.2,
-            "median_salary_overall": 400000,
+            "placement_rate_overall": 91.87,
+            "median_salary_overall": 5.57,
             "top_recruiters": [
+                "Amazon",
+                "Infosys",
+                "Accenture",
                 "TCS",
-                "Wipro",
-                "Capgemini",
-                "Cognizant",
-                "Infosys"
+                "Wipro"
             ]
         },
         "key_managerial_person": [
             {
                 "name": "Dr. Mariazeena Johnson",
                 "designation": "Chancellor",
-                "relationship_to_institution": "Top Leadership",
+                "relationship_to_institution": "Chancellor",
                 "experience": "20+ years",
                 "email": null
             },
             {
                 "name": "Dr. Marie Johnson",
                 "designation": "President",
-                "relationship_to_institution": "Senior Management",
-                "experience": "10+ years",
+                "relationship_to_institution": "President",
+                "experience": "15+ years",
                 "email": null
             },
             {
                 "name": "Dr. T. Sasipraba",
                 "designation": "Vice Chancellor",
-                "relationship_to_institution": "Chief Academic and Administrative Officer",
-                "experience": "10+ years",
+                "relationship_to_institution": "Vice Chancellor",
+                "experience": "30+ years",
                 "email": null
+            }
+        ],
+        "associated_entities": [
+            {
+                "name": "Jeppiaar Engineering College",
+                "type": "Educational Institution",
+                "relationship": "Founded by Dr. J. Jeppiaar, established under Jeppiaar Educational Trust"
+            },
+            {
+                "name": "Jeppiaar Institute of Technology",
+                "type": "Educational Institution",
+                "relationship": "Founded by Dr. J. Jeppiaar, an entity of Jeppiaar Remibai Educational Trust (related to Jeppiaar Educational Trust)"
+            },
+            {
+                "name": "Panimalar Engineering College",
+                "type": "Educational Institution",
+                "relationship": "Founded by Dr. J. Jeppiaar"
+            },
+            {
+                "name": "St. Joseph's College of Engineering",
+                "type": "Educational Institution",
+                "relationship": "Founded by Dr. J. Jeppiaar"
+            },
+            {
+                "name": "Jeppiaar University",
+                "type": "Educational Institution",
+                "relationship": "Extension of the visionary journey initiated by the late Dr. Jeppiaar, through the Jeppiaar Educational Trust"
             }
         ],
         "relationship_map": [
             {
-                "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
-                "relationship": "is a Deemed to be University recognized by",
+                "source": "Sathyabama Institute of Science and Technology",
+                "relationship": "is recognized as a Deemed to be University by",
                 "target": "University Grants Commission (UGC)"
             },
             {
-                "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+                "source": "Sathyabama Institute of Science and Technology",
                 "relationship": "is accredited with 'A++' Grade by",
-                "target": "NAAC"
+                "target": "NAAC (National Assessment and Accreditation Council)"
             },
             {
-                "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
-                "relationship": "ranked 51st in University Category by",
-                "target": "National Institutional Ranking Framework (NIRF) 2023"
+                "source": "Dr. Jeppiaar",
+                "relationship": "founded",
+                "target": "Sathyabama Institute of Science and Technology"
             },
             {
-                "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
-                "relationship": "has academic collaboration with",
-                "target": "University of Dayton, USA"
+                "source": "Sathyabama Institute of Science and Technology",
+                "relationship": "is located in",
+                "target": "Chennai, Tamil Nadu, India"
             },
             {
-                "source": "Sathyabama Institute of Science and Technology (Deemed to be University)",
-                "relationship": "ranked in 'Band Excellent' by",
-                "target": "Atal Ranking of Institutions on Innovation Achievements (ARIIA) 2021"
+                "source": "Sathyabama Educational Trust",
+                "relationship": "manages",
+                "target": "Sathyabama Institute of Science and Technology"
             }
         ],
         "institution_network": [
             {
-                "name": "University of California, Davis",
-                "type": "Academic Institution",
-                "relationship": "International Collaboration (Research, Student Exchange)"
+                "name": "University of California, Davis, USA",
+                "type": "University",
+                "relationship": "MoU for student exchange, faculty exchange, research collaboration, joint conferences, and workshops"
             },
             {
-                "name": "Tata Consultancy Services (TCS)",
-                "type": "Industry Partner",
-                "relationship": "Industry Connect (Placements, Internships, Training)"
+                "name": "University of South Florida, USA",
+                "type": "University",
+                "relationship": "MoU for student exchange, faculty exchange, research collaboration, joint conferences, and workshops"
             },
             {
-                "name": "CSIR-CECRI (Central Electrochemical Research Institute)",
-                "type": "Research Institution",
-                "relationship": "Research Collaboration"
+                "name": "University of Birmingham, UK",
+                "type": "University",
+                "relationship": "MoU for student exchange, faculty exchange, research collaboration, joint conferences, and workshops"
             },
             {
-                "name": "University of New South Wales",
-                "type": "Academic Institution",
-                "relationship": "International Collaboration (Research, Student Exchange)"
+                "name": "University of Malaya, Malaysia",
+                "type": "University",
+                "relationship": "MoU for student exchange, faculty exchange, research collaboration, joint conferences, and workshops"
             }
         ]
     }

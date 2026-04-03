@@ -1,0 +1,207 @@
+{
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.srmist.edu.in",
+    "affiliating_university": "Deemed University (UGC approved)",
+    "year_of_establishment": 1985,
+    "sanctioned_intake_total": null,
+    "naac_grade": "A++",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Tech",
+      "MBBS",
+      "MBA",
+      "B.Sc"
+    ]
+  },
+  "governing_body": {
+    "name": "SRM Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1969,
+    "registered_address": "SRM Nagar, Kattankulathur, Chengalpattu District, Tamil Nadu 603203, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM University, AP",
+      "SRM Medical College Hospital and Research Centre",
+      "Valliammai Engineering College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Dr. T. R. Paarivendhar",
+        "designation": "Founder Chancellor, Managing Trustee",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. P. Sathyanarayanan",
+        "designation": "Pro-Chancellor (Academics), Life Trustee",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. C. Muthamizhchelvan",
+        "designation": "Vice Chancellor, Chairman of the Executive Council",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Mrs. P. Easwari",
+        "designation": "Life Trustee",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Mr. S. Niranjan",
+        "designation": "Trustee",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": 2676.0,
+    "margins": 26.5
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 80.0,
+    "median_salary_overall": 6.0,
+    "top_recruiters": [
+      "Amazon",
+      "Microsoft",
+      "Google",
+      "Deloitte",
+      "TCS"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Founder and highest authority",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. P. Ravi",
+      "designation": "President",
+      "relationship_to_institution": "Top executive leadership",
+      "experience": "30+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice Chancellor",
+      "relationship_to_institution": "Chief academic and administrative officer",
+      "experience": "30+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "SRM Group",
+      "type": "Conglomerate/Educational Group",
+      "relationship": "SRM Institute of Science and Technology is the flagship institution of the SRM Group, founded by T. R. Paarivendhar."
+    },
+    {
+      "name": "SRM University - AP (Andhra Pradesh)",
+      "type": "University",
+      "relationship": "Sister university of SRM Institute of Science and Technology, sharing the same overarching group."
+    },
+    {
+      "name": "SRM University - Haryana",
+      "type": "University",
+      "relationship": "Sister university of SRM Institute of Science and Technology, sharing the same overarching group."
+    },
+    {
+      "name": "SRM University - Sikkim",
+      "type": "University",
+      "relationship": "Sister university of SRM Institute of Science and Technology, sharing the same overarching group."
+    },
+    {
+      "name": "SRM Dental College, Ramapuram",
+      "type": "College",
+      "relationship": "Shares Key Managerial Personnel (KMP) with SRM Institute of Science and Technology, as Dr. K. Ravi is Dean of SRM Dental College, Ramapuram and a member of the Executive Council of SRMIST."
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is a type of",
+      "target": "Deemed University"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "located in",
+      "target": "Chennai, Tamil Nadu, India"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "founded by",
+      "target": "T. R. Pachamuthu"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is part of",
+      "target": "SRM Group"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "has a major campus in",
+      "target": "Kattankulathur"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "IBM",
+      "type": "Industry/Technology Company",
+      "relationship": "Academic-Industry Collaboration, Research Partnership, Curriculum Development"
+    },
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "type": "Industry/IT Services",
+      "relationship": "Placement Partner, Industry-Academia Collaboration, Skill Development"
+    },
+    {
+      "name": "Microsoft",
+      "type": "Industry/Technology Company",
+      "relationship": "Technology Partnership, Skill Development, Student Programs"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "type": "Academic Institution",
+      "relationship": "Student Exchange Program, Academic Collaboration"
+    }
+  ]
+}

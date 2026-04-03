@@ -1,0 +1,198 @@
+{
+  "header": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu"
+  },
+  "eich_score_summary": {
+    "eich_score": 72.15,
+    "gatekeeper_status": "A",
+    "financial_strength_score": 62.28,
+    "outcome_strength_score": 78.36,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "High student intake indicating strong demand",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "institution_profile": {
+    "banking_opportunity_indicators": [
+      {
+        "type": "Salary Accounts",
+        "signal": "80.6% placement indicates strong student onboarding pipeline",
+        "priority": "HIGH"
+      },
+      {
+        "type": "Premium Accounts / Cross-sell",
+        "signal": "Median salary ₹7.5 LPA supports premium banking products",
+        "priority": "HIGH"
+      },
+      {
+        "type": "Fee Collection",
+        "signal": "Large intake (~2190.0) indicates strong fee flow potential",
+        "priority": "HIGH"
+      }
+    ],
+    "entry_strategy": "Engage via placement cell and salary accounts",
+    "narrative": "The institution demonstrates strong \noutcome performance with placement at 80.6% and median salary at ₹7.5 LPA.\n\nThis supports opportunities in student banking, fee collection, and cross-selling.",
+    "naac_grade": "A++",
+    "affiliating_university": "Anna University",
+    "website": "https://www.psgtech.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 80.6,
+    "median_salary_lpa": 7.5,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Goldman Sachs",
+      "Texas Instruments"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governing_body": {
+    "entity_name": "PSG & Sons' Charities Trust",
+    "entity_type": "Trust",
+    "year_established": 1926,
+    "registered_address": "PSG & Sons' Charities, Post Box No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India.",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council",
+        "confidence_score": 0.9125,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal; Ex-Officio/Member Secretary, Governing Council",
+        "confidence_score": 0.8775,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "G. R. Karthikeyan",
+        "designation": "Governing Body Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Sashi Shekhar Mohanty",
+        "designation": "Governing Body Member / Management (Representing Industry)",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Prof. Nurni N Viswanathan",
+        "designation": "Governing Body Member / Management (Representing Educationist)",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "trustee_display": [
+      "L. Gopalakrishnan (Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council)\nConfidence: 91%\nSource: official_website",
+      "Dr. K. Prakasan (Principal; Ex-Officio/Member Secretary, Governing Council)\nConfidence: 88%\nSource: official_website",
+      "G. R. Karthikeyan (Governing Body Member / Management)\nConfidence: 80%\nSource: official_website",
+      "Sashi Shekhar Mohanty (Governing Body Member / Management (Representing Industry))\nConfidence: 80%\nSource: official_website",
+      "Prof. Nurni N Viswanathan (Governing Body Member / Management (Representing Educationist))\nConfidence: 80%\nSource: official_website"
+    ]
+  },
+  "key_managerial_persons": [
+    {
+      "name": "L. Gopalakrishnan",
+      "designation": "Chairman, Governing Council",
+      "rm_role": "Gatekeeper",
+      "score": 3
+    },
+    {
+      "name": "P. Radhakrishnan",
+      "designation": "Principal",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "K. Natarajan",
+      "designation": "Registrar",
+      "rm_role": "Influencer",
+      "score": 1
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Tata Consultancy Services (TCS)",
+      "relationship": "MoU for faculty and student training, internships, projects, and consultancy"
+    },
+    {
+      "name": "Infosys",
+      "relationship": "MoU for faculty and student training, internships, projects, and consultancy"
+    },
+    {
+      "name": "RWTH Aachen University",
+      "relationship": "Student exchange, faculty exchange, joint research, and dual degree programs"
+    },
+    {
+      "name": "University of Toledo",
+      "relationship": "Student exchange, faculty exchange, joint research, and dual degree programs"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Accounts",
+      "description": "Placement 80.6% and salary ₹7.5 LPA",
+      "potential_value": "High",
+      "priority_rank": 1
+    },
+    {
+      "indicator_type": "Vendor Ecosystem",
+      "description": "9 ecosystem links",
+      "potential_value": "Medium",
+      "priority_rank": 2
+    }
+  ],
+  "highlights": [
+    "Strong placement performance",
+    "Healthy median salary levels",
+    "Top-tier NAAC accreditation",
+    "Financial strength derived via proxy model"
+  ]
+}

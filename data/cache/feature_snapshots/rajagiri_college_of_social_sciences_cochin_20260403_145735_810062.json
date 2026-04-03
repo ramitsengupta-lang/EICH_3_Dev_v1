@@ -1,0 +1,48 @@
+{
+  "snapshot_id": "6a86454b-5553-4725-8210-b1f8fa321c20",
+  "institution_name": "Rajagiri College of Social Sciences",
+  "city": "Cochin",
+  "metadata": {
+    "extraction_version": "unknown",
+    "scoring_version": "score-v1",
+    "model_version": "unknown",
+    "timestamp": "2026-04-03T14:57:35.809743+00:00"
+  },
+  "features": {
+    "placement_rate_overall": {
+      "value": 77.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "median_salary_overall": {
+      "value": 6.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "revenue": {
+      "value": 713300000.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "margins": {
+      "value": 20.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "sanctioned_intake_total": {
+      "value": 1740.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "naac_grade": {
+      "value": "A++",
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "city": {
+      "value": "Cochin",
+      "state": "observed",
+      "confidence": 1.0
+    }
+  }
+}

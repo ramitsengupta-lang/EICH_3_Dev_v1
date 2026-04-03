@@ -1,0 +1,204 @@
+{
+  "institution_profile": {
+    "institution_name": "Sathyabama Institute of Science and Technology (Deemed to be University)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.sathyabama.ac.in",
+    "affiliating_university": "Deemed to be University (under Section 3 of UGC Act, 1956)",
+    "year_of_establishment": 1987,
+    "sanctioned_intake_total": null,
+    "naac_grade": "A++",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Computer Science and Engineering",
+      "Electronics and Communication Engineering",
+      "Mechanical Engineering",
+      "Master of Business Administration",
+      "Biotechnology"
+    ]
+  },
+  "governing_body": {
+    "name": "Sathyabama Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1987,
+    "registered_address": "Jeppiaar Nagar, Rajiv Gandhi Salai, Sholinganallur, Chennai - 600 119, Tamil Nadu, India",
+    "institutions_operated": [
+      "Sathyabama Institute of Science and Technology"
+    ],
+    "key_trustees": [
+      {
+        "name": "Dr. Marie Johnson",
+        "designation": "President",
+        "confidence_score": 0.9125,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Ms. Maria Bernadette Tamilarasi",
+        "designation": "Vice President",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Mr. J. Arul Selvan",
+        "designation": "Vice President",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Ms. Maria Catherine Jayapriya",
+        "designation": "Vice President",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. Mariazeena Johnson",
+        "designation": "Chancellor",
+        "confidence_score": 0.7375,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.4,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 91.87,
+    "median_salary_overall": 5.57,
+    "top_recruiters": [
+      "Amazon",
+      "Infosys",
+      "Accenture",
+      "TCS",
+      "Wipro"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. Mariazeena Johnson",
+      "designation": "Chancellor",
+      "relationship_to_institution": "Chancellor",
+      "experience": "20+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. Marie Johnson",
+      "designation": "President",
+      "relationship_to_institution": "President",
+      "experience": "15+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. T. Sasipraba",
+      "designation": "Vice Chancellor",
+      "relationship_to_institution": "Vice Chancellor",
+      "experience": "30+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Jeppiaar Engineering College",
+      "type": "Educational Institution",
+      "relationship": "Founded by Dr. J. Jeppiaar, established under Jeppiaar Educational Trust"
+    },
+    {
+      "name": "Jeppiaar Institute of Technology",
+      "type": "Educational Institution",
+      "relationship": "Founded by Dr. J. Jeppiaar, an entity of Jeppiaar Remibai Educational Trust (related to Jeppiaar Educational Trust)"
+    },
+    {
+      "name": "Panimalar Engineering College",
+      "type": "Educational Institution",
+      "relationship": "Founded by Dr. J. Jeppiaar"
+    },
+    {
+      "name": "St. Joseph's College of Engineering",
+      "type": "Educational Institution",
+      "relationship": "Founded by Dr. J. Jeppiaar"
+    },
+    {
+      "name": "Jeppiaar University",
+      "type": "Educational Institution",
+      "relationship": "Extension of the visionary journey initiated by the late Dr. Jeppiaar, through the Jeppiaar Educational Trust"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Sathyabama Institute of Science and Technology",
+      "relationship": "is recognized as a Deemed to be University by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology",
+      "relationship": "is accredited with 'A++' Grade by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    },
+    {
+      "source": "Dr. Jeppiaar",
+      "relationship": "founded",
+      "target": "Sathyabama Institute of Science and Technology"
+    },
+    {
+      "source": "Sathyabama Institute of Science and Technology",
+      "relationship": "is located in",
+      "target": "Chennai, Tamil Nadu, India"
+    },
+    {
+      "source": "Sathyabama Educational Trust",
+      "relationship": "manages",
+      "target": "Sathyabama Institute of Science and Technology"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of California, Davis, USA",
+      "type": "University",
+      "relationship": "MoU for student exchange, faculty exchange, research collaboration, joint conferences, and workshops"
+    },
+    {
+      "name": "University of South Florida, USA",
+      "type": "University",
+      "relationship": "MoU for student exchange, faculty exchange, research collaboration, joint conferences, and workshops"
+    },
+    {
+      "name": "University of Birmingham, UK",
+      "type": "University",
+      "relationship": "MoU for student exchange, faculty exchange, research collaboration, joint conferences, and workshops"
+    },
+    {
+      "name": "University of Malaya, Malaysia",
+      "type": "University",
+      "relationship": "MoU for student exchange, faculty exchange, research collaboration, joint conferences, and workshops"
+    }
+  ]
+}

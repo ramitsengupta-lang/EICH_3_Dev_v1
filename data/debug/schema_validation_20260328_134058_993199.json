@@ -1,0 +1,171 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com.",
+      "B.A. English",
+      "M.Sc. Physics",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Committee",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Madurai Jesuit Province, Beschi College, Dindigul Road, K. Pudur, Madurai - 625007, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Palayamkottai",
+      "Arul Anandar College, Karumathur",
+      "Loyola Institute of Technology, Chennai"
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 62.64,
+    "median_salary_overall": 400000.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": null,
+      "email": "rector@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. B. J. Pulley, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary & Correspondent",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": null,
+      "email": "principal@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits)",
+        "kmp_matches": [],
+        "source": "LIBA website (liba.edu), Loyola College website (loyolacollege.edu.in)"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "St. Joseph's College (Autonomous), Bangalore",
+      "type": "Arts and Science College",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits)",
+        "kmp_matches": [],
+        "source": "St. Joseph's College website (sjc.ac.in)"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "St. Xavier's College, Kolkata",
+      "type": "Arts, Science and Commerce College",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of Jesus (Jesuits)",
+        "kmp_matches": [],
+        "source": "St. Xavier's College website (sxccal.edu)"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "established in",
+      "target": "1925"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "located in",
+      "target": "Chennai, Tamil Nadu, India"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Lille, France",
+      "type": "Academic Institution",
+      "relationship": "MoU for academic collaboration, student/faculty exchange, and joint research"
+    },
+    {
+      "name": "University of Siena, Italy",
+      "type": "Academic Institution",
+      "relationship": "MoU for academic collaboration, student/faculty exchange, and joint research"
+    },
+    {
+      "name": "University of Antwerp, Belgium",
+      "type": "Academic Institution",
+      "relationship": "MoU for academic collaboration, student/faculty exchange, and joint research"
+    },
+    {
+      "name": "University of South-Eastern Norway (USN), Norway",
+      "type": "Academic Institution",
+      "relationship": "MoU for academic collaboration, student/faculty exchange, and joint research"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

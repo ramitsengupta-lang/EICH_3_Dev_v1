@@ -1,0 +1,171 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Bachelor of Commerce (B.Com)",
+      "Bachelor of Science (B.Sc.) Physics",
+      "Bachelor of Arts (B.A.) English",
+      "Master of Science (M.Sc.) Computer Science",
+      "Master of Arts (M.A.) Social Work"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Curia Generalizia della Compagnia di Gesù, Borgo Santo Spirito 4, 00193 Roma, Italy",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Kolkata",
+      "St. Xavier's College, Mumbai"
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 90.0,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "Accenture",
+      "Amazon",
+      "Cognizant",
+      "Deloitte",
+      "Infosys"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Spiritual head of the institution",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Pulley, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Academic and administrative head of the institution",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Key administrative role",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "educational institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College Society manages LIBA"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College of Education (LCE)",
+      "type": "educational institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College Society manages LCE; Rev. Fr. V. Sahararaj, S.J. is KMP of Loyola College and LCE"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology (LICET)",
+      "type": "educational institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College Society manages LICET"
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is managed by",
+      "target": "Society of Jesus"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is located in",
+      "target": "Chennai, Tamil Nadu, India"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is an",
+      "target": "autonomous college"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Indian Institute of Technology Madras (IIT-M)",
+      "type": "Institute of National Importance",
+      "relationship": "Research, Faculty Exchange"
+    },
+    {
+      "name": "University of Mainz",
+      "type": "University",
+      "relationship": "Student Exchange, Research"
+    },
+    {
+      "name": "Central Leather Research Institute (CLRI)",
+      "type": "Research Institute",
+      "relationship": "Research"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Student Exchange, Research"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

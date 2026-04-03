@@ -1,0 +1,429 @@
+{
+  "institution_profile": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.srmist.edu.in",
+    "affiliating_university": "Deemed University (self-affiliating)",
+    "year_of_establishment": 1985,
+    "sanctioned_intake_total": "Not reported",
+    "naac_grade": "A++",
+    "regulatory_body": "UGC",
+    "main_programs": [
+      "B.Tech",
+      "MBBS",
+      "MBA",
+      "B.Sc",
+      "M.Tech"
+    ]
+  },
+  "governing_body": {
+    "name": "SRM Educational Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1969,
+    "registered_address": "No. 3, Veerasamy Street, West Mambalam, Chennai - 600 033, Tamil Nadu, India",
+    "institutions_operated": [
+      "SRM Institute of Science and Technology",
+      "SRM University, Andhra Pradesh",
+      "SRM University, Delhi-NCR, Sonepat",
+      "SRM University, Sikkim",
+      "SRM Arts and Science College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Dr. T. R. Paarivendhar",
+        "designation": "Founder Chancellor, Managing Trustee",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government",
+        "role": "Founder Chancellor, Managing Trustee"
+      },
+      {
+        "name": "Dr. Ravi Pachamuthu",
+        "designation": "Pro-Chancellor (Administration), Life Trustee",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government",
+        "role": "Pro-Chancellor (Administration), Life Trustee"
+      },
+      {
+        "name": "Dr. P. Sathyanarayanan",
+        "designation": "Pro-Chancellor (Academics), Life Trustee",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government",
+        "role": "Pro-Chancellor (Academics), Life Trustee"
+      },
+      {
+        "name": "Prof. C. Muthamizhchelvan",
+        "designation": "Vice Chancellor, Chairman (Executive Council)",
+        "confidence_score": 0.8925,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "government",
+        "role": "Vice Chancellor, Chairman (Executive Council)"
+      },
+      {
+        "name": "Mrs. P. Eswari",
+        "designation": "Life Trustee",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government",
+        "role": "Life Trustee"
+      }
+    ],
+    "raw_name": "SRM Educational Trust",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": [],
+    "entity_name": "SRM Educational Trust",
+    "entity_type": "Trust",
+    "trustee_display": [
+      "Dr. T. R. Paarivendhar (Founder Chancellor, Managing Trustee)\nConfidence: 89%\nSource: government",
+      "Dr. Ravi Pachamuthu (Pro-Chancellor (Administration), Life Trustee)\nConfidence: 89%\nSource: government",
+      "Dr. P. Sathyanarayanan (Pro-Chancellor (Academics), Life Trustee)\nConfidence: 89%\nSource: government",
+      "Prof. C. Muthamizhchelvan (Vice Chancellor, Chairman (Executive Council))\nConfidence: 89%\nSource: government",
+      "Mrs. P. Eswari (Life Trustee)\nConfidence: 88%\nSource: government"
+    ]
+  },
+  "financial_profile": {
+    "revenue": 26760000000,
+    "margins": 26.5
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 80.0,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "Microsoft",
+      "Google",
+      "Amazon",
+      "TCS",
+      "Accenture"
+    ],
+    "placement_rate_percent": 80.0,
+    "median_salary_lpa": null
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "relationship_to_institution": "Founder and Head of the Institution",
+      "experience": "35+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. P. Sathyanarayanan",
+      "designation": "President",
+      "relationship_to_institution": "Strategic Head of the Institution",
+      "experience": "25+ years",
+      "email": null
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "relationship_to_institution": "Chief Academic and Administrative Officer",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in"
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "located in",
+      "target": "Chennai, Tamil Nadu, India"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "founded in",
+      "target": "1985"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "founded by",
+      "target": "T. R. Pachamuthu"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "is a type of",
+      "target": "deemed university"
+    },
+    {
+      "source": "SRM Institute of Science and Technology",
+      "relationship": "formerly known as",
+      "target": "SRM University"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "relationship": "Research Collaboration (MIT-SRM Joint Research Program)"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "relationship": "Academic Collaboration (student exchange, research, joint programs)"
+    },
+    {
+      "name": "IBM",
+      "relationship": "Industry Partnership (curriculum development, labs, training, research)"
+    },
+    {
+      "name": "National Instruments",
+      "relationship": "Industry Partnership (setting up labs, training, research)"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "SRM Group",
+      "type": "Conglomerate",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "SRM University, Andhra Pradesh",
+      "type": "University",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "SRM University, Haryana",
+      "type": "University",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "SRM University, Sikkim",
+      "type": "University",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "SRM Valliammai Engineering College",
+      "type": "Engineering College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "type": "Salary Account Mandate",
+      "signal": "Estimated ~1600 students placed annually based on inferred institutional scale with median salary ~₹5 LPA",
+      "estimated_value": "Estimated ₹80.0 Cr annual salary flow",
+      "priority": "HIGH",
+      "rank": 1,
+      "banking_angle": "Salary account capture, CASA float creation, and graduate cross-sell pipeline.",
+      "execution_step": "Engage the placement cell to secure a campus salary account mandate for graduating students.",
+      "estimate_basis": "default-based",
+      "inferred": true,
+      "assumptions": [
+        "sanctioned intake defaulted to 2000 because source data is unavailable",
+        "median salary defaulted to 5 LPA because source data is unavailable",
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": true,
+        "placement_rate_missing": false,
+        "salary_missing": true,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Fee Collection",
+      "signal": "Estimated annual fee throughput from default intake assumption and average fee ~₹2.0 lakh per student.",
+      "estimated_value": "Estimated ₹40.0 Cr annual fee collections",
+      "priority": "HIGH",
+      "rank": 2,
+      "banking_angle": "Collection accounts, payment gateway flows, and recurring institutional float.",
+      "execution_step": "Pitch an integrated fee collection stack with payment gateway and reconciliation controls.",
+      "estimate_basis": "default-based",
+      "inferred": true,
+      "assumptions": [
+        "sanctioned intake defaulted to 2000 because source data is unavailable",
+        "median salary defaulted to 5 LPA because source data is unavailable",
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": true,
+        "placement_rate_missing": false,
+        "salary_missing": true,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "CASA Consolidation",
+      "signal": "Estimated CASA pool from salary account balances and institutional operating balances across the group.",
+      "estimated_value": "Estimated ₹32.0–48.0 Cr CASA potential across group entities",
+      "priority": "HIGH",
+      "rank": 3,
+      "banking_angle": "Operating balance capture through salary CASA and institutional current account balances.",
+      "execution_step": "Engage trust and finance leadership to centralize operating balances and salary-linked CASA flows.",
+      "estimate_basis": "default-based",
+      "inferred": true,
+      "assumptions": [
+        "sanctioned intake defaulted to 2000 because source data is unavailable",
+        "median salary defaulted to 5 LPA because source data is unavailable",
+        "placed students inferred from intake and placement rate",
+        "institutional CASA base uses conservative fixed operating balance assumption of 20 Cr"
+      ],
+      "source_flags": {
+        "intake_missing": true,
+        "placement_rate_missing": false,
+        "salary_missing": true,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Loan Pipeline",
+      "signal": "Estimated lending base from ~1600 placed students, average ticket ~₹6 lakh, and conversion ~12%.",
+      "estimated_value": "Estimated ₹11.5–17.3 Cr annual retail loan potential",
+      "priority": "HIGH",
+      "rank": 4,
+      "banking_angle": "Graduate lending pipeline for education refinance, personal loans, and card cross-sell.",
+      "execution_step": "Build a pre-approved student lending program linked to final-year placement outcomes.",
+      "estimate_basis": "default-based",
+      "inferred": true,
+      "assumptions": [
+        "sanctioned intake defaulted to 2000 because source data is unavailable",
+        "median salary defaulted to 5 LPA because source data is unavailable",
+        "placed students inferred from intake and placement rate",
+        "retail loan estimate uses average ticket of 6 lakh and conversion of 12%"
+      ],
+      "source_flags": {
+        "intake_missing": true,
+        "placement_rate_missing": false,
+        "salary_missing": true,
+        "placed_students_inferred": true
+      }
+    }
+  ],
+  "entry_strategy": "Engage at trust level first, anchor centralized collection and CASA, then expand to education loan tie-ups",
+  "narrative": "Institution with NAAC A++ and institutional scale not confirmed from source data presents opportunity for education loan sourcing and institutional cash flow banking.\n\nPresence of governing trust and multiple entities enables centralized banking engagement including CASA consolidation and budgetary control solutions.\n\nAssumption disclosures: Institution scale assumptions are inferred because sanctioned intake is unavailable. Salary-linked opportunity sizing uses fallback assumptions because reported salary data is unavailable.",
+  "intelligence_disclosures": [
+    "Institution scale assumptions are inferred because sanctioned intake is unavailable.",
+    "Salary-linked opportunity sizing uses fallback assumptions because reported salary data is unavailable."
+  ],
+  "header": {
+    "institution_name": "SRM Institute of Science and Technology",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "2026-04-03"
+  },
+  "eich_score_summary": {
+    "eich_score": 83.43,
+    "gatekeeper_status": null,
+    "rating": "AA",
+    "financial_strength_score": 85.9,
+    "outcome_strength_score": 64.0,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Strong financial strength indicators"
+    ],
+    "outcome_score_source": "inferred"
+  },
+  "financial_strength": {
+    "model_used": "direct"
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "experience": "35+ years",
+      "email": null,
+      "rm_role": "Influencer",
+      "score": 1
+    },
+    {
+      "name": "Dr. P. Sathyanarayanan",
+      "designation": "President",
+      "experience": "25+ years",
+      "email": null,
+      "rm_role": "Influencer",
+      "score": 1
+    },
+    {
+      "name": "Dr. C. Muthamizhchelvan",
+      "designation": "Vice-Chancellor",
+      "experience": "30+ years",
+      "email": "vc@srmist.edu.in",
+      "rm_role": "Influencer",
+      "score": 1
+    }
+  ],
+  "associated_entities_disclosure": "Fallback entities remain visible for manual review but are excluded from the validated lead list."
+}

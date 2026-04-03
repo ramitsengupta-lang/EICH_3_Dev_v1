@@ -1,0 +1,172 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu.in/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com. (General)",
+      "M.A. English",
+      "M.Sc. Chemistry",
+      "B.B.A."
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito 4, 00193 Rome, Italy",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Kolkata",
+      "St. Xavier's College, Mumbai",
+      "XLRI - Xavier School of Management, Jamshedpur"
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 77.14,
+    "median_salary_overall": 360000.0,
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Head of the academic and administrative functions",
+      "experience": "19+ years",
+      "email": "principal@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Key administrative and liaison officer",
+      "experience": "19+ years",
+      "email": "secretary@loyolacollege.edu.in"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Head of the Jesuit community and overall spiritual/governing authority",
+      "experience": "24+ years",
+      "email": "rector@loyolacollege.edu.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College and LIBA official websites (Management/About Us sections)"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "Teacher Training College",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College and Loyola College of Education official websites (Management/About Us sections)"
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "St. Joseph's College, Tiruchirappalli",
+      "type": "Arts and Science College",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Loyola College and St. Joseph's College official websites (About Us sections), Jesuit India Province information"
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "ranked by",
+      "target": "NIRF"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "holds status",
+      "target": "Autonomous Institution"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Paris",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "University of Bordeaux",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "University of Geneva",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

@@ -1,0 +1,161 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Computer Science",
+      "B.Com.",
+      "B.A. English",
+      "M.Sc. Physics",
+      "B.Sc. Visual Communication"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Committee",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Jesuit Provincialate, 28-B, Thevaram, Madurai - 625 009, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "St. Xavier's College, Mumbai"
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 80.0,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "TCS",
+      "Cognizant",
+      "Infosys",
+      "Wipro",
+      "Amazon"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary"
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is managed by",
+      "target": "Society of Jesus"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "was founded by",
+      "target": "Society of Jesus"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras, Chennai",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "Anna University, Chennai",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "Indian Institute of Technology Madras (IIT Madras), Chennai",
+      "type": "Research Institution",
+      "relationship": "Research Collaboration"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

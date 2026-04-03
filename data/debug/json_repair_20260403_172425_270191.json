@@ -1,0 +1,196 @@
+{
+  "institution_profile": {
+    "institution_name": "Christ (Deemed to be University)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "website": "https://www.christuniversity.in/",
+    "affiliating_university": "Deemed to be University (under UGC Act)",
+    "year_of_establishment": 2008,
+    "sanctioned_intake_total": null,
+    "naac_grade": "A+",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "Master of Business Administration (MBA)",
+      "Bachelor of Technology (B.Tech)",
+      "Bachelor of Commerce (B.Com)",
+      "Bachelor of Arts (BA)",
+      "Bachelor of Law (LLB)"
+    ]
+  },
+  "governing_body": {
+    "name": "Christ University Trust",
+    "type": "Trust",
+    "governing_committee_name": "Board of Management",
+    "governing_committee_type": "Board",
+    "location": "Bengaluru",
+    "year_established": null,
+    "registered_address": "Hosur Road, Bengaluru - 560029, Karnataka, India",
+    "institutions_operated": [
+      "Christ (Deemed to be University), Bengaluru",
+      "Christ (Deemed to be University), Delhi NCR",
+      "Christ (Deemed to be University), Pune Lavasa"
+    ],
+    "key_trustees": [
+      {
+        "name": "Dr. Jain Mathew",
+        "designation": "Governing Body Member (Dean, School of Business and Management)",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. George Thomas C",
+        "designation": "Governing Body Member (Dean, School of Sciences)",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Prof. G Raghuram",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Prof. H P Khincha",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. Shakuntala Katre",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.775,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 89.0,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "Accenture",
+      "Cognizant",
+      "PwC",
+      "KPMG",
+      "Amazon"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Fr. Dr. Paul Achandy, CMI",
+      "designation": "Chancellor",
+      "relationship_to_institution": "Chancellor",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. Fr. Joseph C.C.",
+      "designation": "Vice Chancellor",
+      "relationship_to_institution": "Vice Chancellor",
+      "experience": "25+ years",
+      "email": "vc@christuniversity.in"
+    },
+    {
+      "name": "Dr. Fr. Abraham V.M.",
+      "designation": "Registrar",
+      "relationship_to_institution": "Registrar",
+      "experience": "25+ years",
+      "email": "registrar@christuniversity.in"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Carmelites of Mary Immaculate (CMI)",
+      "type": "Religious Congregation",
+      "relationship": "Founder and governing body"
+    },
+    {
+      "name": "CHRIST University Society",
+      "type": "Governing Body",
+      "relationship": "Manages the university"
+    },
+    {
+      "name": "CHRIST Trust",
+      "type": "Trust",
+      "relationship": "Established by CMI priests to promote higher education"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "administered by",
+      "target": "Carmelites of Mary Immaculate (CMI)"
+    },
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "evolved from",
+      "target": "Christ College"
+    },
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "granted 'Deemed to be University' status by",
+      "target": "Ministry of Human Resource Development (MHRD), Government of India"
+    },
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Christ (Deemed to be University)",
+      "relationship": "accredited by",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Western Michigan University",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
+    },
+    {
+      "name": "University of Applied Sciences, Würzburg-Schweinfurt (FHWS)",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
+    },
+    {
+      "name": "Griffith University",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
+    },
+    {
+      "name": "Virginia Commonwealth University",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student Exchange, Faculty Exchange, Joint Research, Dual Degree)"
+    }
+  ]
+}

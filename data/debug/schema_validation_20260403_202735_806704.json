@@ -1,0 +1,256 @@
+{
+  "institution_profile": {
+    "institution_name": "Rajagiri College of Social Sciences",
+    "city": "Cochin",
+    "state": "Kerala",
+    "country": "India",
+    "website": "https://www.rcss.rajagiri.edu",
+    "affiliating_university": "Mahatma Gandhi University",
+    "year_of_establishment": 1955,
+    "sanctioned_intake_total": 1740,
+    "naac_grade": "A++",
+    "regulatory_body": "UGC",
+    "main_programs": [
+      "Master of Social Work (MSW)",
+      "Master of Business Administration (MBA)",
+      "Master of Computer Applications (MCA)",
+      "B.Sc. Psychology",
+      "B.Com. Professional"
+    ]
+  },
+  "financial_profile": {
+    "revenue": 713300000.0,
+    "margins": 20.0
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 77.0,
+    "median_salary_overall": 6.0,
+    "top_recruiters": [
+      "Deloitte",
+      "EY",
+      "KPMG",
+      "TCS",
+      "Federal Bank"
+    ],
+    "placement_rate_percent": 77.0,
+    "median_salary_lpa": 6.0
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. Binoy Joseph",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "25+ years",
+      "email": "binoyjoseph@rajagiri.edu"
+    },
+    {
+      "name": "Rev. Fr. Dr. Jose Kuriedath CMI",
+      "designation": "Manager",
+      "relationship_to_institution": "Manager",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. S. Sheela",
+      "designation": "Vice Principal",
+      "relationship_to_institution": "Vice Principal",
+      "experience": "27+ years",
+      "email": "sheela@rajagiri.edu"
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "established by",
+      "target": "Carmelites of Mary Immaculate (CMI)"
+    },
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "established in",
+      "target": "1955"
+    },
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "affiliated to",
+      "target": "Mahatma Gandhi University, Kottayam"
+    },
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "recognized by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Rajagiri College of Social Sciences",
+      "relationship": "approved by",
+      "target": "All India Council for Technical Education (AICTE)"
+    }
+  ],
+  "governing_body": {
+    "name": "Carmelites of Mary Immaculate (CMI)",
+    "type": "Religious Order",
+    "governing_committee_name": null,
+    "governing_committee_type": null,
+    "year_established": 1831,
+    "registered_address": "CMI Generalate, Dharmaram College P.O., Bangalore - 560 029, Karnataka, India",
+    "institutions_operated": [
+      "Rajagiri School of Engineering & Technology",
+      "Rajagiri Business School",
+      "Christ University, Bangalore",
+      "Amala Institute of Medical Sciences",
+      "Dharmaram Vidya Kshetram"
+    ],
+    "key_trustees": [
+      {
+        "name": "Rev.Fr. Benny Nalkkara CMI",
+        "designation": "Chairman / Provincial, Sacred Heart CMI Province",
+        "confidence_score": 0.905,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. Fr. Mathew Koikara CMI",
+        "designation": "Vicar Provincial and Pastoral Ministry",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Dr. Binoy Joseph",
+        "designation": "Associate Director",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Prof. Arun A Elias",
+        "designation": "Dean & Director, RBS",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. Fr (Dr) Saju MD CMI Ph.D",
+        "designation": "Principal & Ex-Officio Secretary",
+        "confidence_score": 0.87,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.8,
+          "ai": 1.0
+        },
+        "source_type": "government"
+      }
+    ],
+    "raw_name": "Carmelites of Mary Immaculate (CMI)",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "institution_network": [
+    {
+      "name": "University of Applied Sciences, Würzburg-Schweinfurt (FHWS), Germany",
+      "type": "University",
+      "relationship": "Student Exchange, Faculty Exchange, Joint Research, Dual Degree Programme (MBA)"
+    },
+    {
+      "name": "University of Applied Sciences, Emden/Leer, Germany",
+      "type": "University",
+      "relationship": "Student Exchange, Faculty Exchange, Joint Research"
+    },
+    {
+      "name": "University of Boras, Sweden",
+      "type": "University",
+      "relationship": "Student Exchange, Faculty Exchange, Joint Research"
+    },
+    {
+      "name": "University of Eastern Finland",
+      "type": "University",
+      "relationship": "Student Exchange, Faculty Exchange, Joint Research"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "Carmelites of Mary Immaculate (CMI) congregation",
+      "type": "Religious Congregation",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Sacred Heart Province, Cochin of the Carmelites of Mary Immaculate (CMI)",
+      "type": "Religious Province",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Rajagiri Vidyapeetham",
+      "type": "Educational Group/Umbrella Organization",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Rajagiri Centre for Business Studies (RCBS)",
+      "type": "Business School/Department",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Rajagiri School of Engineering and Technology",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    }
+  ],
+  "banking_opportunity_indicators": []
+}

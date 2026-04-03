@@ -1,0 +1,16 @@
+{
+  "official_name": "Stella Maris College (Autonomous)",
+  "website": "https://stellamariscollege.edu.in/",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "affiliating_university": "University of Madras",
+  "year_of_establishment": 1947,
+  "confidence_score": "high",
+  "verification_status": "verified",
+  "verification_sources": [
+    "https://stellamariscollege.edu.in/",
+    "https://en.wikipedia.org/wiki/Stella_Maris_College,_Chennai"
+  ],
+  "disambiguation_candidates": []
+}

@@ -1,0 +1,418 @@
+{
+  "institution_profile": {
+    "institution_name": "Dwarkadas J. Sanghvi College of Engineering",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "website": "https://www.djsce.ac.in/",
+    "affiliating_university": "University of Mumbai",
+    "year_of_establishment": 1994,
+    "sanctioned_intake_total": 1440,
+    "naac_grade": "A",
+    "regulatory_body": "AICTE",
+    "main_programs": [
+      "Computer Engineering",
+      "Information Technology",
+      "Electronics Engineering",
+      "Mechanical Engineering",
+      "Artificial Intelligence and Data Science"
+    ]
+  },
+  "governing_body": {
+    "name": "Shri Vile Parle Kelavani Mandal (SVKM)",
+    "type": "Trust",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Mumbai, Maharashtra, India",
+    "year_established": 1934,
+    "registered_address": "NMIMS New Building, 1st Floor, V. L. Mehta Road, Vile Parle (W), Mumbai – 400 056, Maharashtra, India.",
+    "institutions_operated": [
+      "Narsee Monjee Institute of Management Studies (NMIMS)",
+      "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce and Economics",
+      "N.M. College of Commerce and Economics",
+      "Dwarkadas J. Sanghvi College of Engineering",
+      "Usha Pravin Gandhi College of Arts, Science and Commerce"
+    ],
+    "key_trustees": [
+      {
+        "name": "Shri. Amrish R. Patel",
+        "designation": "Chairman",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website",
+        "role": "Chairman"
+      },
+      {
+        "name": "Dr. Hari Vasudevan",
+        "designation": "Member Secretary",
+        "confidence_score": 0.865,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.9
+        },
+        "source_type": "official_website",
+        "role": "Member Secretary"
+      },
+      {
+        "name": "Shri. Bharat M. Sanghvi",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website",
+        "role": "Governing Body Member"
+      },
+      {
+        "name": "Shri. Jayant P. Gandhi",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website",
+        "role": "Governing Body Member"
+      },
+      {
+        "name": "Shri Nayan Patel",
+        "designation": "Governing Body Member",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website",
+        "role": "Governing Body Member"
+      }
+    ],
+    "raw_name": "Shri Vile Parle Kelavani Mandal (SVKM)",
+    "raw_type": "Trust",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": [],
+    "entity_name": "Shri Vile Parle Kelavani Mandal (SVKM)",
+    "entity_type": "Trust",
+    "trustee_display": [
+      "Shri. Amrish R. Patel (Chairman)\nConfidence: 90%\nSource: official_website",
+      "Dr. Hari Vasudevan (Member Secretary)\nConfidence: 86%\nSource: official_website",
+      "Shri. Bharat M. Sanghvi (Governing Body Member)\nConfidence: 80%\nSource: official_website",
+      "Shri. Jayant P. Gandhi (Governing Body Member)\nConfidence: 80%\nSource: official_website",
+      "Shri Nayan Patel (Governing Body Member)\nConfidence: 80%\nSource: official_website"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 57.78,
+    "median_salary_overall": 10.4,
+    "top_recruiters": [
+      "Amazon",
+      "Google",
+      "JP Morgan",
+      "Microsoft",
+      "Infosys"
+    ],
+    "placement_rate_percent": 57.78,
+    "median_salary_lpa": 10.4
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. Hari Vasudevan",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "30+ years",
+      "email": "principal@djsce.ac.in"
+    },
+    {
+      "name": "Shri. P. M. Sanghvi",
+      "designation": "Hon. Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Shri. J. V. Sanghvi",
+      "designation": "President",
+      "relationship_to_institution": "President",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is affiliated to",
+      "target": "University of Mumbai"
+    },
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is approved by",
+      "target": "AICTE"
+    },
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is recognized by",
+      "target": "DTE, Government of Maharashtra"
+    },
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is managed by",
+      "target": "Shri Vile Parle Kelavani Mandal (SVKM)"
+    },
+    {
+      "source": "Dwarkadas J. Sanghvi College of Engineering",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "TCS (Tata Consultancy Services)",
+      "relationship": "Faculty development, student internships, and projects"
+    },
+    {
+      "name": "Infosys",
+      "relationship": "Campus connect program, faculty training, and student skill development"
+    },
+    {
+      "name": "NVIDIA",
+      "relationship": "AI/ML related training and research"
+    },
+    {
+      "name": "Cisco",
+      "relationship": "Networking academy program"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "Mithibai College of Arts",
+      "type": "College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "Narsee Monjee College of Commerce and Economics",
+      "type": "College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "Shri Bhagubhai Mafatlal Polytechnic",
+      "type": "Polytechnic",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "SVKM's NMIMS",
+      "type": "Deemed-to-be-University",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    },
+    {
+      "name": "Jitendra Chauhan College of Law",
+      "type": "College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "confidence_breakdown": {},
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true,
+      "disclosure": null
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "type": "CASA Consolidation",
+      "signal": "Estimated CASA pool from salary account balances and institutional operating balances across the group.",
+      "estimated_value": "Estimated ₹33.0–49.5 Cr CASA potential across group entities",
+      "priority": "HIGH",
+      "rank": 3,
+      "banking_angle": "Operating balance capture through salary CASA and institutional current account balances.",
+      "execution_step": "Engage trust and finance leadership to centralize operating balances and salary-linked CASA flows.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate",
+        "institutional CASA base uses conservative fixed operating balance assumption of 20 Cr"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Salary Account Mandate",
+      "signal": "Estimated ~832 students placed annually based on institutional scale with median salary ~₹10.4 LPA",
+      "estimated_value": "Estimated ₹86.5 Cr annual salary flow",
+      "priority": "MEDIUM",
+      "rank": 1,
+      "banking_angle": "Salary account capture, CASA float creation, and graduate cross-sell pipeline.",
+      "execution_step": "Engage the placement cell to secure a campus salary account mandate for graduating students.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Fee Collection",
+      "signal": "Estimated annual fee throughput from intake ~1440 and average fee ~₹2.0 lakh per student.",
+      "estimated_value": "Estimated ₹28.8 Cr annual fee collections",
+      "priority": "MEDIUM",
+      "rank": 2,
+      "banking_angle": "Collection accounts, payment gateway flows, and recurring institutional float.",
+      "execution_step": "Pitch an integrated fee collection stack with payment gateway and reconciliation controls.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    },
+    {
+      "type": "Loan Pipeline",
+      "signal": "Estimated lending base from ~832 placed students, average ticket ~₹6 lakh, and conversion ~12%.",
+      "estimated_value": "Estimated ₹6.0–9.0 Cr annual retail loan potential",
+      "priority": "MEDIUM",
+      "rank": 4,
+      "banking_angle": "Graduate lending pipeline for education refinance, personal loans, and card cross-sell.",
+      "execution_step": "Build a pre-approved student lending program linked to final-year placement outcomes.",
+      "estimate_basis": "mixed",
+      "inferred": true,
+      "assumptions": [
+        "placed students inferred from intake and placement rate",
+        "retail loan estimate uses average ticket of 6 lakh and conversion of 12%"
+      ],
+      "source_flags": {
+        "intake_missing": false,
+        "placement_rate_missing": false,
+        "salary_missing": false,
+        "placed_students_inferred": true
+      }
+    }
+  ],
+  "entry_strategy": "Engage at trust level first, anchor centralized collection and CASA, then expand to education loan tie-ups",
+  "narrative": "Institution with NAAC A and scale (~1440) presents opportunity for education loan sourcing and institutional cash flow banking.\n\nPresence of governing trust and multiple entities enables centralized banking engagement including CASA consolidation and budgetary control solutions.",
+  "intelligence_disclosures": [],
+  "header": {
+    "institution_name": "Dwarkadas J. Sanghvi College of Engineering",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "report_date": "2026-04-03"
+  },
+  "eich_score_summary": {
+    "eich_score": 59.92,
+    "gatekeeper_status": null,
+    "rating": "BBB",
+    "financial_strength_score": 45.28,
+    "outcome_strength_score": 74.67,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.02,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Strong NAAC accreditation",
+      "Financial strength estimated using proxy model",
+      "Strong outcome performance indicators"
+    ],
+    "outcome_score_source": "reported"
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. Hari Vasudevan",
+      "designation": "Principal",
+      "experience": "30+ years",
+      "email": "principal@djsce.ac.in",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "Shri. P. M. Sanghvi",
+      "designation": "Hon. Secretary",
+      "experience": null,
+      "email": null,
+      "rm_role": "Gatekeeper",
+      "score": 3
+    },
+    {
+      "name": "Shri. J. V. Sanghvi",
+      "designation": "President",
+      "experience": null,
+      "email": null,
+      "rm_role": "Influencer",
+      "score": 1
+    }
+  ],
+  "associated_entities_disclosure": "Fallback entities remain visible for manual review but are excluded from the validated lead list."
+}

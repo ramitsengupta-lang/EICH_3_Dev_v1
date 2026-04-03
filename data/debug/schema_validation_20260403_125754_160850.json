@@ -1,0 +1,257 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1870,
+    "sanctioned_intake_total": null,
+    "naac_grade": "A++",
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com.",
+      "B.A. Economics",
+      "M.Sc. Chemistry",
+      "M.A. English"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Curia Generalizia della Compagnia di Gesù, Borgo Santo Spirito 4, 00193 Roma, Italy",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bangalore",
+      "Xavier School of Management (XLRI), Jamshedpur",
+      "Georgetown University"
+    ],
+    "key_trustees": [
+      {
+        "name": "Rev. Dr. Britto, S.J.",
+        "designation": "Provincial and President, Loyola Institutions, Chennai (Chairman of Governing Body)",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. J. Antony Robinson, S.J.",
+        "designation": "Rector and Vice-President, Loyola Institutions, Chennai",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. Dr. D. Thomas Alexander, S.J.",
+        "designation": "Secretary and Correspondent, Loyola College, Chennai",
+        "confidence_score": 0.855,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.8
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. Dr. D. Selvanayakam, S.J.",
+        "designation": "Secretary and Treasurer, Loyola College Society, Chennai",
+        "confidence_score": 0.82,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.8,
+          "ai": 0.8
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. Dr. B. Jeyaraj, S.J.",
+        "designation": "Secretary, Loyola College, Chennai",
+        "confidence_score": 0.82,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.8,
+          "ai": 0.8
+        },
+        "source_type": "government"
+      }
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 90.0,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "TCS",
+      "Cognizant",
+      "Infosys",
+      "Wipro",
+      "Accenture"
+    ],
+    "placement_rate_percent": 90.0,
+    "median_salary_lpa": 5.88
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [],
+  "relationship_map": [
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "has status",
+      "target": "Autonomous Institution"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "located in",
+      "target": "Chennai, Tamil Nadu, India"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Paris",
+      "type": "University",
+      "relationship": "Student exchange, faculty exchange, research collaboration"
+    },
+    {
+      "name": "University of Dayton",
+      "type": "University",
+      "relationship": "Student exchange, faculty exchange, research collaboration"
+    },
+    {
+      "name": "Sophia University",
+      "type": "University",
+      "relationship": "Student exchange, faculty exchange"
+    },
+    {
+      "name": "University of Malaya",
+      "type": "University",
+      "relationship": "Research collaboration"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "Loyola College of Education",
+      "type": "Higher Education Institution",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Higher Education Institution",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola-ICAM College of Engineering and Technology (LICET)",
+      "type": "Higher Education Institution",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola Academy, Vadamelpakkam",
+      "type": "Educational Institution",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College, Vettavalam",
+      "type": "Higher Education Institution",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    }
+  ],
+  "banking_opportunity_indicators": []
+}

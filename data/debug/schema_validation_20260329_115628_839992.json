@@ -1,0 +1,172 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Com. (General)",
+      "B.Sc. Physics",
+      "B.A. English",
+      "M.Sc. Computer Science",
+      "M.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Loyola College Society",
+    "type": "Society",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Loyola College Campus, Sterling Road, Nungambakkam, Chennai - 600034, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Joseph's College, Tiruchirappalli",
+      "Loyola Institute of Business Administration (LIBA), Chennai",
+      "Arul Anandar College, Madurai",
+      "Loyola College of Education, Chennai"
+    ],
+    "raw_name": "Loyola College Society",
+    "raw_type": "Society",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 90.0,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "Accenture",
+      "Amazon",
+      "Cognizant",
+      "Infosys",
+      "Wipro"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayakam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration",
+      "type": "Higher Education Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College of Education",
+      "type": "Higher Education Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology",
+      "type": "Higher Education Institution",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": null
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "is affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "is administered by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "holds accreditation from",
+      "target": "NAAC (National Assessment and Accreditation Council)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "has been granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "is located in",
+      "target": "Nungambakkam, Chennai, Tamil Nadu, India"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Paris",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "University of Wuppertal",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "University of Siena",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "University of Malaya",
+      "type": "University",
+      "relationship": "Academic Collaboration"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

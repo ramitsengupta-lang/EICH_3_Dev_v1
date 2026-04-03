@@ -1,0 +1,208 @@
+{
+  "institution_profile": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.psgtech.edu",
+    "affiliating_university": "Anna University",
+    "year_of_establishment": 1926,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "AICTE",
+    "main_programs": [
+      "B.E. Computer Science and Engineering",
+      "B.E. Mechanical Engineering",
+      "B.E. Electronics and Communication Engineering",
+      "B.Tech. Information Technology",
+      "Master of Business Administration (MBA)"
+    ]
+  },
+  "governing_body": {
+    "name": "PSG & Sons' Charities Trust",
+    "type": "Trust",
+    "governing_committee_name": "Governing Council",
+    "governing_committee_type": "Council",
+    "location": null,
+    "year_established": 1926,
+    "registered_address": "P.B. No. 1609, Peelamedu, Coimbatore - 641004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council",
+        "confidence_score": 0.925,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "G. R. Karthikeyan",
+        "designation": "Chairman, PSG Trust; Member / Management, Governing Council",
+        "confidence_score": 0.925,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "V. Lakshminarayana Swamy",
+        "designation": "Trustee, PSG Trust",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "J. Anand",
+        "designation": "Trustee, PSG Trust",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "P. Adhitya",
+        "designation": "Trustee, PSG Trust",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 85.0,
+    "median_salary_overall": 7.5,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Adobe",
+      "Goldman Sachs"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "relationship_to_institution": "Managing Trustee",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "30+ years",
+      "email": "principal@psgtech.ac.in"
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": "35+ years",
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "PSG Sarvajana High School",
+      "type": "School",
+      "relationship": "Shares the same governing body (PSG & Sons' Charities Trust)"
+    },
+    {
+      "name": "PSG Industrial Institute",
+      "type": "Industrial Institute",
+      "relationship": "Shares the same governing body (PSG & Sons' Charities Trust)"
+    },
+    {
+      "name": "PSG Polytechnic College",
+      "type": "Polytechnic College",
+      "relationship": "Shares the same governing body (PSG & Sons' Charities Trust)"
+    },
+    {
+      "name": "PSG College of Arts and Sciences",
+      "type": "College",
+      "relationship": "Shares the same governing body (PSG & Sons' Charities Trust)"
+    },
+    {
+      "name": "PSG Institute of Medical Sciences and Research",
+      "type": "Medical College and Research Institute",
+      "relationship": "Shares the same governing body (PSG & Sons' Charities Trust)"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "PSG College of Technology",
+      "relationship": "founded by",
+      "target": "PSG & Sons' Charities Trust"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "affiliated to",
+      "target": "Anna University"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "is an",
+      "target": "autonomous institution"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "is a",
+      "target": "government-aided institution"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "evolved from",
+      "target": "PSG Industrial Institute"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "TCS",
+      "type": "Industry",
+      "relationship": "MoU for industry-academia collaboration (placements, projects, training)"
+    },
+    {
+      "name": "Robert Bosch",
+      "type": "Industry",
+      "relationship": "MoU for industry-academia collaboration (research, training, projects)"
+    },
+    {
+      "name": "University of Toledo, USA",
+      "type": "Academic Institution (International)",
+      "relationship": "MoU for Dual Degree, Student Exchange, Faculty Exchange, Joint Research"
+    },
+    {
+      "name": "RWTH Aachen University, Germany",
+      "type": "Academic Institution (International)",
+      "relationship": "MoU for Student Exchange, Faculty Exchange, Joint Research"
+    }
+  ]
+}

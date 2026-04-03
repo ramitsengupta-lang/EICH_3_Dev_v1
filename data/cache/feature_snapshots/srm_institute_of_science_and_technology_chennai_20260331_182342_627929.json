@@ -1,0 +1,48 @@
+{
+  "snapshot_id": "5e5bbfe9-3f46-46a4-b7a3-35d90df0805f",
+  "institution_name": "SRM Institute of Science and Technology",
+  "city": "Chennai",
+  "metadata": {
+    "extraction_version": "unknown",
+    "scoring_version": "score-v1",
+    "model_version": "unknown",
+    "timestamp": "2026-03-31T18:23:42.627593+00:00"
+  },
+  "features": {
+    "placement_rate_overall": {
+      "value": 80.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "median_salary_overall": {
+      "value": 6.5,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "revenue": {
+      "value": 27190000000.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "margins": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "sanctioned_intake_total": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "naac_grade": {
+      "value": "A++",
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "city": {
+      "value": "Chennai",
+      "state": "observed",
+      "confidence": 1.0
+    }
+  }
+}

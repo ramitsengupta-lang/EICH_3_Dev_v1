@@ -1,0 +1,177 @@
+{
+  "banking_opportunity_indicators": [
+    {
+      "type": "Education Loan Opportunity",
+      "signal": "NAAC grade A++ indicates strong student quality and employability",
+      "priority": "HIGH"
+    },
+    {
+      "type": "Centralized Collection, CASA & Budgetary Control (Group Level)",
+      "signal": "5 institutions under same governing body indicates centralized financial control",
+      "priority": "HIGH"
+    },
+    {
+      "type": "Collections & Payments (Institution Level)",
+      "signal": "Student base (~2100) indicates recurring fee inflows and operational payment flows",
+      "priority": "HIGH"
+    },
+    {
+      "type": "Trust-Level Banking Relationship",
+      "signal": "Presence of governing trust enables multi-institution banking opportunity",
+      "priority": "MEDIUM"
+    }
+  ],
+  "entry_strategy": "Engage at trust level first, anchor centralized collection and CASA, then expand to education loan tie-ups",
+  "narrative": "Institution with NAAC A++ and scale (~2100) presents strong opportunity \nfor education loan sourcing and institutional cash flow banking.\n\nPresence of governing trust and multiple entities enables centralized banking engagement \nincluding CASA consolidation and budgetary control solutions.",
+  "header": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu"
+  },
+  "eich_score_summary": {
+    "eich_score": 72.58,
+    "gatekeeper_status": "A",
+    "financial_strength_score": 61.2,
+    "outcome_strength_score": 81.0,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "High student intake indicating strong demand",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "institution_profile": {
+    "naac_grade": "A++",
+    "affiliating_university": "Anna University",
+    "website": "https://www.psgtech.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 85.0,
+    "median_salary_lpa": 7.5,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Texas Instruments",
+      "TCS"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governing_body": {
+    "entity_name": "PSG & Sons' Charities Trust",
+    "entity_type": "Trust",
+    "year_established": 1926,
+    "registered_address": "Post Box No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council",
+        "confidence_score": 0.9125,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "G. R. Karthikeyan",
+        "designation": "Chairman, PSG Trust; Governing Body Member",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "V. Lakshminarayana Swamy",
+        "designation": "Trustee, PSG Trust",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "J. Anand",
+        "designation": "Trustee, PSG Trust",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "P. Adhitya",
+        "designation": "Trustee, PSG Trust",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "trustee_display": [
+      "L. Gopalakrishnan (Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council)\nConfidence: 91%\nSource: official_website",
+      "G. R. Karthikeyan (Chairman, PSG Trust; Governing Body Member)\nConfidence: 90%\nSource: official_website",
+      "V. Lakshminarayana Swamy (Trustee, PSG Trust)\nConfidence: 90%\nSource: official_website",
+      "J. Anand (Trustee, PSG Trust)\nConfidence: 90%\nSource: official_website",
+      "P. Adhitya (Trustee, PSG Trust)\nConfidence: 90%\nSource: official_website"
+    ]
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Principal",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "L. Gopalakrishnan",
+      "designation": "Managing Trustee & Secretary",
+      "rm_role": "Gatekeeper",
+      "score": 3
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Siemens",
+      "relationship": "Collaboration for Centre of Excellence"
+    },
+    {
+      "name": "FANUC",
+      "relationship": "Collaboration for Advanced CNC Centre"
+    },
+    {
+      "name": "University of Toledo",
+      "relationship": "International academic collaboration (MoU)"
+    },
+    {
+      "name": "RWTH Aachen University",
+      "relationship": "International academic collaboration (MoU)"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "institution_profile": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "naac_grade": "A++",
+    "sanctioned_intake_total": 2190
+  },
+  "governing_body": {
+    "name": "PSG & Sons Charities Trust",
+    "type": "Trust",
+    "key_trustees": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 80.6,
+    "median_salary_overall": 7.5,
+    "top_recruiters": []
+  },
+  "key_managerial_person": [],
+  "associated_entities": [],
+  "institution_network": []
+}

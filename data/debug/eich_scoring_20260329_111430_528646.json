@@ -1,0 +1,20 @@
+{
+  "final_score": 73.43,
+  "rating": "A",
+  "financial_strength_score": 85,
+  "outcome_strength_score": 42.24,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Moderate placement performance",
+    "Financial strength estimated using proxy model",
+    "Strong financial strength indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "f900bfd2-a2be-4652-a3b5-c25160523128",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\loyola_college,_chennai_chennai_20260329_054430_519083.json"
+}

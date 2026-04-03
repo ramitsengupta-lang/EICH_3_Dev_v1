@@ -1,0 +1,199 @@
+{
+  "institution_profile": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.psgtech.edu",
+    "affiliating_university": "Anna University",
+    "year_of_establishment": 1926,
+    "sanctioned_intake_total": null,
+    "naac_grade": "A++",
+    "regulatory_body": "AICTE",
+    "main_programs": [
+      "B.E. Computer Science and Engineering",
+      "B.E. Mechanical Engineering",
+      "B.E. Electronics and Communication Engineering",
+      "B.Tech. Information Technology",
+      "B.E. Civil Engineering"
+    ]
+  },
+  "governing_body": {
+    "name": "PSG & Sons' Charities",
+    "type": "Trust",
+    "governing_committee_name": "Governing Council",
+    "governing_committee_type": "Council",
+    "location": "Coimbatore",
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal; Ex-Officio/Member Secretary, Governing Council",
+        "confidence_score": 0.865,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "G. R. Karthikeyan",
+        "designation": "Governing Council Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Sashi Shekhar Mohanty",
+        "designation": "Governing Council Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Prof. Viswanathan N Nurni",
+        "designation": "Governing Council Member / Management (Educationist)",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 85.0,
+    "median_salary_overall": 7.5,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "TCS",
+      "Bosch"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "30+ years",
+      "email": "principal@psgtech.ac.in"
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": "37+ years",
+      "email": "secretary@psgtech.ac.in"
+    },
+    {
+      "name": "Shri. L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "relationship_to_institution": "Managing Trustee",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "PSG & Sons' Charities",
+      "type": "Trust",
+      "relationship": "Governing Body"
+    },
+    {
+      "name": "PSG Industrial Institute",
+      "type": "Educational Institution",
+      "relationship": "Part of the same institutional group / Managed by the same trust"
+    },
+    {
+      "name": "PSG College of Arts and Sciences",
+      "type": "Educational Institution",
+      "relationship": "Part of the same institutional group / Managed by the same trust"
+    },
+    {
+      "name": "PSG Polytechnic College",
+      "type": "Educational Institution",
+      "relationship": "Part of the same institutional group / Managed by the same trust"
+    },
+    {
+      "name": "PSG Institute of Medical Sciences and Research",
+      "type": "Educational Institution",
+      "relationship": "Part of the same institutional group / Managed by the same trust"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "PSG College of Technology",
+      "relationship": "established by",
+      "target": "PSG & Sons' Charities Trust"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "affiliated to",
+      "target": "Anna University"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "approved by",
+      "target": "All India Council for Technical Education (AICTE)"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "accredited by",
+      "target": "National Board of Accreditation (NBA)"
+    },
+    {
+      "source": "PSG College of Technology",
+      "relationship": "accredited by",
+      "target": "National Assessment and Accreditation Council (NAAC)"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Robert Bosch Engineering and Business Solutions Pvt. Ltd.",
+      "type": "Industry",
+      "relationship": "MoU for faculty and student training, joint research, consultancy, and product development"
+    },
+    {
+      "name": "Tata Consultancy Services",
+      "type": "Industry",
+      "relationship": "MoU for faculty and student training, joint research, consultancy, and product development"
+    },
+    {
+      "name": "University of Toledo, USA",
+      "type": "Academic Institution",
+      "relationship": "International collaboration for academic and research exchange"
+    },
+    {
+      "name": "RWTH Aachen University, Germany",
+      "type": "Academic Institution",
+      "relationship": "International collaboration for academic and research exchange"
+    }
+  ]
+}

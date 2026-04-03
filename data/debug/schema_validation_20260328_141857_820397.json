@@ -1,0 +1,172 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925.0,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.Sc. Visual Communication",
+      "B.Com. General",
+      "M.A. English Literature",
+      "M.Sc. Physics",
+      "B.A. Economics"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1540,
+    "registered_address": "Jesuit Provincialate, 28, Nageswara Road, Nungambakkam, Chennai - 600034, Tamil Nadu, India",
+    "institutions_operated": [
+      "St. Joseph's College, Tiruchirappalli",
+      "St. Xavier's College, Kolkata",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "Loyola Institute of Business Administration (LIBA), Chennai",
+      "Andhra Loyola College, Vijayawada"
+    ],
+    "raw_name": "Society of Jesus",
+    "raw_type": "Religious Order",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 70.33,
+    "median_salary_overall": 381043.0,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Key managerial person",
+      "experience": null,
+      "email": "principal@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. D. Selvanayagam, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Key managerial person",
+      "experience": null,
+      "email": "rector@loyolacollege.edu"
+    },
+    {
+      "name": "Rev. Dr. S. Lazar, S.J.",
+      "designation": "Secretary",
+      "relationship_to_institution": "Key managerial person",
+      "experience": null,
+      "email": "secretary@loyolacollege.edu"
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Business School",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Publicly available information on official websites and general knowledge of Jesuit institutions in Chennai."
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "St. Joseph's College, Tiruchirappalli",
+      "type": "Arts and Science College",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Publicly available information on official websites and general knowledge of Jesuit institutions in Tamil Nadu."
+      },
+      "verification_needed": true
+    },
+    {
+      "name": "Loyola College of Education, Chennai",
+      "type": "Education College",
+      "relationship": "Exploratory Lead",
+      "confidence": 0.5,
+      "confidence_tier": "low",
+      "evidence": {
+        "governing_body_match": null,
+        "kmp_matches": [],
+        "source": "Publicly available information on official websites and general knowledge of Jesuit institutions in Chennai."
+      },
+      "verification_needed": true
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "affiliated with",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "managed by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "has status",
+      "target": "Autonomous Institution"
+    },
+    {
+      "source": "Loyola College, Chennai",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "M. Karunanidhi",
+      "relationship": "alumnus of",
+      "target": "Loyola College, Chennai"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Order / Educational Network",
+      "relationship": "Founding Body, Governance, Global Network"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student Exchange, Research)"
+    },
+    {
+      "name": "University of Münster",
+      "type": "University",
+      "relationship": "Academic Collaboration (Student Exchange, Research)"
+    }
+  ],
+  "banking_opportunity_indicators": [],
+  "quality_warnings": []
+}

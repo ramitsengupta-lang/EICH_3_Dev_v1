@@ -1,0 +1,21 @@
+{
+  "final_score": 75.68,
+  "rating": "A",
+  "financial_strength_score": 75,
+  "outcome_strength_score": 71.2,
+  "outcome_source": "inferred",
+  "salary_estimated": 44.5,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Strong NAAC accreditation",
+    "Strong placement performance",
+    "Financial strength estimated using proxy model",
+    "Strong financial strength indicators",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.03,
+  "city_multiplier": 1.0,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "c2b47680-cbb0-4aa4-86b3-f388a9124fff",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\christ_(deemed_to_be_university)_bengaluru_20260403_115425_279193.json"
+}

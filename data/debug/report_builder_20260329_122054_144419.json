@@ -1,0 +1,82 @@
+{
+  "header": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  "score_summary": {
+    "final_score": 74.3,
+    "rating": "A",
+    "financial_strength_score": 85,
+    "outcome_strength_score": 44.26,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "city_multiplier": 1.03,
+      "vintage_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "institution_profile": {
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "website": "https://www.loyolacollege.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 42.9,
+    "median_salary_lpa": 4.63,
+    "top_recruiters": [
+      "Accenture",
+      "Amazon",
+      "Cognizant",
+      "TCS",
+      "Wipro"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governance": {
+    "name": "Society of Jesus",
+    "type": "Religious Order"
+  },
+  "key_management": [
+    {
+      "name": "Rev. Dr. C. Joe Arun, SJ",
+      "designation": "Rector"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, SJ",
+      "designation": "Secretary & Correspondent"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, SJ",
+      "designation": "Principal"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Lille",
+      "relationship": "Academic and research collaboration (MoU)"
+    },
+    {
+      "name": "University of Malaya",
+      "relationship": "Academic and research collaboration (MoU)"
+    },
+    {
+      "name": "Indian Institute of Technology Madras (IIT-M)",
+      "relationship": "Academic and research collaboration (MoU)"
+    },
+    {
+      "name": "Central Leather Research Institute (CLRI)",
+      "relationship": "Academic and research collaboration (MoU)"
+    }
+  ],
+  "highlights": [
+    "Top-tier NAAC accreditation",
+    "Financial strength derived via proxy model"
+  ]
+}

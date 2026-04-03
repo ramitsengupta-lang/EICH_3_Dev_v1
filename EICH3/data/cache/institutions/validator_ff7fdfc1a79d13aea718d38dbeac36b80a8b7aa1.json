@@ -1,0 +1,14 @@
+{
+  "cached_at": "2026-04-03T06:55:08.487107+00:00",
+  "normalized_institute_name": "sathyabama institute of science and technology",
+  "normalized_city": "Chennai",
+  "result": {
+    "valid": true,
+    "reason_code": "verified",
+    "user_message": "Institute verified. Scan is ready.",
+    "canonical_institute_name": "Sathyabama Institute of Science and Technology",
+    "matched_city": "Chennai",
+    "confidence": 1.0,
+    "cache_hit": false
+  }
+}

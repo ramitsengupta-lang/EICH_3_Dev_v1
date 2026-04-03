@@ -1,0 +1,14 @@
+{
+  "cached_at": "2026-04-03T06:58:45.602393+00:00",
+  "normalized_institute_name": "psg college of technology",
+  "normalized_city": "Chennai",
+  "result": {
+    "valid": true,
+    "reason_code": "verified",
+    "user_message": "Institute verified. Scan is ready.",
+    "canonical_institute_name": "PSG College of Technology",
+    "matched_city": null,
+    "confidence": 1.0,
+    "cache_hit": false
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "header": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu"
+  },
+  "eich_score_summary": {
+    "eich_score": 87.57,
+    "gatekeeper_status": "AA",
+    "financial_strength_score": 85,
+    "outcome_strength_score": 81.0,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "institution_profile": {
+    "naac_grade": "A++",
+    "affiliating_university": "Anna University",
+    "website": "https://www.psgtech.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 85.0,
+    "median_salary_lpa": 7.5,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "TCS",
+      "Infosys"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governing_body": {
+    "entity_name": "PSG & Sons' Charities Trust",
+    "entity_type": "Trust",
+    "year_established": 1926,
+    "registered_address": "P.B. No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities and Chairman, Governing Council, PSG College of Technology",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal and Ex-Officio/Member Secretary, Governing Council, PSG College of Technology",
+        "confidence_score": 0.865,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "G. R. Karthikeyan",
+        "designation": "Governing Body Member / Management",
+        "confidence_score": 0.77,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.8
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Sashi Shekhar Mohanty",
+        "designation": "Governing Body Member / Management (Representing Industry)",
+        "confidence_score": 0.77,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.8
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Prof. Nurni N Viswanathan",
+        "designation": "Governing Body Member / Management (Representing Educationist)",
+        "confidence_score": 0.77,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.8
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "trustee_display": [
+      "L. Gopalakrishnan (Managing Trustee, PSG & Sons' Charities and Chairman, Governing Council, PSG College of Technology)\nConfidence: 90%\nSource: official_website",
+      "Dr. K. Prakasan (Principal and Ex-Officio/Member Secretary, Governing Council, PSG College of Technology)\nConfidence: 86%\nSource: official_website",
+      "G. R. Karthikeyan (Governing Body Member / Management)\nConfidence: 77%\nSource: official_website",
+      "Sashi Shekhar Mohanty (Governing Body Member / Management (Representing Industry))\nConfidence: 77%\nSource: official_website",
+      "Prof. Nurni N Viswanathan (Governing Body Member / Management (Representing Educationist))\nConfidence: 77%\nSource: official_website"
+    ]
+  },
+  "key_managerial_persons": [
+    {
+      "name": "L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "rm_role": "Gatekeeper",
+      "score": 5
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Principal",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Secretary",
+      "rm_role": "Gatekeeper",
+      "score": 3
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "L&T (Larsen & Toubro)",
+      "relationship": "Advanced Skill Training Centre collaboration"
+    },
+    {
+      "name": "Bosch Rexroth",
+      "relationship": "Centre of Excellence in Automation Technologies"
+    },
+    {
+      "name": "Siemens",
+      "relationship": "Centre of Excellence"
+    },
+    {
+      "name": "University of Toledo, USA",
+      "relationship": "Student exchange, faculty exchange, joint research, dual degree programs"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Accounts",
+      "description": "Placement 85.0% and salary ₹7.5 LPA",
+      "potential_value": "High",
+      "priority_rank": 1
+    },
+    {
+      "indicator_type": "Vendor Ecosystem",
+      "description": "9 ecosystem links",
+      "potential_value": "Medium",
+      "priority_rank": 2
+    }
+  ],
+  "highlights": [
+    "Strong placement performance",
+    "Healthy median salary levels",
+    "Top-tier NAAC accreditation",
+    "Financial strength derived via proxy model"
+  ]
+}

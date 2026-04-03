@@ -1,0 +1,132 @@
+
+    <html>
+    <head>
+        <title>EICH V3 Report</title>
+        <style>
+            body {
+                font-family: Arial;
+                margin: 20px;
+                background: #f8f9fa;
+            }
+            .card {
+                background: white;
+                padding: 20px;
+                margin-bottom: 15px;
+                border-radius: 10px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            }
+            .title {
+                font-size: 22px;
+                font-weight: bold;
+            }
+            .score {
+                font-size: 40px;
+                font-weight: bold;
+                color: #2c3e50;
+            }
+            .rating {
+                font-size: 20px;
+                color: #16a085;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            td {
+                padding: 8px;
+                border-bottom: 1px solid #eee;
+            }
+        </style>
+    </head>
+
+    <body>
+
+    <!-- HEADER -->
+    <div class="card">
+        <div class="title">Loyola College</div>
+        <div>Chennai, Tamil Nadu</div>
+        <div class="score">88.69</div>
+        <div class="rating">Rating: AA</div>
+    </div>
+
+    <!-- SCORE SUMMARY -->
+    <div class="card">
+        <b>Score Summary</b>
+        <table>
+            <tr><td>Financial Strength (F)</td><td>85</td></tr>
+            <tr><td>Outcome Strength (O)</td><td>77.52</td></tr>
+        </table>
+    </div>
+
+    <!-- HIGHLIGHTS -->
+    <div class="card">
+        <b>Key Highlights</b>
+        <ul>
+            <li>Strong placement performance</li><li>Healthy median salary levels</li><li>Top-tier NAAC accreditation</li><li>Financial strength derived via proxy model</li>
+        </ul>
+    </div>
+
+    <!-- PROFILE -->
+    <div class="card">
+        <b>Institution Profile</b>
+        <table>
+            <tr><td>NAAC Grade</td><td>A++</td></tr>
+            <tr><td>Affiliation</td><td>University of Madras</td></tr>
+            <tr><td>Website</td><td>https://www.loyolacollege.edu</td></tr>
+        </table>
+    </div>
+
+    <!-- OUTCOME -->
+    <div class="card">
+        <b>Outcome Strength</b>
+        <table>
+            <tr><td>Placement Rate</td><td>90.0%</td></tr>
+            <tr><td>Median Salary</td><td>₹ 5.88 LPA</td></tr>
+            <tr><td>Top Recruiters</td><td>Accenture, Amazon, Cognizant, Infosys, Wipro</td></tr>
+        </table>
+    </div>
+
+    <!-- FINANCIAL -->
+    <div class="card">
+        <b>Financial Strength</b>
+        <table>
+            <tr><td>Model Used</td><td>proxy</td></tr>
+        </table>
+    </div>
+
+    <!-- GOVERNANCE -->
+    <div class="card">
+        <b>Governance</b>
+        <table>
+            <tr><td>Governing Body</td><td>Loyola College Society</td></tr>
+            <tr><td>Type</td><td>Society</td></tr>
+        </table>
+    </div>
+
+    <!-- MANAGEMENT -->
+    <div class="card">
+        <b>Key Management</b>
+        <ul>
+            <li>Rev. Dr. A. Thomas, S.J. - Principal</li><li>Rev. Dr. S. Lazar, S.J. - Secretary</li><li>Rev. Dr. D. Selvanayakam, S.J. - Rector</li>
+        </ul>
+    </div>
+
+    <!-- NETWORK -->
+    <div class="card">
+        <b>Institution Network</b>
+        <ul>
+            <li>University of Paris (Academic Collaboration)</li><li>University of Wuppertal (Academic Collaboration)</li><li>University of Siena (Academic Collaboration)</li><li>University of Malaya (Academic Collaboration)</li>
+        </ul>
+    </div>
+
+    <!-- EXPLANATION -->
+    <div class="card">
+        <b>Score Explanation</b>
+        <ul>
+            <li>Top-tier NAAC accreditation (A++)</li><li>Strong placement performance</li><li>Financial strength estimated using proxy model</li><li>Strong financial strength indicators</li><li>Strong outcome performance indicators</li>
+        </ul>
+    </div>
+
+    </body>
+    </html>
+    

@@ -1,23 +1,22 @@
 {
-    "cache_timestamp": "2026-03-23T01:07:24.579154",
+    "cache_timestamp": "2026-04-03T13:13:11.925905",
     "data": {
         "institution_profile": {
             "institution_name": "SRM Institute of Science and Technology",
             "city": "Chennai",
             "state": "Tamil Nadu",
             "country": "India",
-            "website": "https://www.srmist.edu.in/",
-            "affiliating_university": null,
+            "website": "https://www.srmist.edu.in",
+            "affiliating_university": "SRM Institute of Science and Technology (Deemed University)",
             "year_of_establishment": 1985,
+            "sanctioned_intake_total": 10380,
             "naac_grade": "A++",
-            "sanctioned_intake_total": null,
             "regulatory_body": "University Grants Commission (UGC)",
             "main_programs": [
-                "Engineering & Technology",
-                "Medicine & Health Sciences",
-                "Management",
-                "Science & Humanities",
-                "Law"
+                "B.Tech",
+                "MBBS",
+                "MBA",
+                "B.Sc"
             ]
         },
         "governing_body": {
@@ -27,105 +26,143 @@
             "governing_committee_type": "Board",
             "location": "Chennai, Tamil Nadu, India",
             "year_established": 1985,
-            "registered_address": "No. 3, Veerasamy Street, West Mambalam, Chennai - 600 033, Tamil Nadu, India",
+            "registered_address": "SRM Nagar, Kattankulathur - 603 203, Chengalpattu District, Tamil Nadu, India",
             "institutions_operated": [
                 "SRM Institute of Science and Technology",
+                "SRM University, Delhi-NCR, Sonepat",
+                "SRM University, AP - Amaravati",
                 "SRM Medical College Hospital and Research Centre",
-                "SRM Dental College",
-                "SRM University, AP",
                 "Valliammai Engineering College"
+            ],
+            "key_trustees": [
+                {
+                    "name": "Dr. T.R. Paarivendhar",
+                    "designation": "Founder Chancellor, Founder and Managing Trustee",
+                    "confidence_score": 0.905,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.9,
+                        "ai": 1.0
+                    },
+                    "source_type": "government"
+                },
+                {
+                    "name": "Dr. Ravi Pachamuthu",
+                    "designation": "Pro-Chancellor (Administration), Chairman (SRM Group)",
+                    "confidence_score": 0.905,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.9,
+                        "ai": 1.0
+                    },
+                    "source_type": "government"
+                },
+                {
+                    "name": "Dr. P. Sathyanarayanan",
+                    "designation": "Pro-Chancellor (Academics), Life Trustee, Vice-Chairman",
+                    "confidence_score": 0.905,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.9,
+                        "ai": 1.0
+                    },
+                    "source_type": "government"
+                },
+                {
+                    "name": "Prof. C. Muthamizhchelvan",
+                    "designation": "Vice Chancellor, Chairman (Executive Council), Chairman (Board & Advisors)",
+                    "confidence_score": 0.905,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.9,
+                        "ai": 1.0
+                    },
+                    "source_type": "government"
+                },
+                {
+                    "name": "Mrs. P. Easwari",
+                    "designation": "Life Trustee",
+                    "confidence_score": 0.88,
+                    "confidence_breakdown": {
+                        "source": 0.85,
+                        "role": 0.9,
+                        "ai": 0.9
+                    },
+                    "source_type": "government"
+                }
             ]
         },
         "financial_profile": {
-            "revenue": null,
-            "margins": null
+            "revenue": 26760000000.0,
+            "margins": 24.1
         },
         "outcome_strength": {
-            "placement_rate_overall": 95,
-            "median_salary_overall": 7.5,
+            "placement_rate_overall": 63.0,
+            "median_salary_overall": 6.5,
             "top_recruiters": [
+                "Microsoft",
+                "Google",
+                "Amazon",
                 "TCS",
-                "Wipro",
-                "Cognizant",
-                "Infosys",
-                "HCL"
+                "Accenture"
             ]
         },
         "key_managerial_person": [
             {
                 "name": "Dr. T. R. Paarivendhar",
                 "designation": "Founder Chancellor",
-                "relationship_to_institution": "Founder Chancellor",
-                "experience": null,
+                "relationship_to_institution": "Highest authority and founder of the institution",
+                "experience": "35+ years",
+                "email": null
+            },
+            {
+                "name": "Dr. P. Sathyanarayanan",
+                "designation": "President",
+                "relationship_to_institution": "Executive head of the institution",
+                "experience": "20+ years",
                 "email": null
             },
             {
                 "name": "Dr. C. Muthamizhchelvan",
-                "designation": "Vice-Chancellor",
-                "relationship_to_institution": "Vice-Chancellor",
+                "designation": "Vice Chancellor",
+                "relationship_to_institution": "Chief academic and administrative officer",
                 "experience": "30+ years",
                 "email": "vc@srmist.edu.in"
-            },
-            {
-                "name": "Dr. S. Ponnusamy",
-                "designation": "Registrar",
-                "relationship_to_institution": "Registrar",
-                "experience": "30+ years",
-                "email": "registrar@srmist.edu.in"
             }
         ],
         "associated_entities": [
             {
-                "name": "SRM University, Delhi-NCR, Sonepat",
-                "type": "University",
-                "relationship": "Sister institution",
-                "evidence": {
-                    "governing_body_match": null,
-                    "kmp_matches": [
-                        {
-                            "name": "Dr. T. R. Paarivendhar",
-                            "role": "Chancellor"
-                        }
-                    ],
-                    "source": "SRM Institute of Science and Technology and SRM University, Sonepat official websites"
-                }
+                "name": "SRM Group of Institutions",
+                "type": "Educational Group/Conglomerate",
+                "relationship": "Parent Organization"
             },
             {
-                "name": "SRM University, Andhra Pradesh",
+                "name": "SRM University, AP, Amravati",
                 "type": "University",
-                "relationship": "Sister institution",
-                "evidence": {
-                    "governing_body_match": null,
-                    "kmp_matches": [
-                        {
-                            "name": "Dr. T. R. Paarivendhar",
-                            "role": "Chancellor"
-                        }
-                    ],
-                    "source": "SRM Institute of Science and Technology and SRM University, Andhra Pradesh official websites"
-                }
+                "relationship": "Sister University (shared KMP and governance)"
             },
             {
-                "name": "SRM Medical College Hospital and Research Centre",
-                "type": "Medical College and Hospital",
-                "relationship": "Constituent unit",
-                "evidence": {
-                    "governing_body_match": "SRM Institute of Science and Technology",
-                    "kmp_matches": [
-                        {
-                            "name": "Dr. T. R. Paarivendhar",
-                            "role": "Chancellor"
-                        },
-                        {
-                            "name": "Dr. P. Sathyanarayanan",
-                            "role": "President"
-                        }
-                    ],
-                    "source": "SRM Institute of Science and Technology official website"
-                }
+                "name": "SRM University, Sonepat",
+                "type": "University",
+                "relationship": "Sister University (part of SRM Group)"
+            },
+            {
+                "name": "SRM University, Sikkim",
+                "type": "University",
+                "relationship": "Sister University (part of SRM Group)"
+            },
+            {
+                "name": "Easwari Engineering College",
+                "type": "Engineering College",
+                "relationship": "Part of SRM Group of Institutions"
             }
         ],
         "relationship_map": [
+            {
+                "source": "SRM Institute of Science and Technology",
+                "relationship": "is a type of",
+                "target": "Deemed University"
+            },
             {
                 "source": "SRM Institute of Science and Technology",
                 "relationship": "is located in",
@@ -133,40 +170,40 @@
             },
             {
                 "source": "SRM Institute of Science and Technology",
-                "relationship": "was established in",
-                "target": "1985"
+                "relationship": "founded by",
+                "target": "T. R. Pachamuthu"
             },
             {
                 "source": "SRM Institute of Science and Technology",
-                "relationship": "is recognized by",
-                "target": "University Grants Commission (UGC)"
+                "relationship": "is part of",
+                "target": "SRM Group"
             },
             {
                 "source": "SRM Institute of Science and Technology",
-                "relationship": "offers programs in",
-                "target": "Engineering"
-            },
-            {
-                "source": "SRM Institute of Science and Technology",
-                "relationship": "offers programs in",
-                "target": "Medicine"
+                "relationship": "main campus is in",
+                "target": "Kattankulathur"
             }
         ],
         "institution_network": [
             {
-                "name": "University of California, Berkeley",
-                "type": "Academic Institution",
-                "relationship": "Study Abroad Program, Research Collaboration"
-            },
-            {
                 "name": "Massachusetts Institute of Technology (MIT)",
-                "type": "Academic Institution",
-                "relationship": "Joint Research Centre, Research Collaboration"
+                "type": "Academic",
+                "relationship": "Student exchange, research collaboration"
             },
             {
-                "name": "University of Warwick",
-                "type": "Academic Institution",
-                "relationship": "Student Exchange, Research Collaboration"
+                "name": "University of California, Berkeley",
+                "type": "Academic",
+                "relationship": "Student exchange, research internships"
+            },
+            {
+                "name": "Siemens",
+                "type": "Industry",
+                "relationship": "Industry-academia collaboration, skill development"
+            },
+            {
+                "name": "Infosys",
+                "type": "Industry",
+                "relationship": "Placement partner, industry training"
             }
         ]
     }

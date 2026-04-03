@@ -1,0 +1,156 @@
+{
+  "institution_profile": {
+    "institution_name": "Stella Maris College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://stellamariscollege.edu.in/",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1947,
+    "naac_grade": "A++",
+    "sanctioned_intake_total": null,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "main_programs": [
+      "B.A. English",
+      "B.Sc. Mathematics",
+      "B.Com.",
+      "M.A. Social Work",
+      "M.Sc. Physics"
+    ]
+  },
+  "governing_body": {
+    "name": "Institute of the Franciscan Missionaries of Mary",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "location": "Chennai",
+    "year_established": 1877,
+    "registered_address": "FMM Provincial House, 10, St. Mary's Road, Mandaveli, Chennai - 600 028, Tamil Nadu, India",
+    "institutions_operated": [
+      "Stella Maris College, Chennai",
+      "Fatima College, Madurai",
+      "St. Francis Xavier's College for Women, Bangalore",
+      "St. Anne's College of Education, Mangalore",
+      "St. Mary's College, Thrissur"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 52.63,
+    "median_salary_overall": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Capgemini"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. Sr. Rosy Joseph, fmm",
+      "designation": "Principal",
+      "relationship_to_institution": "key managerial personnel",
+      "experience": null,
+      "email": "principal@stellamariscollege.edu.in"
+    },
+    {
+      "name": "Sr. Stella Mary, fmm",
+      "designation": "Chairperson, Governing Body (Provincial Superior, FMM, Chennai Province)",
+      "relationship_to_institution": "key managerial personnel",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Sr. Susan Mathew, fmm",
+      "designation": "Correspondent",
+      "relationship_to_institution": "key managerial personnel",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Stella Maris Matriculation Higher Secondary School",
+      "type": "School",
+      "relationship": "Managed by the same religious congregation/society",
+      "evidence": {
+        "governing_body_match": "Society of the Franciscan Sisters of Mary",
+        "kmp_matches": [],
+        "source": "Institutional websites and public records"
+      }
+    },
+    {
+      "name": "St. Isabel's Hospital",
+      "type": "Hospital",
+      "relationship": "Managed by the same religious congregation/society",
+      "evidence": {
+        "governing_body_match": "Society of the Franciscan Sisters of Mary",
+        "kmp_matches": [],
+        "source": "Institutional websites and public records"
+      }
+    },
+    {
+      "name": "St. Anne's College of Education",
+      "type": "College of Education",
+      "relationship": "Managed by the same religious congregation/society",
+      "evidence": {
+        "governing_body_match": "Society of the Franciscan Sisters of Mary",
+        "kmp_matches": [],
+        "source": "Institutional websites and public records"
+      }
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of the Franciscan Missionaries of Mary (FMM)"
+    },
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "has status",
+      "target": "Autonomous Institution"
+    },
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "caters to",
+      "target": "Women"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "MoU for research activities and exchange of expertise"
+    },
+    {
+      "name": "University of St. Thomas, Houston, USA",
+      "type": "University",
+      "relationship": "MoU for faculty and student exchange programmes, collaborative research and joint conferences"
+    },
+    {
+      "name": "University of Mary, Bismarck, USA",
+      "type": "University",
+      "relationship": "MoU for faculty and student exchange programmes, collaborative research and joint conferences"
+    },
+    {
+      "name": "University of the Incarnate Word, San Antonio, USA",
+      "type": "University",
+      "relationship": "MoU for faculty and student exchange programmes, collaborative research and joint conferences"
+    }
+  ]
+}

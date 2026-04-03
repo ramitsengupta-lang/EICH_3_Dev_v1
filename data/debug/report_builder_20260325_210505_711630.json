@@ -1,0 +1,441 @@
+{
+  "header": {
+    "institution_name": "Stella Maris College (Autonomous)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "report_date": "25-Mar-2026 21:05"
+  },
+  "governing_body": {
+    "entity_name": "Institute of the Franciscan Missionaries of Mary",
+    "entity_type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Board",
+    "year_established": 1877,
+    "registered_address": "FMM Provincial House, 10, St. Mary's Road, Mandaveli, Chennai - 600 028, Tamil Nadu, India",
+    "institutions_operated": [
+      "Stella Maris College, Chennai",
+      "Fatima College, Madurai",
+      "St. Francis Xavier's College for Women, Bangalore",
+      "St. Anne's College of Education, Mangalore",
+      "St. Mary's College, Thrissur"
+    ],
+    "key_trustees": [
+      {
+        "name": "Provincial Superior",
+        "role": "Governing Authority"
+      },
+      {
+        "name": "Vice Superior (Education)",
+        "role": "Educational Oversight"
+      }
+    ],
+    "entity_name_is_fallback": false,
+    "quality_warnings": []
+  },
+  "eich_score_summary": {
+    "eich_score": 73.37,
+    "financial_strength_score": 85,
+    "outcome_strength_score": 42.1,
+    "gatekeeper_status": "A",
+    "outcome_score_source": "inferred",
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "score_explanation": {
+    "financial_strength_score": 85,
+    "outcome_strength_score": 42.1,
+    "financial_model_used": "proxy",
+    "remarks": ""
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Dr. Sr. Rosy Joseph, fmm",
+      "designation": "Principal",
+      "relationship_to_institution": "key managerial personnel",
+      "experience": null,
+      "email": "principal@stellamariscollege.edu.in"
+    },
+    {
+      "name": "Sr. Stella Mary, fmm",
+      "designation": "Chairperson, Governing Body (Provincial Superior, FMM, Chennai Province)",
+      "relationship_to_institution": "key managerial personnel",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Sr. Susan Mathew, fmm",
+      "designation": "Correspondent",
+      "relationship_to_institution": "key managerial personnel",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "St. Anne's College of Education",
+      "type": "College of Education",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of the Franciscan Sisters of Mary",
+        "kmp_matches": [],
+        "source": "Institutional websites and public records"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "St. Isabel's Hospital",
+      "type": "Hospital",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of the Franciscan Sisters of Mary",
+        "kmp_matches": [],
+        "source": "Institutional websites and public records"
+      },
+      "verification_needed": false
+    },
+    {
+      "name": "Stella Maris Matriculation Higher Secondary School",
+      "type": "School",
+      "relationship": "Shared Governing Body",
+      "confidence": 0.6,
+      "confidence_tier": "medium",
+      "evidence": {
+        "governing_body_match": "Society of the Franciscan Sisters of Mary",
+        "kmp_matches": [],
+        "source": "Institutional websites and public records"
+      },
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "founded by",
+      "target": "Society of the Franciscan Missionaries of Mary (FMM)"
+    },
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "has status",
+      "target": "Autonomous Institution"
+    },
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "located in",
+      "target": "Chennai"
+    },
+    {
+      "source": "Stella Maris College (Autonomous)",
+      "relationship": "caters to",
+      "target": "Women"
+    }
+  ],
+  "institution_profile": {
+    "institution_name": "Stella Maris College (Autonomous)",
+    "website": "https://stellamariscollege.edu.in/",
+    "year_of_establishment": 1947.0,
+    "regulatory_body": "University Grants Commission (UGC)",
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "sanctioned_intake_total": null,
+    "main_programs": [
+      "B.A. English",
+      "B.Sc. Mathematics",
+      "B.Com.",
+      "M.A. Social Work",
+      "M.Sc. Physics"
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null,
+    "financial_model_used": "proxy"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 52.63,
+    "median_salary_lpa": 4.0,
+    "higher_studies_percent": null,
+    "top_recruiters": [
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Cognizant",
+      "Capgemini"
+    ],
+    "median_salary_inferred": true,
+    "inference_note": "Median salary shown as a conservative inferred fallback because reported salary data was missing.",
+    "outcome_source": "inferred"
+  },
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Corporate Banking",
+      "description": "Salary accounts and partnerships with recruiters like TCS, Wipro, Infosys",
+      "potential_value": "Medium"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "type": "University",
+      "relationship": "MoU for research activities and exchange of expertise"
+    },
+    {
+      "name": "University of St. Thomas, Houston, USA",
+      "type": "University",
+      "relationship": "MoU for faculty and student exchange programmes, collaborative research and joint conferences"
+    },
+    {
+      "name": "University of Mary, Bismarck, USA",
+      "type": "University",
+      "relationship": "MoU for faculty and student exchange programmes, collaborative research and joint conferences"
+    },
+    {
+      "name": "University of the Incarnate Word, San Antonio, USA",
+      "type": "University",
+      "relationship": "MoU for faculty and student exchange programmes, collaborative research and joint conferences"
+    }
+  ],
+  "quality_warnings": [
+    "Data Quality: Placement is available but median salary is missing; outcome strength may use inferred salary support."
+  ],
+  "report_accuracy": {
+    "overall_accuracy_percent": 87.45,
+    "section_accuracy": [
+      {
+        "section_name": "Governing Body",
+        "accuracy_percent": 100.0,
+        "covered_weight": 11,
+        "total_weight": 11,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "entity_name",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "entity_type",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "year_established",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "registered_address",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "institutions_operated",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "key_trustees",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Institution Profile",
+        "accuracy_percent": 81.82,
+        "covered_weight": 9,
+        "total_weight": 11,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "institution_name",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "website",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "year_of_establishment",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "regulatory_body",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "naac_grade",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "affiliating_university",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "sanctioned_intake_total",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "main_programs",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "EICH Score Summary",
+        "accuracy_percent": 76.46,
+        "covered_weight": 10,
+        "total_weight": 10,
+        "penalty_points": 15,
+        "checks": [
+          {
+            "field": "eich_score",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "financial_strength_score",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "outcome_strength_score",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "gatekeeper_status",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "score_multipliers",
+            "weight": 1,
+            "present": true
+          },
+          {
+            "field": "score_explanation",
+            "weight": 1,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Outcome Strength",
+        "accuracy_percent": 72.0,
+        "covered_weight": 8,
+        "total_weight": 10,
+        "penalty_points": 8,
+        "checks": [
+          {
+            "field": "placement_rate_percent",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "median_salary_lpa",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "higher_studies_percent",
+            "weight": 2,
+            "present": false
+          },
+          {
+            "field": "top_recruiters",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Leadership & Network",
+        "accuracy_percent": 100.0,
+        "covered_weight": 9,
+        "total_weight": 9,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "key_managerial_persons",
+            "weight": 3,
+            "present": true
+          },
+          {
+            "field": "associated_entities",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "relationship_map",
+            "weight": 2,
+            "present": true
+          },
+          {
+            "field": "institution_network",
+            "weight": 2,
+            "present": true
+          }
+        ]
+      },
+      {
+        "section_name": "Banking Opportunity",
+        "accuracy_percent": 100.0,
+        "covered_weight": 5,
+        "total_weight": 5,
+        "penalty_points": 0,
+        "checks": [
+          {
+            "field": "banking_opportunity_indicators",
+            "weight": 4,
+            "present": true
+          },
+          {
+            "field": "quality_warnings",
+            "weight": 1,
+            "present": true
+          }
+        ]
+      }
+    ],
+    "weights_used": {
+      "Governing Body": 1.1,
+      "Institution Profile": 1.0,
+      "EICH Score Summary": 1.0,
+      "Outcome Strength": 1.2,
+      "Leadership & Network": 0.9,
+      "Banking Opportunity": 0.8
+    },
+    "logic_summary": [
+      "Each section starts with weighted field completeness (present fields / expected fields).",
+      "Fallback and inferred values reduce section accuracy to reflect confidence impact.",
+      "Overall accuracy is a weighted mean of all section accuracies.",
+      "This is a report-confidence signal for debugging, not a ground-truth benchmark score."
+    ]
+  }
+}

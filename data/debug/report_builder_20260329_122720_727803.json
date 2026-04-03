@@ -1,0 +1,81 @@
+{
+  "header": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  "score_summary": {
+    "final_score": 75.58,
+    "rating": "A",
+    "financial_strength_score": 70.8,
+    "outcome_strength_score": 68.52,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "city_multiplier": 1.03,
+      "vintage_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "High student intake indicating strong demand",
+      "Moderate placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators"
+    ]
+  },
+  "institution_profile": {
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "website": "https://www.loyolacollege.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 75.0,
+    "median_salary_lpa": 5.88,
+    "top_recruiters": [
+      "Amazon",
+      "Cognizant",
+      "Deloitte",
+      "Infosys",
+      "Wipro"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governance": {
+    "name": "Society of Jesus",
+    "type": "Religious Order"
+  },
+  "key_management": [
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal"
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabakar, S.J.",
+      "designation": "Secretary & Correspondent"
+    },
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras",
+      "relationship": "Affiliation"
+    },
+    {
+      "name": "University of Lille",
+      "relationship": "Academic Collaboration (MoU)"
+    },
+    {
+      "name": "University of Applied Sciences, Wuerzburg-Schweinfurt",
+      "relationship": "Academic Collaboration (MoU)"
+    }
+  ],
+  "highlights": [
+    "Healthy median salary levels",
+    "Top-tier NAAC accreditation",
+    "Financial strength derived via proxy model"
+  ]
+}

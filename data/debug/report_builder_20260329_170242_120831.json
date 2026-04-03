@@ -1,0 +1,111 @@
+{
+  "header": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  "eich_score_summary": {
+    "eich_score": 86.1,
+    "gatekeeper_status": "AA",
+    "financial_strength_score": 85,
+    "outcome_strength_score": 71.52,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.03
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Financial strength estimated using proxy model",
+      "Strong financial strength indicators",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "institution_profile": {
+    "naac_grade": "A++",
+    "affiliating_university": "University of Madras",
+    "website": "https://www.loyolacollege.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 80.0,
+    "median_salary_lpa": 5.88,
+    "top_recruiters": [
+      "TCS",
+      "Cognizant",
+      "Infosys",
+      "Wipro",
+      "Amazon"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "proxy"
+  },
+  "governing_body": {
+    "entity_name": "Society of Jesus",
+    "entity_type": "Religious Order",
+    "year_established": 1540,
+    "registered_address": "Jesuit Provincialate, 28-B, Thevaram, Madurai - 625 009, Tamil Nadu, India",
+    "institutions_operated": [
+      "Loyola College, Chennai",
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "St. Xavier's College, Mumbai"
+    ]
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Madras, Chennai",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "Anna University, Chennai",
+      "relationship": "Academic Collaboration"
+    },
+    {
+      "name": "Indian Institute of Technology Madras (IIT Madras), Chennai",
+      "relationship": "Research Collaboration"
+    }
+  ],
+  "banking_opportunity_indicators": [
+    {
+      "indicator_type": "Salary Accounts",
+      "description": "High placement rate (80.0%) with median salary of ₹5.88 LPA indicates strong salary account opportunity.",
+      "potential_value": "High",
+      "priority_rank": 1
+    },
+    {
+      "indicator_type": "Vendor Ecosystem",
+      "description": "Institution is connected with 3 partner entities and 5 recruiters, indicating potential for vendor ecosystem banking relationships.",
+      "potential_value": "Medium",
+      "priority_rank": 2
+    }
+  ],
+  "highlights": [
+    "Strong placement performance",
+    "Healthy median salary levels",
+    "Top-tier NAAC accreditation",
+    "Financial strength derived via proxy model"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "final_score": 78.91,
+  "rating": "A",
+  "financial_strength_score": 70.0,
+  "outcome_strength_score": 77.41,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "direct",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Strong placement performance",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "cca278b5-7278-41ea-9986-fe44b8256438",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\sathyabama_institute_of_science_and_technology_(deemed_to_be_university)_chennai_20260403_065649_876107.json"
+}

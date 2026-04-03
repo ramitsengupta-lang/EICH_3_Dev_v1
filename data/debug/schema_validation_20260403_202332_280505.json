@@ -1,0 +1,256 @@
+{
+  "institution_profile": {
+    "institution_name": "Vasavi College of Engineering",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "website": "http://www.vce.ac.in",
+    "affiliating_university": "Osmania University",
+    "year_of_establishment": 1998,
+    "sanctioned_intake_total": 1392,
+    "naac_grade": "A++",
+    "regulatory_body": "AICTE",
+    "main_programs": [
+      "Computer Science and Engineering",
+      "Electronics and Communication Engineering",
+      "Electrical and Electronics Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering"
+    ]
+  },
+  "governing_body": {
+    "name": "Vasavi Academy of Education",
+    "type": "Society",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Committee",
+    "location": null,
+    "year_established": 1980,
+    "registered_address": "6-2-959/1, Vasavi Sadan, Khairatabad, Hyderabad - 500004",
+    "institutions_operated": [
+      "Vasavi College of Engineering",
+      "Vasavi Public School",
+      "Vasavi Junior College"
+    ],
+    "key_trustees": [
+      {
+        "name": "Prof. D. N. Reddy",
+        "designation": "Chairman, Board of Governors",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Sri P. Ramamohan Rao",
+        "designation": "Governing Body Member (President, Vasavi Academy of Education nominee)",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Prof. T.V. Subba Rao",
+        "designation": "Governing Body Member (Vice President, Vasavi Academy of Education nominee)",
+        "confidence_score": 0.9,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Sri M. Krishna Murthy",
+        "designation": "Governing Body Member (Secretary, Vasavi Academy of Education nominee)",
+        "confidence_score": 0.865,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Sri V.M. Parthasarathi",
+        "designation": "Governing Body Member (Treasurer, Vasavi Academy of Education nominee)",
+        "confidence_score": 0.865,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "raw_name": "Vasavi Academy of Education",
+    "raw_type": "Society",
+    "legal_entity_confidence": "high",
+    "fallback_entity_label": null,
+    "quality_warnings": []
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 78.0,
+    "median_salary_overall": 7.0,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "ServiceNow",
+      "Oracle"
+    ],
+    "placement_rate_percent": 78.0,
+    "median_salary_lpa": 7.0
+  },
+  "key_managerial_person": [
+    {
+      "name": "Dr. S. V. Ramana",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal",
+      "experience": "28+ years",
+      "email": "principal@vce.ac.in"
+    },
+    {
+      "name": "Sri P. V. Ratnam",
+      "designation": "Secretary",
+      "relationship_to_institution": "Secretary",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Sri P. Ramamohan Rao",
+      "designation": "President",
+      "relationship_to_institution": "President",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Vasavi Academy of Education",
+      "type": "Educational Society",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": false
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Vasavi College of Engineering",
+      "relationship": "is affiliated with",
+      "target": "Osmania University"
+    },
+    {
+      "source": "Vasavi College of Engineering",
+      "relationship": "is approved by",
+      "target": "All India Council for Technical Education (AICTE)"
+    },
+    {
+      "source": "Vasavi College of Engineering",
+      "relationship": "is accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Vasavi College of Engineering",
+      "relationship": "is managed by",
+      "target": "Vasavi Academy of Education"
+    },
+    {
+      "source": "Vasavi College of Engineering",
+      "relationship": "is located in",
+      "target": "Hyderabad"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "Infosys",
+      "type": "Industry",
+      "relationship": "Industry-Academia Collaboration (Campus Connect Program)"
+    },
+    {
+      "name": "Wipro",
+      "type": "Industry",
+      "relationship": "Industry-Academia Collaboration (Mission 10X)"
+    },
+    {
+      "name": "Cisco",
+      "type": "Industry",
+      "relationship": "Industry-Academia Collaboration (Networking Academy)"
+    },
+    {
+      "name": "Oracle",
+      "type": "Industry",
+      "relationship": "Industry-Academia Collaboration (Oracle Academy)"
+    }
+  ],
+  "associated_entities_fallback": [
+    {
+      "name": "Vasavi Public School",
+      "type": "School",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Pendekanti Institute of Management",
+      "type": "Management College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Pendekanti Law College",
+      "type": "Law College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    },
+    {
+      "name": "Vasavi College of Music & Dance",
+      "type": "Music and Dance College",
+      "relationship": "Exploratory Lead",
+      "confidence_score": 0.292,
+      "confidence": 0.292,
+      "confidence_tier": "low",
+      "source_type": "unverified",
+      "evidence": [
+        "Exploratory lead only; no shared governing body or shared KMP evidence was validated."
+      ],
+      "verification_needed": true
+    }
+  ],
+  "banking_opportunity_indicators": []
+}

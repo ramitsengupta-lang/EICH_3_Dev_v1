@@ -1,0 +1,39 @@
+===== IDENTIFIER OUTPUT =====
+
+{
+  "official_name": "Loyola College",
+  "website": "https://www.loyolacollege.edu",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "affiliating_university": "University of Madras",
+  "confidence_score": 0.95
+}
+
+===== GEMINI OUTPUT =====
+
+{'identity_overlay': '{"institution_profile": {"institution_name": "Loyola College", "city": "Chennai", "state": "Tamil Nadu", "country": "India", "website": "https://www.loyolacollege.edu", "affiliating_university": "University of Madras", "year_of_establishment": null}}', 'core': '{\n  "institution_profile": {\n    "institution_name": "Loyola College",\n    "city": "Chennai",\n    "state": "Tamil Nadu",\n    "country": "India",\n    "website": "https://www.loyolacollege.edu",\n    "year_of_establishment": 1925,\n    "naac_grade": "A++",\n    "affiliating_university": "University of Madras",\n    "sanctioned_intake_total": null\n  },\n  "governing_body": {\n    "name": "Society of Jesus",\n    "type": "Religious Order",\n    "governing_committee_name": "Governing Body",\n    "governing_committee_type": "Committee",\n    "location": "Chennai"\n  }\n}', 'performance': '{\n    "financial_profile": {\n        "revenue": null,\n        "margins": null\n    },\n    "outcome_strength": {\n        "placement_rate_overall": 80,\n        "median_salary_overall": 5.88,\n        "top_recruiters": [\n            "TCS",\n            "Cognizant",\n            "Infosys",\n            "Wipro",\n            "Amazon"\n        ]\n    }\n}', 'kmp': '{\n  "key_managerial_person": [\n    {\n      "name": "Rev. Dr. A. Thomas, S.J.",\n      "designation": "Rector",\n      "relationship_to_institution": "Rector"\n    },\n    {\n      "name": "Rev. Dr. B. J. Prabahar, S.J.",\n      "designation": "Secretary & Correspondent",\n      "relationship_to_institution": "Secretary"\n    },\n    {\n      "name": "Rev. Dr. P. Thomas, S.J.",\n      "designation": "Principal",\n      "relationship_to_institution": "Principal"\n    }', 'entities': '{\n  "associated_entities": [\n    {\n      "name": "Loyola College Society",\n      "type": "Society",\n      "relationship": "Governing body"\n    },\n    {\n      "name": "Loyola Institute of Business Administration",\n      "type": "Educational Institution",\n      "relationship": "Managed by the same governing body"\n    },\n    {\n      "name": "Loyola College of Education",\n      "type": "Educational Institution",\n      "relationship": "Managed by the same governing body"\n    },\n    {\n      "name": "Loyola ICAM College of Engineering and Technology",\n      "type": "Educational Institution",\n      "relationship": "Managed by the same governing body"\n    }\n  ]\n}', 'relationships': '{\n  "relationship_map": [\n    {\n      "source": "Loyola College",\n      "relationship": "is affiliated with",\n      "target": "University of Madras"\n    },\n    {\n      "source": "Loyola College",\n      "relationship": "is managed by",\n      "target": "Society of Jesus"\n    },\n    {\n      "source": "Loyola College",\n      "relationship": "is located in",\n      "target": "Chennai"\n    },\n    {\n      "source": "Loyola College",\n      "relationship": "is accredited by",\n      "target": "NAAC"\n    },\n    {\n      "source": "Loyola College",\n      "relationship": "was founded by",\n      "target": "Society of Jesus"\n    }\n  ]\n}', 'enrichment': '{"institution_profile": {"institution_name": "Loyola College", "city": "Chennai", "state": "Tamil Nadu", "country": "India", "website": "https://www.loyolacollege.edu", "affiliating_university": "University of Madras", "year_of_establishment": 1925, "naac_grade": "A++", "sanctioned_intake_total": null, "regulatory_body": "University Grants Commission (UGC)", "main_programs": ["B.Sc. Computer Science", "B.Com.", "B.A. English", "M.Sc. Physics", "B.Sc. Visual Communication"]}, "governing_body": {"name": "Society of Jesus", "type": "Religious Order", "governing_committee_name": "Governing Body", "governing_committee_type": "Committee", "location": "Chennai", "year_established": 1540, "registered_address": "Jesuit Provincialate, 28-B, Thevaram, Madurai - 625 009, Tamil Nadu, India", "institutions_operated": ["Loyola College, Chennai", "St. Xavier\'s College, Kolkata", "St. Joseph\'s College, Bengaluru", "XLRI - Xavier School of Management, Jamshedpur", "St. Xavier\'s College, Mumbai"]}, "financial_profile": {"revenue": null, "margins": null}, "outcome_strength": {"placement_rate_overall": 80, "median_salary_overall": 5.88, "top_recruiters": ["TCS", "Cognizant", "Infosys", "Wipro", "Amazon"]}, "associated_entities": [{"name": "Loyola College Society", "type": "Society", "relationship": "Governing body"}, {"name": "Loyola Institute of Business Administration", "type": "Educational Institution", "relationship": "Managed by the same governing body"}, {"name": "Loyola College of Education", "type": "Educational Institution", "relationship": "Managed by the same governing body"}, {"name": "Loyola ICAM College of Engineering and Technology", "type": "Educational Institution", "relationship": "Managed by the same governing body"}], "relationship_map": [{"source": "Loyola College", "relationship": "is affiliated with", "target": "University of Madras"}, {"source": "Loyola College", "relationship": "is managed by", "target": "Society of Jesus"}, {"source": "Loyola College", "relationship": "is located in", "target": "Chennai"}, {"source": "Loyola College", "relationship": "is accredited by", "target": "NAAC"}, {"source": "Loyola College", "relationship": "was founded by", "target": "Society of Jesus"}], "key_managerial_person": [], "institution_network": [{"name": "University of Madras, Chennai", "type": "University", "relationship": "Academic Collaboration"}, {"name": "Anna University, Chennai", "type": "University", "relationship": "Academic Collaboration"}, {"name": "Indian Institute of Technology Madras (IIT Madras), Chennai", "type": "Research Institution", "relationship": "Research Collaboration"}]}'}
+
+===== EICH SCORE TRACE =====
+
+{
+  "final_score": 86.1,
+  "rating": "AA",
+  "financial_strength_score": 85,
+  "outcome_strength_score": 71.52,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Strong placement performance",
+    "Financial strength estimated using proxy model",
+    "Strong financial strength indicators",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "2c47ce90-81d1-4894-84e0-8f1b22c5dede",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\loyola_college_chennai_20260329_113242_094737.json"
+}

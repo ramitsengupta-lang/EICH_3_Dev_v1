@@ -1,0 +1,176 @@
+{
+  "banking_opportunity_indicators": [
+    {
+      "type": "Education Loan Opportunity",
+      "signal": "NAAC grade A++ indicates strong student quality and employability",
+      "priority": "HIGH"
+    },
+    {
+      "type": "Centralized Collection, CASA & Budgetary Control (Group Level)",
+      "signal": "5 institutions under same governing body indicates centralized financial control",
+      "priority": "HIGH"
+    },
+    {
+      "type": "Trust-Level Banking Relationship",
+      "signal": "Presence of governing trust enables multi-institution banking opportunity",
+      "priority": "MEDIUM"
+    }
+  ],
+  "entry_strategy": "Engage at trust level first, anchor centralized collection and CASA, then expand to education loan tie-ups",
+  "narrative": "Institution with NAAC A++ and scale (~0) presents strong opportunity \nfor education loan sourcing and institutional cash flow banking.\n\nPresence of governing trust and multiple entities enables centralized banking engagement \nincluding CASA consolidation and budgetary control solutions.",
+  "header": {
+    "institution_name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu"
+  },
+  "eich_score_summary": {
+    "eich_score": 77.62,
+    "gatekeeper_status": "A",
+    "financial_strength_score": 70.0,
+    "outcome_strength_score": 79.8,
+    "score_multipliers": {
+      "accreditation_multiplier": 1.05,
+      "institution_vintage_multiplier": 1.0,
+      "city_tier_multiplier": 1.0
+    },
+    "score_explanation": [
+      "Top-tier NAAC accreditation (A++)",
+      "Strong placement performance",
+      "Strong outcome performance indicators"
+    ]
+  },
+  "institution_profile": {
+    "naac_grade": "A++",
+    "affiliating_university": "Anna University",
+    "website": "https://www.psgtech.edu"
+  },
+  "outcome_strength": {
+    "placement_rate_percent": 85.0,
+    "median_salary_lpa": 7.2,
+    "top_recruiters": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "TCS",
+      "Bosch"
+    ]
+  },
+  "financial_strength": {
+    "model_used": "direct"
+  },
+  "governing_body": {
+    "entity_name": "PSG & Sons' Charities Trust",
+    "entity_type": "Trust",
+    "year_established": 1926,
+    "registered_address": "Post Box No. 1609, Peelamedu, Coimbatore - 641 004, Tamil Nadu, India",
+    "institutions_operated": [
+      "PSG College of Technology",
+      "PSG Institute of Medical Sciences & Research",
+      "PSG College of Arts & Science",
+      "PSG Polytechnic College",
+      "PSG Institute of Management"
+    ],
+    "key_trustees": [
+      {
+        "name": "L. Gopalakrishnan",
+        "designation": "Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council",
+        "confidence_score": 0.9125,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.9,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Dr. K. Prakasan",
+        "designation": "Principal; Ex-Officio/Member Secretary, Governing Council",
+        "confidence_score": 0.8775,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.8,
+          "ai": 0.95
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Shri. G. R. Karthikeyan",
+        "designation": "Governing Body Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Shri Sashi Shekhar Mohanty",
+        "designation": "Governing Body Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      },
+      {
+        "name": "Prof. Viswanathan N Nurni",
+        "designation": "Governing Body Member / Management",
+        "confidence_score": 0.795,
+        "confidence_breakdown": {
+          "source": 0.9,
+          "role": 0.6,
+          "ai": 0.9
+        },
+        "source_type": "official_website"
+      }
+    ],
+    "trustee_display": [
+      "L. Gopalakrishnan (Managing Trustee, PSG & Sons' Charities; Chairman, Governing Council)\nConfidence: 91%\nSource: official_website",
+      "Dr. K. Prakasan (Principal; Ex-Officio/Member Secretary, Governing Council)\nConfidence: 88%\nSource: official_website",
+      "Shri. G. R. Karthikeyan (Governing Body Member / Management)\nConfidence: 80%\nSource: official_website",
+      "Shri Sashi Shekhar Mohanty (Governing Body Member / Management)\nConfidence: 80%\nSource: official_website",
+      "Prof. Viswanathan N Nurni (Governing Body Member / Management)\nConfidence: 80%\nSource: official_website"
+    ]
+  },
+  "key_managerial_persons": [
+    {
+      "name": "Shri. L. Gopalakrishnan",
+      "designation": "Managing Trustee",
+      "rm_role": "Gatekeeper",
+      "score": 5
+    },
+    {
+      "name": "Dr. P. Radhakrishnan",
+      "designation": "Principal",
+      "rm_role": "Decision Maker",
+      "score": 3
+    },
+    {
+      "name": "Dr. R. Rudramoorthy",
+      "designation": "Secretary",
+      "rm_role": "Gatekeeper",
+      "score": 3
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "TCS (Tata Consultancy Services)",
+      "relationship": "MoU for faculty training, student internships, and joint projects"
+    },
+    {
+      "name": "Bosch Rexroth",
+      "relationship": "Collaboration for Centre of Excellence in Automation Technologies"
+    },
+    {
+      "name": "University of Toledo, USA",
+      "relationship": "International collaboration for dual degree, student/faculty exchange, and joint research"
+    },
+    {
+      "name": "Siemens",
+      "relationship": "Collaboration for Centre of Excellence in Manufacturing Technologies"
+    }
+  ]
+}

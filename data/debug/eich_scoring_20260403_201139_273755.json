@@ -1,0 +1,19 @@
+{
+  "final_score": 59.92,
+  "rating": "BBB",
+  "financial_strength_score": 45.28,
+  "outcome_strength_score": 74.67,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Strong NAAC accreditation",
+    "Financial strength estimated using proxy model",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.02,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "cd9b2f9a-bb12-434c-869e-80df5a5a75ad",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\dwarkadas_j._sanghvi_college_of_engineering_mumbai_20260403_144139_272264.json"
+}

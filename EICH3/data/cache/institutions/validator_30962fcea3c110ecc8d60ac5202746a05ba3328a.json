@@ -1,0 +1,14 @@
+{
+  "cached_at": "2026-04-03T07:03:14.996607+00:00",
+  "normalized_institute_name": "srm institute of science and technology",
+  "normalized_city": "Chennai",
+  "result": {
+    "valid": true,
+    "reason_code": "verified",
+    "user_message": "Institute verified. Scan is ready.",
+    "canonical_institute_name": "SRM Institute of Science and Technology",
+    "matched_city": "Chennai",
+    "confidence": 1.0,
+    "cache_hit": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "snapshot_id": "cd9b2f9a-bb12-434c-869e-80df5a5a75ad",
+  "institution_name": "Dwarkadas J. Sanghvi College of Engineering",
+  "city": "Mumbai",
+  "metadata": {
+    "extraction_version": "unknown",
+    "scoring_version": "score-v1",
+    "model_version": "unknown",
+    "timestamp": "2026-04-03T14:41:39.271923+00:00"
+  },
+  "features": {
+    "placement_rate_overall": {
+      "value": 57.78,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "median_salary_overall": {
+      "value": 10.4,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "revenue": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "margins": {
+      "value": null,
+      "state": "unknown",
+      "confidence": 0.0
+    },
+    "sanctioned_intake_total": {
+      "value": 1440.0,
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "naac_grade": {
+      "value": "A",
+      "state": "observed",
+      "confidence": 1.0
+    },
+    "city": {
+      "value": "Mumbai",
+      "state": "observed",
+      "confidence": 1.0
+    }
+  }
+}

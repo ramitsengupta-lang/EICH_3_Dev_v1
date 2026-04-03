@@ -1,0 +1,198 @@
+{
+  "institution_profile": {
+    "institution_name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "website": "https://www.loyolacollege.edu",
+    "affiliating_university": "University of Madras",
+    "year_of_establishment": 1925,
+    "sanctioned_intake_total": null,
+    "naac_grade": "A++",
+    "regulatory_body": "UGC",
+    "main_programs": [
+      "B.A. Economics",
+      "B.Sc. Visual Communication",
+      "M.Sc. Data Science",
+      "B.Com.",
+      "M.A. English"
+    ]
+  },
+  "governing_body": {
+    "name": "Society of Jesus",
+    "type": "Religious Order",
+    "governing_committee_name": "Governing Body",
+    "governing_committee_type": "Committee",
+    "location": "Chennai, Tamil Nadu, India",
+    "year_established": 1540,
+    "registered_address": "Borgo Santo Spirito, 4, 00193 Rome, Italy",
+    "institutions_operated": [
+      "St. Xavier's College, Kolkata",
+      "St. Joseph's College, Bengaluru",
+      "XLRI - Xavier School of Management, Jamshedpur",
+      "Loyola College, Chennai",
+      "St. Aloysius College, Mangaluru"
+    ],
+    "key_trustees": [
+      {
+        "name": "Rev. Dr. BRITTO, S.J.",
+        "designation": "Provincial and President, Loyola Institutions, Chennai; Chairman",
+        "confidence_score": 0.905,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. J. ANTONY ROBINSON, S.J.",
+        "designation": "Rector and Vice-President, Loyola Institutions, Chennai; Vice Chairman; Rector, Loyola College",
+        "confidence_score": 0.905,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. Dr. D. THOMAS ALEXANDER, S.J.",
+        "designation": "Secretary and Correspondent, Loyola College, Chennai",
+        "confidence_score": 0.905,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 1.0
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. Dr. LOUIE ALBERT, S.J.",
+        "designation": "Coordinator, Higher Education Commission, Loyola College, Chennai; Director, Loyola College",
+        "confidence_score": 0.88,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.9
+        },
+        "source_type": "government"
+      },
+      {
+        "name": "Rev. Dr. C. JOE ARUN, S.J.",
+        "designation": "Director, LIBA, Chennai",
+        "confidence_score": 0.855,
+        "confidence_breakdown": {
+          "source": 0.85,
+          "role": 0.9,
+          "ai": 0.8
+        },
+        "source_type": "government"
+      }
+    ]
+  },
+  "financial_profile": {
+    "revenue": null,
+    "margins": null
+  },
+  "outcome_strength": {
+    "placement_rate_overall": 85.0,
+    "median_salary_overall": 5.88,
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Amazon",
+      "Accenture"
+    ]
+  },
+  "key_managerial_person": [
+    {
+      "name": "Rev. Dr. A. Thomas, S.J.",
+      "designation": "Rector",
+      "relationship_to_institution": "Rector of the institution",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. B. J. Prabahar, S.J.",
+      "designation": "Secretary & Correspondent",
+      "relationship_to_institution": "Secretary and Correspondent of the institution",
+      "experience": null,
+      "email": null
+    },
+    {
+      "name": "Rev. Dr. P. Thomas, S.J.",
+      "designation": "Principal",
+      "relationship_to_institution": "Principal of the institution",
+      "experience": null,
+      "email": null
+    }
+  ],
+  "associated_entities": [
+    {
+      "name": "Loyola Institute of Business Administration (LIBA)",
+      "type": "Educational Institution",
+      "relationship": "Sister Institution (managed by Loyola College Society)"
+    },
+    {
+      "name": "Loyola College of Education (LCE)",
+      "type": "Educational Institution",
+      "relationship": "Sister Institution (managed by Loyola College Society)"
+    },
+    {
+      "name": "Loyola ICAM College of Engineering and Technology (LICET)",
+      "type": "Educational Institution",
+      "relationship": "Sister Institution (managed by Loyola College Society)"
+    },
+    {
+      "name": "Society of Jesus (Jesuits)",
+      "type": "Religious Organization",
+      "relationship": "Governing Body"
+    }
+  ],
+  "relationship_map": [
+    {
+      "source": "Loyola College",
+      "relationship": "founded by",
+      "target": "Society of Jesus (Jesuits)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "affiliated to",
+      "target": "University of Madras"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "accredited by",
+      "target": "NAAC"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "granted autonomous status by",
+      "target": "University Grants Commission (UGC)"
+    },
+    {
+      "source": "Loyola College",
+      "relationship": "established in",
+      "target": "1925"
+    }
+  ],
+  "institution_network": [
+    {
+      "name": "University of Paris",
+      "type": "University",
+      "relationship": "International Collaboration (MoU for student/faculty exchange, collaborative research, joint programs)"
+    },
+    {
+      "name": "University of Lille",
+      "type": "University",
+      "relationship": "International Collaboration (MoU for student/faculty exchange, collaborative research, joint programs)"
+    },
+    {
+      "name": "University of Namur",
+      "type": "University",
+      "relationship": "International Collaboration (MoU for student/faculty exchange, collaborative research, joint programs)"
+    }
+  ]
+}

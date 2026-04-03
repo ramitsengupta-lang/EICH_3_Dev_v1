@@ -1,0 +1,14 @@
+{
+  "cached_at": "2026-04-03T07:07:03.274630+00:00",
+  "normalized_institute_name": "loyola college",
+  "normalized_city": "Chennai",
+  "result": {
+    "valid": true,
+    "reason_code": "verified",
+    "user_message": "Institute verified. Scan is ready.",
+    "canonical_institute_name": "Loyola College",
+    "matched_city": "Chennai",
+    "confidence": 1.0,
+    "cache_hit": false
+  }
+}

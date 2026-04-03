@@ -1,3 +1,4 @@
+from src.data_engine.sanity_filter import sanitize_outcome
 """
 EICH SYSTEM
 STEP 9 — SCORING ENGINE (FINAL STABLE VERSION)
@@ -149,7 +150,7 @@ def compute_outcome_score(data: dict):
         weighted_components.append((0.6, placement))
 
     if salary not in [None, "", "null"]:
-        salary_score = min(salary / 10, 100)
+        salary_score = min((salary / 10) * 100, 100)
         weighted_components.append((0.4, salary_score))
     elif placement not in [None, "", "null"]:
         salary_estimated = min(placement / 2, 80)
@@ -218,6 +219,11 @@ def compute_multipliers(data: dict):
 # ----------------------------------------
 
 def compute_final_score(data: dict, debug=False):
+
+    # Sanitize outcome data before scoring
+    data["outcome_strength"] = sanitize_outcome(
+        data.get("outcome_strength", {})
+    )
 
     # ----------------------------------------
     # COMPONENT SCORES
@@ -307,13 +313,13 @@ def compute_final_score(data: dict, debug=False):
 
 def get_rating(score):
 
-    if score >= 85:
+    if score >= 90:
         return "AAA"
-    elif score >= 75:
+    elif score >= 80:
         return "AA"
     elif score >= 65:
         return "A"
-    elif score >= 55:
+    elif score >= 50:
         return "BBB"
     elif score >= 45:
         return "BB"

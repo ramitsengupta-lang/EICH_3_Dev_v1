@@ -1,0 +1,21 @@
+{
+  "final_score": 78.06,
+  "rating": "A",
+  "financial_strength_score": 70.14,
+  "outcome_strength_score": 75.24,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "direct",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "High student intake indicating strong demand",
+    "Strong placement performance",
+    "Strong financial strength indicators",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "c6b49906-1abf-46ed-b7f0-f25c249fa696",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\srm_institute_of_science_and_technology_chennai_20260403_121511_093572.json"
+}

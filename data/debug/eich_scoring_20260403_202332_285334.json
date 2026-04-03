@@ -1,0 +1,20 @@
+{
+  "final_score": 66.56,
+  "rating": "A",
+  "financial_strength_score": 52.7,
+  "outcome_strength_score": 74.8,
+  "outcome_source": "reported",
+  "salary_estimated": null,
+  "financial_model_used": "proxy",
+  "score_explanation": [
+    "Top-tier NAAC accreditation (A++)",
+    "Strong placement performance",
+    "Financial strength estimated using proxy model",
+    "Strong outcome performance indicators"
+  ],
+  "accreditation_multiplier": 1.05,
+  "city_multiplier": 1.03,
+  "vintage_multiplier": 1.0,
+  "feature_snapshot_id": "4d5aedcd-f2d2-4e26-8345-d39c2f660177",
+  "feature_snapshot_path": "data\\cache\\feature_snapshots\\vasavi_college_of_engineering_hyderabad_20260403_145332_284133.json"
+}

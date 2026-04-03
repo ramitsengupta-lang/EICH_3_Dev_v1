@@ -1,4 +1,41 @@
 """
+STRICT RULE — PHASE MANAGEMENT
+
+On completion of EVERY phase:
+
+1. PHASE_STATE.json MUST be updated
+2. last_completed_phase MUST be set
+3. next_phase MUST be defined
+4. display_phase_completion() MUST reflect updated state
+
+DO NOT proceed to next phase without updating this file.
+"""
+
+# -------------------------------------------------
+# PHASE COMPLETION DISPLAY
+# -------------------------------------------------
+import json
+from pathlib import Path
+
+def display_phase_completion():
+    phase_file = Path("PHASE_STATE.json")
+    if not phase_file.exists():
+        print("\n[PHASE] No phase file found.")
+        return
+    try:
+        with open(phase_file, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        last_phase = data.get("last_completed_phase_name")
+        next_phase = data.get("next_phase", {}).get("name")
+        print("\n====================================")
+        print(" PHASE COMPLETED")
+        print("====================================")
+        print(f"Completed: {last_phase}")
+        print(f"➡ Next Phase: {next_phase}")
+        print("====================================\n")
+    except Exception as e:
+        print(f"[PHASE] Error reading phase file: {e}")
+"""
 EICH MAIN ORCHESTRATOR (FINAL STABLE VERSION)
 
 Pipeline:
@@ -33,18 +70,30 @@ from src.ai_engine.cache_manager import (
 from src.ai_engine.ai_extractor import extract_institution_data
 from src.ai_engine.json_repair import repair_and_parse
 
-# ✅ FIXED IMPORT
+#  FIXED IMPORT
 from src.validation.validator import validate_data
 
 from src.scoring_engine.eich_scoring_engine import compute_final_score
 
 from src.reporting_engine.report_builder import build_report
+from src.reporting_engine.contract_validator import validate_contract
 from src.reporting_engine.dashboard_renderer import render_dashboard
 
 
+
 # -------------------------------------------------
-# DEBUG SETUP
+# OUTPUT DIR SETUP (EICH3 ISOLATION)
 # -------------------------------------------------
+import os
+from pathlib import Path
+EICH_ENV = os.environ.get("EICH_ENV", "EICH3")
+BASE_DIR = Path(__file__).resolve().parent.parent.parent / EICH_ENV
+
+output_dir = BASE_DIR / "output"
+output_dir.mkdir(parents=True, exist_ok=True)
+history_file = output_dir / "run_history.json"
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PHASE7_REPORT_DIR = PROJECT_ROOT / "output" / "report" / "Phase 7 Testing"
 
 DEBUG_DIR = Path("data/debug")
 DEBUG_DIR.mkdir(parents=True, exist_ok=True)
@@ -64,6 +113,17 @@ def save_debug(stage, data):
                 json.dump(data, f, indent=2, ensure_ascii=False, default=str)
     except Exception:
         pass
+
+
+def save_json_file(data, path):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False, default=str)
+
+
+def safe_name(value):
+    import re
+
+    return re.sub(r"[^A-Za-z0-9]+", "_", value).strip("_")
 
 
 # -------------------------------------------------
@@ -102,7 +162,11 @@ def run_stage(stage_name, func, *args, debug=False, **kwargs):
 def run_pipeline(institution_name, city, debug=False):
 
     start_time = datetime.now()
+    timestamp = start_time.strftime("%Y%m%d_%H%M%S")
+    run_dir = PHASE7_REPORT_DIR / f"{safe_name(institution_name)}_{timestamp}"
+    run_dir.mkdir(parents=True, exist_ok=True)
 
+    debug_log = []
     print("\n====================================")
     print("EICH PIPELINE STARTED")
     print("Institution:", institution_name)
@@ -117,6 +181,7 @@ def run_pipeline(institution_name, city, debug=False):
         city,
         debug=debug,
     )
+    save_json_file(institution, run_dir / "01_identifier.json")
 
     # STEP 2 — Disambiguate
     institution = run_stage(
@@ -135,16 +200,12 @@ def run_pipeline(institution_name, city, debug=False):
         debug=debug,
     )
 
-    # STEP 4 — Cache - Temorarily disabled for testing on 19th Mar 2026
+    # STEP 4 — Cache (disabled)
     if False:
-
-        print("[CACHE] Using cached data")
-
         payload = load_cache(institution_key)
         extracted_data = payload["data"]
 
     else:
-
         # STEP 5 — AI Extraction
         ai_response = run_stage(
             "AI Extraction",
@@ -152,6 +213,8 @@ def run_pipeline(institution_name, city, debug=False):
             institution,
             debug=debug,
         )
+        with open(run_dir / "02_raw_extractor.txt", "w", encoding="utf-8") as f:
+            f.write(str(ai_response))
 
         # STEP 6 — JSON Repair
         extracted_data = run_stage(
@@ -160,6 +223,7 @@ def run_pipeline(institution_name, city, debug=False):
             ai_response,
             debug=debug,
         )
+        save_json_file(extracted_data, run_dir / "03_parsed.json")
 
         save_cache(institution_key, extracted_data)
 
@@ -170,6 +234,7 @@ def run_pipeline(institution_name, city, debug=False):
         extracted_data,
         debug=debug,
     )
+    save_json_file(validated_data, run_dir / "04_validated.json")
 
     # STEP 8 — Scoring
     score_result = run_stage(
@@ -178,32 +243,54 @@ def run_pipeline(institution_name, city, debug=False):
         validated_data,
         debug=debug,
     )
+    save_json_file(score_result, run_dir / "05_score.json")
 
-    # STEP 9 — Report Builder
+    # STEP 8.5 — Intelligence
+    from src.intelligence_engine.intelligence_engine import generate_intelligence
+    intelligence_data = generate_intelligence(
+        validated_data,
+        score_result,
+        debug=debug
+    )
+
+    # STEP 9 — Report JSON
     report_json = run_stage(
         "Report Builder",
         build_report,
         validated_data,
         score_result,
+        intelligence_data,
         debug=debug,
     )
+    save_json_file(report_json, run_dir / "06_final_report.json")
 
-    # Save debug report JSON
-    if debug:
-        os.makedirs("output/debug", exist_ok=True)
-        with open(
-            "output/debug/report_builder_output.json",
-            "w",
-            encoding="utf-8",
-        ) as f:
-            json.dump(report_json, f, indent=2)
+    # STEP 10 — Contract Validation
+    errors, warnings = validate_contract(report_json)
 
-    # STEP 10 — Dashboard
+    if errors:
+        print("\n[CONTRACT ERROR]")
+        for field in errors:
+            print(f"- {field}")
+        print("[PIPELINE] Contract failed — skipping report generation")
+        return
+
+    if warnings:
+        print("\n[CONTRACT WARNING]")
+        for field in warnings:
+            print(f"- {field}")
+
+    # STEP 11 — Render HTML
+    safe_inst = safe_name(institution_name)
+    report_file = run_dir / f"EICH_{safe_inst}_{timestamp}.html"
+
+    print("[PIPELINE] Contract passed — generating HTML report...")
+
     html_path = run_stage(
         "Dashboard Renderer",
         render_dashboard,
         report_json,
-        debug=False,
+        str(report_file),
+        
     )
 
     print("\n-------------------------------------")
@@ -212,6 +299,35 @@ def run_pipeline(institution_name, city, debug=False):
     print("Report location:")
     print(html_path)
 
+    # -----------------------------
+    #  FIXED: RUN HISTORY (CORRECT POSITION)
+    # -----------------------------
+    entry = {
+        "institution": institution_name,
+        "city": city,
+        "report_path": str(html_path),
+        "timestamp": timestamp
+    }
+
+    if history_file.exists():
+        try:
+            history = json.loads(history_file.read_text(encoding="utf-8"))
+        except:
+            history = []
+    else:
+        history = []
+
+    history.insert(0, entry)
+    history = history[:20]
+
+    history_file.write_text(
+        json.dumps(history, indent=2, ensure_ascii=False),
+        encoding="utf-8"
+    )
+
+    # -----------------------------
+    # END
+    # -----------------------------
     end_time = datetime.now()
     print("\nPipeline runtime:", end_time - start_time)
 
@@ -239,3 +355,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    display_phase_completion()

@@ -1,3 +1,22 @@
+import os
+def load_api_key(debug=False):
+    try:
+        key_path = r"D:\Market Scopping and Research\EICH 3 Development\EICH_3_Development\Gemini API Key.txt"
+
+        if debug:
+            print(f"[DEBUG] Loading API key from: {key_path}")
+
+        with open(key_path, "r") as f:
+            api_key = f.read().strip()
+
+        if not api_key:
+            raise ValueError("API key file is empty")
+
+        return api_key
+
+    except Exception as e:
+        print(f"[ERROR] Failed to load API key: {e}")
+        return None
 """
 EICH SYSTEM
 STEP 3 — AI IDENTIFIER
@@ -17,150 +36,104 @@ Output is used by:
 → ai_extractor
 """
 
-import json
-import os
+
+import requests
+from bs4 import BeautifulSoup
+import re
+from src.ai_engine.website_validator import validate_website
 from google import genai
 from google.genai import types
+import json
 
-from src.ai_engine.json_repair import repair_and_parse
+def identify_institution(institution_name: str, city: str, debug=False) -> dict:
 
+    prompt = f"""
+Identify the correct educational institution.
 
-API_KEY_FILE = "Gemini API Key.txt"
+Input:
+Institution Name: {institution_name}
+City: {city}
+Country: India
 
+Use Google Search to find:
+- Official website
+- Affiliating university
 
-# ----------------------------------------
-# LOAD API KEY
-# ----------------------------------------
+Return ONLY valid JSON:
+{{
+  "official_name": "",
+  "website": "",
+  "city": "{city}",
+  "state": "",
+  "country": "India",
+  "affiliating_university": "",
+  "confidence_score": ""
+}}
+"""
 
-def load_api_key():
-    if not os.path.exists(API_KEY_FILE):
-        raise FileNotFoundError("Gemini API Key.txt not found.")
-
-    with open(API_KEY_FILE, "r", encoding="utf-8") as f:
-        key = f.read().strip()
-
-    if not key:
-        raise ValueError("Gemini API key is empty.")
-
-    return key
-
-
-# ----------------------------------------
-# GEMINI CALL
-# ----------------------------------------
-
-def call_gemini(prompt: str) -> str:
-    api_key = load_api_key()
-
-    # google.genai uses Client() instead of configure()+GenerativeModel()
+    api_key = load_api_key(debug)
+    if not api_key:
+        raise ValueError("Gemini API key not found")
     client = genai.Client(api_key=api_key)
 
     response = client.models.generate_content(
         model="gemini-2.5-flash",
         contents=prompt,
         config=types.GenerateContentConfig(
-            temperature=0.1,
-            max_output_tokens=1500,
-        ),
+            temperature=0.2,
+            tools=[types.Tool(google_search=types.GoogleSearch())]
+        )
     )
 
-    text = response.text if response else ""
+    raw = response.text
 
-    print("\n==============================")
-    print("[IDENTIFIER RAW OUTPUT]")
-    print("==============================\n")
-    print(text if text else "EMPTY RESPONSE")
-    print("\n==============================\n")
+    if debug:
+        print("[IDENTIFIER RAW OUTPUT]")
+        print(raw)
 
-    if not text or text.strip() == "":
-        raise ValueError("Gemini returned empty response")
+    # CLEAN MARKDOWN WRAPPERS
+    cleaned = raw.strip()
 
-    return text
+    if cleaned.startswith("```"):
+        cleaned = cleaned.replace("```json", "").replace("```", "").strip()
 
+    # EXTRACT JSON OBJECT SAFELY
+    start = cleaned.find("{")
+    end = cleaned.rfind("}") + 1
 
-# ----------------------------------------
-# PROMPT BUILDER
-# ----------------------------------------
-
-def build_identifier_prompt(institution_name: str, city: str) -> str:
-
-    return f"""Identify the institution: {institution_name}, {city}, India
-
-Return ONLY this JSON (no text before/after):
-{{
-  "official_name": "",
-  "website": null,
-  "city": "",
-  "state": "",
-  "country": "India",
-  "affiliating_university": null,
-  "year_of_establishment": null,
-  "confidence_score": "high|medium|low",
-  "verification_status": "verified|unverified",
-  "verification_sources": [],
-  "disambiguation_candidates": []
-}}
-
-Rules:
-- Find the primary institution matching this name+city
-- Website: null if unsure
-- year_of_establishment: null if unknown
-- confidence_score: "low" if multiple matches exist
-- disambiguation_candidates: empty if single match, else list alternatives
-"""
-
-
-# ----------------------------------------
-# MAIN FUNCTION
-# ----------------------------------------
-
-def identify_institution(institution_name: str, city: str, debug=False) -> dict:
-
-    print("[AI] Identifying institution...")
-
-    prompt = build_identifier_prompt(institution_name, city)
-
-    response_text = call_gemini(prompt)
+    if start != -1 and end != -1:
+        cleaned = cleaned[start:end]
 
     try:
-        identity = repair_and_parse(response_text, debug=debug)
-
-        if not isinstance(identity, dict) or not identity:
-            raise ValueError("No recoverable JSON object found in Gemini response")
-
-        if not identity.get("official_name"):
-            raise ValueError("Recovered JSON is missing required field: official_name")
-
-        identity.setdefault("year_of_establishment", None)
-
-        candidates = identity.get("disambiguation_candidates")
-        if not isinstance(candidates, list):
-            identity["disambiguation_candidates"] = []
-        else:
-            normalized_candidates = []
-            for candidate in candidates:
-                if not isinstance(candidate, dict):
-                    continue
-                candidate.setdefault("official_name", None)
-                candidate.setdefault("city", None)
-                candidate.setdefault("state", None)
-                candidate.setdefault("website", None)
-                candidate.setdefault("affiliating_university", None)
-                candidate.setdefault("year_of_establishment", None)
-                candidate.setdefault("verification_sources", [])
-                normalized_candidates.append(candidate)
-            identity["disambiguation_candidates"] = normalized_candidates
-
-        if debug:
-            print("\n[EXTRACTED JSON OBJECT]\n")
-            print(json.dumps(identity, indent=2, ensure_ascii=False))
-
+        data = json.loads(cleaned)
     except Exception as e:
-        print("\n[IDENTIFIER PARSE ERROR]")
-        print("Raw response:", response_text)
-        raise ValueError(f"Identifier JSON parsing failed: {str(e)}")
+        if debug:
+            print("[ERROR] JSON parsing failed:", e)
+        data = {}
 
-    return identity
+
+    # NORMALIZE WEBSITE
+    if data.get("website"):
+        website = data["website"].strip()
+        if not website.startswith("http"):
+            website = "https://" + website
+        data["website"] = website
+
+    # ENSURE WWW PREFIX (OPTIONAL STANDARDIZATION)
+    if data.get("website"):
+        if "://" in data["website"]:
+            protocol, rest = data["website"].split("://", 1)
+            if not rest.startswith("www."):
+                data["website"] = f"{protocol}://www.{rest}"
+
+    # NORMALIZE CONFIDENCE SCORE
+    if data.get("confidence_score") is not None:
+        try:
+            data["confidence_score"] = float(data["confidence_score"])
+        except:
+            data["confidence_score"] = 0.5
+
+    return data
 
 
 # ----------------------------------------
